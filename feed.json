@@ -1,1 +1,489 @@
-{"posts":[]}
+{
+"posts": [
+{
+"id": "2026-12-31-pittima",
+"title": "11 giorni di volo senza mai fermarsi",
+"cat": "Curiosità",
+"name": "L'uccello che non atterra",
+"day": "2026-12-31",
+"slides": [
+{
+"t": "Un uccello ha volato 11 giorni senza fermarsi",
+"b": "Dall'Alaska alla Tasmania, a cinque mesi di vita."
+},
+{
+"big": "13.560 km",
+"t": "Il record",
+"b": "Nell'ottobre 2022 una giovane pittima minore parte dall'Alaska e atterra in Tasmania 11 giorni e un'ora dopo. Lo sappiamo grazie a un piccolo trasmettitore."
+},
+{
+"t": "Niente pause",
+"b": "Non può posarsi sull'acqua: non è un uccello marino e annegherebbe. Attraversa l'oceano Pacifico senza mangiare né bere."
+},
+{
+"t": "Come ci riesce",
+"b": "Prima di partire mangia per due mesi, e il maschio può raddoppiare di peso. Quel grasso è il suo carburante."
+},
+{
+"t": "Il mistero",
+"b": "Aveva cinque mesi e non aveva mai fatto quel viaggio. Come trovi la strada non è ancora del tutto chiaro: si pensa al Sole, alle stelle e al campo magnetico terrestre."
+}
+],
+"src": [
+{
+"t": "Guinness World Records",
+"u": "https://www.guinnessworldrecords.com/world-records/86385-longest-non-stop-migration-by-a-bird"
+},
+{
+"t": "BirdLife Australia",
+"u": "https://birdlife.org.au/media/move-over-e7/"
+}
+],
+"facts": [
+"Il volo è durato 11 giorni e un'ora.",
+"La distanza è stata di 13.560 km.",
+"L'uccello aveva circa cinque mesi."
+],
+"quiz": {
+"q": "Perché non poteva riposarsi sul mare?",
+"o": [
+"C'erano gli squali",
+"Non è un uccello marino",
+"Faceva troppo freddo"
+],
+"a": 1
+},
+"ph": [
+"Limosa lapponica",
+"Tasmania",
+"Alaska"
+]
+},
+{
+"id": "2026-12-31-rana-ghiaccio",
+"title": "La rana che si congela e poi torna viva",
+"cat": "Curiosità",
+"name": "La rana di ghiaccio",
+"day": "2026-12-31",
+"slides": [
+{
+"t": "Questa rana si congela ogni inverno e poi riparte",
+"b": "Cuore fermo, niente respiro. E in primavera salta via."
+},
+{
+"big": "193 giorni",
+"t": "Congelata",
+"b": "Nell'interno dell'Alaska dei ricercatori hanno seguito 18 rane dei boschi. Sono rimaste congelate in media 193 giorni di fila, e sono sopravvissute tutte."
+},
+{
+"t": "Sembra morta",
+"b": "Il cuore non batte, non respira, gli occhi diventano bianchi. Fino a circa due terzi dell'acqua del corpo diventano ghiaccio."
+},
+{
+"t": "Il trucco è lo zucchero",
+"b": "Quando comincia a gelare, il fegato riempie il sangue di glucosio. Il ghiaccio si forma attorno alle cellule, ma non dentro: è lì che farebbe danni."
+},
+{
+"t": "A cosa ci serve",
+"b": "Oggi un cuore da trapiantare dura solo poche ore fuori dal corpo. Capire la rana potrebbe aiutare a conservare più a lungo gli organi."
+}
+],
+"src": [
+{
+"t": "Journal of Experimental Biology, 2014",
+"u": "https://pubmed.ncbi.nlm.nih.gov/24737762/"
+},
+{
+"t": "National Park Service",
+"u": "https://www.nps.gov/gaar/learn/nature/wood-frog-page-2.htm"
+}
+],
+"facts": [
+"È la rana dei boschi del Nord America.",
+"Il glucosio protegge le sue cellule.",
+"Il ghiaccio si forma fuori dalle cellule, non dentro."
+],
+"quiz": {
+"q": "Che cosa protegge le cellule della rana?",
+"o": [
+"Il sale",
+"Il glucosio",
+"La pelliccia"
+],
+"a": 1
+},
+"ph": [
+"Lithobates sylvaticus",
+"Alaska"
+]
+},
+{
+"id": "2026-12-31-guerra-maiale",
+"title": "Stati Uniti e Regno Unito in guerra per un maiale",
+"cat": "Curiosità",
+"name": "La guerra del maiale",
+"day": "2026-12-31",
+"slides": [
+{
+"t": "Due potenze quasi in guerra per un maiale",
+"b": "L'unica vittima fu lui."
+},
+{
+"t": "Prima: un confine scritto male",
+"b": "Nel 1846 Stati Uniti e Regno Unito si dividono il Nord-Ovest americano. Ma il trattato non chiarisce di chi siano le isole San Juan, vicino a Vancouver. Ci vivono sia americani sia britannici."
+},
+{
+"big": "15/6/1859",
+"t": "Lo sparo",
+"b": "Il contadino americano Lyman Cutlar trova un maiale che gli mangia le patate, e lo uccide. L'animale è di una compagnia britannica."
+},
+{
+"t": "Arrivano le navi",
+"b": "I britannici minacciano di arrestarlo, gli americani mandano i soldati, i britannici le navi da guerra. Quando la notizia arriva a Washington, i governi restano a bocca aperta e scelgono di calmare tutti."
+},
+{
+"big": "1872",
+"t": "Decide il Kaiser",
+"b": "Per 12 anni i due eserciti restano sull'isola, ai due lati opposti. Alla fine si chiede a Guglielmo I, imperatore tedesco, di fare da arbitro. Dà ragione agli americani."
+}
+],
+"src": [
+{
+"t": "National Park Service",
+"u": "https://www.nps.gov/sajh/learn/historyculture/the-pig-war.htm"
+},
+{
+"t": "HistoryLink",
+"u": "https://www.historylink.org/File/5037"
+}
+],
+"facts": [
+"La crisi iniziò il 15 giugno 1859.",
+"Il maiale fu l'unica vittima.",
+"Le isole San Juan andarono agli Stati Uniti nel 1872."
+],
+"quiz": {
+"q": "Chi decise di chi erano le isole?",
+"o": [
+"Il papa",
+"L'imperatore tedesco",
+"La regina Vittoria"
+],
+"a": 1
+},
+"ph": [
+"Isole San Juan",
+"Isola di Vancouver"
+]
+},
+{
+"id": "2026-12-31-mary-celeste",
+"title": "Mary Celeste: la nave trovata senza nessuno",
+"cat": "Curiosità",
+"name": "La nave fantasma",
+"day": "2026-12-31",
+"slides": [
+{
+"t": "Una nave perfetta, in mezzo all'oceano, vuota",
+"b": "Il mistero della Mary Celeste, 1872."
+},
+{
+"big": "4/12/1872",
+"t": "L'incontro",
+"b": "La nave Dei Gratia vede un veliero che procede in modo strano, vicino alle Azzorre. Nessuno risponde. A bordo non c'è nessuno."
+},
+{
+"t": "Cosa trovano",
+"b": "Cibo e acqua per sei mesi, gli oggetti dell'equipaggio al loro posto, circa 1.700 barili di alcol industriale diretti a Genova. Manca la scialuppa. Sparite dieci persone, tra cui il capitano, la moglie e la figlia di due anni."
+},
+{
+"t": "Le ipotesi serie",
+"duo": [
+{
+"k": "L'alcol",
+"v": "Nove barili erano vuoti: i vapori potevano far temere un'esplosione"
+},
+{
+"k": "L'acqua",
+"v": "Una pompa intasata poteva far credere che la nave affondasse"
+}
+],
+"b": "In entrambi i casi il capitano avrebbe fatto salire tutti sulla scialuppa, poi persa in mare."
+},
+{
+"t": "Il mito",
+"b": "Nel 1884 il giovane Arthur Conan Doyle, il futuro papà di Sherlock Holmes, scrisse un racconto ispirato alla nave. Molti dettagli che si sentono ancora oggi vengono da lì e non dai documenti."
+}
+],
+"src": [
+{
+"t": "Royal Museums Greenwich",
+"u": "https://www.rmg.co.uk/stories/maritime-history/mystery-mary-celeste"
+},
+{
+"t": "Smithsonian Magazine",
+"u": "https://www.smithsonianmag.com/history/abandoned-ship-the-mary-celeste-174488104/"
+}
+],
+"facts": [
+"Fu trovata il 4 dicembre 1872.",
+"A bordo c'erano dieci persone, mai ritrovate.",
+"Trasportava alcol industriale verso Genova."
+],
+"quiz": {
+"q": "Che cosa mancava a bordo?",
+"o": [
+"Il cibo",
+"La scialuppa",
+"Il carico"
+],
+"a": 1
+},
+"ph": [
+"Mary Celeste",
+"Azzorre"
+]
+},
+{
+"id": "2026-12-31-derby-cicogna",
+"title": "Un'eredità a chi faceva più figli",
+"cat": "Curiosità",
+"name": "La gara dei neonati",
+"day": "2026-12-31",
+"slides": [
+{
+"t": "Lasciò una fortuna a chi avesse fatto più figli",
+"b": "Lo scherzo finale di un avvocato di Toronto."
+},
+{
+"t": "Un tipo strano",
+"b": "Charles Vance Millar, avvocato ricco, scapolo e amante degli scherzi, muore il 31 ottobre 1926. Nel testamento lascia una casa a più persone che si odiavano tra loro."
+},
+{
+"t": "La clausola",
+"b": "Il grosso dei soldi andrà alla donna di Toronto che avrà più figli nei dieci anni dopo la sua morte. I giornali la chiamano la corsa della cicogna."
+},
+{
+"t": "Non fa più ridere",
+"b": "Nel 1929 arriva la Grande depressione. Quella che sembrava una burla diventa, per famiglie poverissime, l'unica speranza di uscire dalla miseria. Il governo prova a bloccarla e non ci riesce."
+},
+{
+"big": "9 figli",
+"t": "Il pareggio",
+"b": "Dopo una lunga causa vincono in quattro, con nove figli ciascuna. Ricevono oltre 100.000 dollari a testa, circa due milioni di oggi."
+}
+],
+"src": [
+{
+"t": "Smithsonian Magazine",
+"u": "https://www.smithsonianmag.com/history/an-eccentric-tycoon-left-a-fortune-to-the-winner-of-a-baby-making-contest-the-great-stork-derby-divided-canadians-during-the-great-depression-180988575/"
+},
+{
+"t": "History Facts",
+"u": "https://historyfacts.com/?p=17983"
+}
+],
+"facts": [
+"La gara durò dal 1926 al 1936.",
+"Vinsero quattro donne con nove figli.",
+"L'ideatore era un avvocato di Toronto."
+],
+"quiz": {
+"q": "Quante donne vinsero?",
+"o": [
+"Una",
+"Quattro",
+"Dieci"
+],
+"a": 1
+},
+"ph": [
+"Toronto",
+"Ciconia ciconia"
+]
+},
+{
+"id": "2026-12-31-bombardiere",
+"title": "L'insetto che spara liquido bollente",
+"cat": "Curiosità",
+"name": "Lo scarabeo bombardiere",
+"day": "2026-12-31",
+"slides": [
+{
+"t": "Un insetto spara liquido a 100 gradi dal sedere",
+"b": "E fa vomitare i rospi che lo mangiano."
+},
+{
+"t": "Due serbatoi",
+"b": "Il coleottero bombardiere tiene separate due sostanze chimiche nell'addome. Se si spaventa le mescola in una camera resistente, e la reazione esplode."
+},
+{
+"big": "500",
+"t": "Colpi al secondo",
+"b": "Non è un getto continuo: sono centinaia di scoppi al secondo. Le pause servono anche a non bruciare lui stesso. Alcune specie sanno mirare in quasi ogni direzione."
+},
+{
+"t": "La prova del rospo",
+"b": "Nel 2018 due ricercatori giapponesi li hanno dati da mangiare a dei rospi. Si sentiva uno scoppio nella pancia. Il 43% dei coleotteri è stato vomitato, tra 12 e 107 minuti dopo."
+},
+{
+"t": "Vivi e vegeti",
+"b": "Quasi tutti quelli vomitati sono sopravvissuti, e uno ha vissuto altri 18 mesi. Quelli a cui avevano tolto le munizioni sono stati digeriti."
+}
+],
+"src": [
+{
+"t": "National Geographic",
+"u": "https://www.nationalgeographic.com/science/article/how-this-beetle-creates-500-explosions-per-second-in-its-bum"
+},
+{
+"t": "Phys.org",
+"u": "https://phys.org/news/2018-02-beetlejuiceit-real-beetles.html"
+}
+],
+"facts": [
+"Lo spruzzo arriva a circa 100 gradi.",
+"Nasce da due sostanze mescolate all'ultimo.",
+"Il 43% è uscito vivo dal rospo."
+],
+"quiz": {
+"q": "Perché spara a scatti?",
+"o": [
+"Per risparmiare voce",
+"Anche per non bruciarsi",
+"Per attirare le femmine"
+],
+"a": 1
+},
+"ph": [
+"Brachininae",
+"Bufo japonicus"
+]
+},
+{
+"id": "2026-12-31-pioggia-carne",
+"title": "1876: il giorno in cui piovve carne",
+"cat": "Curiosità",
+"name": "La pioggia di carne",
+"day": "2026-12-31",
+"slides": [
+{
+"t": "Nel 1876 dal cielo cadde carne",
+"b": "È successo in Kentucky, con il sole."
+},
+{
+"big": "3/3/1876",
+"t": "Cielo sereno",
+"b": "Mrs. Crouch sta facendo il sapone in cortile quando attorno a lei cominciano a cadere pezzi di carne, per alcuni minuti. Coprono un'area di circa 90 metri per 45."
+},
+{
+"t": "Qualcuno la assaggia",
+"b": "Due uomini del posto provano a capire che carne sia. Dicono montone o cervo. Dei campioni vengono spediti agli scienziati."
+},
+{
+"t": "La spiegazione più probabile",
+"b": "Avvoltoi. Quando si spaventano o devono alleggerirsi, vomitano, e se lo fa uno lo fanno anche gli altri. Uno stormo molto in alto poteva non essere notato."
+},
+{
+"t": "Si può ancora vedere",
+"b": "Un pezzo è in un barattolo alla Transylvania University, in Kentucky. Hanno provato ad analizzare il DNA, ma era troppo rovinato. La certezza non l'avremo mai."
+}
+],
+"src": [
+{
+"t": "Scientific American",
+"u": "https://www.scientificamerican.com/blog/running-ponies/the-great-kentucky-meat-shower-mystery-unwound-by-projectile-vulture-vomit/"
+},
+{
+"t": "Mental Floss",
+"u": "https://www.mentalfloss.com/history/kentucky-meat-shower-1876-history"
+}
+],
+"facts": [
+"Accadde il 3 marzo 1876.",
+"La causa più probabile sono gli avvoltoi.",
+"Un campione è ancora conservato."
+],
+"quiz": {
+"q": "Qual è la spiegazione più probabile?",
+"o": [
+"Un tornado",
+"Il vomito di avvoltoi",
+"Un macello esploso"
+],
+"a": 1
+},
+"ph": [
+"Cathartes aura",
+"Kentucky"
+]
+},
+{
+"id": "2026-12-31-limulo",
+"title": "L'animale che protegge le nostre medicine",
+"cat": "Curiosità",
+"name": "Il sangue blu del limulo",
+"day": "2026-12-31",
+"slides": [
+{
+"t": "Il sangue blu di questo animale ci salva la vita",
+"b": "Se hai fatto un vaccino, probabilmente gli devi qualcosa."
+},
+{
+"t": "Un fossile vivente",
+"b": "Il limulo sembra un granchio con l'elmetto, ma è più vicino a ragni e scorpioni. Animali simili a lui esistevano già prima dei dinosauri."
+},
+{
+"t": "Perché blu?",
+"b": "Noi trasportiamo l'ossigeno con il ferro, che rende il sangue rosso. Lui usa il rame."
+},
+{
+"t": "L'allarme",
+"b": "Le sue cellule si coagulano appena toccano certe sostanze dei batteri. Dagli anni '70 si usa per controllare che vaccini, flebo e protesi non siano contaminati."
+},
+{
+"t": "Il prezzo",
+"duo": [
+{
+"k": "Come funziona",
+"v": "Ogni anno centinaia di migliaia vengono catturati, salassati e liberati"
+},
+{
+"k": "Il problema",
+"v": "Non tutti sopravvivono"
+}
+],
+"b": "Dal maggio 2025 la farmacopea americana accetta ufficialmente anche versioni prodotte in laboratorio."
+}
+],
+"src": [
+{
+"t": "Marine Biological Laboratory",
+"u": "https://www.mbl.edu/news/us-pharmacopeia-oks-synthetic-alternatives-horseshoe-crab-blood"
+},
+{
+"t": "PLOS Biology",
+"u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6200278"
+}
+],
+"facts": [
+"Il sangue è blu perché contiene rame.",
+"È parente dei ragni, non dei granchi.",
+"Dal 2025 esiste un'alternativa riconosciuta anche negli USA."
+],
+"quiz": {
+"q": "Che cosa rende blu il suo sangue?",
+"o": [
+"Il ferro",
+"Il rame",
+"Il sale"
+],
+"a": 1
+},
+"ph": [
+"Limulus polyphemus",
+"Limulidae"
+]
+}
+]
+}
