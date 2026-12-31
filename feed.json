@@ -1,6 +1,1433 @@
 {
 "posts": [
 {
+"id": "2026-12-31-topo-eroe",
+"title": "Il topo che ha vinto una medaglia d'oro",
+"cat": "Curiosità",
+"name": "Magawa, il topo eroe",
+"day": "2026-12-31",
+"slides": [
+{
+"t": "Questo topo ha vinto una medaglia d'oro",
+"b": "Magawa trovava le mine antiuomo in Cambogia."
+},
+{
+"t": "Il problema",
+"b": "In Cambogia le mine delle vecchie guerre sono ancora sotto terra. Chi ci mette un piede rischia la vita. Trovarle con il metal detector è lentissimo, perché suona per ogni pezzo di ferro."
+},
+{
+"t": "L'idea",
+"b": "Un'associazione belga, APOPO, addestra ratti giganti africani a riconoscere l'odore dell'esplosivo. Pesano poco più di un chilo: troppo leggeri per far saltare la mina."
+},
+{
+"t": "Un campo da tennis",
+"duo": [
+{
+"k": "Magawa",
+"v": "Circa 20-30 minuti"
+},
+{
+"k": "Una persona",
+"v": "Da uno a quattro giorni"
+}
+],
+"b": "Lui ignora il ferro e cerca solo l'esplosivo."
+},
+{
+"big": "71 mine",
+"t": "La carriera",
+"b": "In cinque anni ne trova 71, più 38 altri ordigni. Nel 2020 è il primo topo a ricevere la medaglia d'oro della PDSA, un'associazione britannica che premia gli animali coraggiosi. Muore nel gennaio 2022, a otto anni."
+}
+],
+"src": [
+{
+"t": "Guinness World Records",
+"u": "https://www.guinnessworldrecords.com/news/2022/1/magawa-the-mine-detecting-hero-rat-dies-aged-8-688739"
+},
+{
+"t": "NPR",
+"u": "https://www.npr.org/2022/01/11/1072153873/magawa-hero-rat-dies-bomb-sniffing"
+}
+],
+"facts": [
+"Magawa ha trovato 71 mine e 38 altri ordigni.",
+"Era un ratto gigante africano.",
+"È stato il primo topo premiato con la medaglia d'oro PDSA."
+],
+"quiz": {
+"q": "Perché le mine non esplodono sotto di lui?",
+"o": [
+"È troppo leggero",
+"È troppo veloce",
+"Porta delle scarpe speciali"
+],
+"a": 0
+},
+"ph": [
+"Cricetomys",
+"Mina antiuomo",
+"Cambogia"
+]
+},
+{
+"id": "2026-12-31-red-bull",
+"title": "Red Bull: dal camionista thailandese alla Formula 1",
+"cat": "Imprese",
+"name": "Red Bull",
+"day": "2026-12-31",
+"slides": [
+{
+"t": "Red Bull è nata per i camionisti thailandesi",
+"b": "La storia della bevanda che ha inventato un mercato."
+},
+{
+"t": "Un ragazzo povero",
+"b": "Chaleo Yoovidhya nasce in Thailandia da una famiglia povera di origine cinese che allevava anatre. Senza grandi studi, impara il mestiere dei farmaci e apre una sua azienda."
+},
+{
+"big": "1976",
+"t": "Krating Daeng",
+"b": "Lancia una bevanda economica con caffeina, zucchero e taurina. Il nome vuol dire gaur rosso, un grande bovino asiatico. La comprano camionisti e operai che fanno i turni di notte."
+},
+{
+"t": "Un austriaco stanco",
+"b": "Dietrich Mateschitz vende dentifrici per un'azienda tedesca. Nel 1982 è in Thailandia, stanco per il fuso orario. Prova la bevanda e si sente meglio. Capisce che in Europa non esiste niente di simile."
+},
+{
+"big": "500.000 $",
+"t": "Il patto",
+"b": "Nel 1984 i due fondano Red Bull. Mettono mezzo milione di dollari ciascuno e prendono il 49% a testa. Il restante 2% va al figlio di Chaleo."
+},
+{
+"t": "Tre anni di lavoro",
+"b": "Mateschitz cambia la ricetta per i gusti europei, aggiunge le bollicine, sceglie una lattina alta e stretta e uno slogan: Red Bull ti mette le ali. Il 1° aprile 1987 parte in Austria."
+},
+{
+"t": "La vera idea",
+"duo": [
+{
+"k": "Prima",
+"v": "Una bevanda economica per chi lavora"
+},
+{
+"k": "Dopo",
+"v": "Un prodotto caro per chi vuole divertirsi"
+}
+],
+"b": "Quasi lo stesso liquido, un'immagine opposta. È il marketing che crea il valore."
+},
+{
+"t": "Non fa pubblicità, fa spettacolo",
+"steps": [
+{
+"k": "1987",
+"v": "Lancio in Austria"
+},
+{
+"k": "2005",
+"v": "Prima stagione in Formula 1 con una squadra propria"
+},
+{
+"k": "2010",
+"v": "Primo titolo mondiale in Formula 1"
+},
+{
+"k": "2012",
+"v": "Felix Baumgartner si lancia da circa 39 km di altezza"
+}
+]
+},
+{
+"t": "Le critiche",
+"b": "I medici invitano alla prudenza con le bevande ricche di caffeina, soprattutto per i ragazzi e mescolate all'alcol. In alcuni Paesi la vendita è stata a lungo limitata."
+},
+{
+"big": "13,97 mld",
+"t": "Le lattine nel 2025",
+"b": "È il numero dichiarato dall'azienda per un solo anno. Il fatturato è di circa 12,2 miliardi di euro. Mateschitz è morto nel 2022."
+},
+{
+"t": "La lezione",
+"b": "Mateschitz non ha inventato la bevanda. Ha visto qualcosa che funzionava in un posto e ha capito come raccontarlo in un altro."
+}
+],
+"src": [
+{
+"t": "Red Bull, storia dell'azienda",
+"u": "https://www.redbull.com/in-en/energydrink/history-of-red-bull"
+},
+{
+"t": "loveMONEY",
+"u": "https://www.lovemoney.com/galleries/amp/355246/revealed-how-red-bull-became-a-billiondollar-empire"
+}
+],
+"facts": [
+"La bevanda originale si chiama Krating Daeng ed è thailandese.",
+"I fondatori misero 500.000 dollari a testa.",
+"Red Bull è partita in Austria il 1° aprile 1987.",
+"Nel 2025 ha venduto quasi 14 miliardi di lattine."
+],
+"theme": "Conta di più il prodotto o come lo racconti?",
+"a": "Il prodotto. Se la bevanda non avesse dato un effetto che la gente sentiva, nessuna pubblicità l'avrebbe tenuta in piedi per quarant'anni.",
+"b": "Il racconto. La ricetta esisteva già e costava poco: a renderla un colosso sono stati lattina, prezzo, sport e slogan.",
+"hard": "Perché Red Bull compra squadre sportive invece di fare solo spot?",
+"quiz": {
+"q": "Come si chiamava la bevanda originale?",
+"o": [
+"Taurina Gold",
+"Krating Daeng",
+"Blendax"
+],
+"a": 1
+},
+"ph": [
+"Red Bull",
+"Bos gaurus",
+"Fuschl am See"
+]
+},
+{
+"id": "2026-12-31-torre-venduta",
+"title": "Come vendere la Torre Eiffel a un rottamaio",
+"cat": "Curiosità",
+"name": "La truffa della Torre Eiffel",
+"day": "2026-12-31",
+"slides": [
+{
+"t": "Un truffatore vendette la Torre Eiffel",
+"b": "Victor Lustig, Parigi, 1925."
+},
+{
+"t": "L'occasione",
+"b": "Lustig legge sul giornale che la torre costa troppo da mantenere. Era nata come struttura provvisoria per l'Esposizione del 1889, e a molti sembrava plausibile che la togliessero."
+},
+{
+"t": "Il trucco",
+"b": "Si finge un funzionario del governo e invita alcuni commercianti di rottami in un hotel di lusso. Dice che la torre sarà venduta come ferro vecchio, ma che è un segreto di Stato."
+},
+{
+"t": "La vittima perfetta",
+"b": "Sceglie André Poisson, nuovo in città e insicuro. Poi gli fa capire che un funzionario guadagna poco. Poisson pensa: vuole una mazzetta, quindi è un vero funzionario. E paga."
+},
+{
+"t": "Il finale",
+"b": "Poisson si vergogna troppo per andare alla polizia. Si racconta che Lustig ci abbia riprovato pochi mesi dopo. Finì ad Alcatraz per dei dollari falsi. Attenzione: molti dettagli vengono da racconti posteriori e non sono certi."
+}
+],
+"src": [
+{
+"t": "Sito ufficiale della Torre Eiffel",
+"u": "https://www.toureiffel.paris/en/news/history-and-culture/who-sold-eiffel-tower"
+},
+{
+"t": "Smithsonian Magazine",
+"u": "https://www.smithsonianmag.com/history/the-smoothest-con-man-that-ever-lived-29861908/"
+}
+],
+"facts": [
+"La truffa è del 1925.",
+"Lustig si fingeva un funzionario del governo.",
+"La torre era nata come struttura provvisoria."
+],
+"quiz": {
+"q": "Che cosa convinse la vittima?",
+"o": [
+"Un documento del presidente",
+"La richiesta di una mazzetta",
+"Una visita alla torre di notte"
+],
+"a": 1
+},
+"ph": [
+"Torre Eiffel",
+"Alcatraz"
+]
+},
+{
+"id": "2026-12-31-crollo-urss",
+"title": "Come è sparito il Paese più grande del mondo",
+"cat": "Politica",
+"name": "Il crollo dell'Unione Sovietica",
+"day": "2026-12-31",
+"slides": [
+{
+"t": "Nel 1991 il Paese più grande del mondo è sparito",
+"b": "Il crollo dell'Unione Sovietica, dall'inizio."
+},
+{
+"t": "Che cos'era",
+"b": "L'Unione Sovietica, o URSS, nasce nel 1922 dopo la rivoluzione russa. Univa 15 repubbliche, tra cui Russia, Ucraina e Kazakistan. Comandava un solo partito, quello comunista, e lo Stato possedeva quasi tutta l'economia."
+},
+{
+"t": "Una superpotenza",
+"b": "Dopo la Seconda guerra mondiale controlla l'Europa dell'Est e sfida gli Stati Uniti nella Guerra fredda: decenni di armi, spie e corsa allo spazio, senza mai uno scontro diretto."
+},
+{
+"t": "Le crepe",
+"duo": [
+{
+"k": "Forte fuori",
+"v": "Migliaia di testate nucleari e un esercito enorme"
+},
+{
+"k": "Debole dentro",
+"v": "File per il cibo, tecnologia in ritardo, poca libertà"
+}
+],
+"b": "Molte entrate dipendevano dal petrolio, e negli anni '80 il prezzo crolla."
+},
+{
+"big": "1985",
+"t": "Arriva Gorbaciov",
+"b": "Mikhail Gorbaciov, 54 anni, diventa il capo. Vuole salvare il sistema riformandolo. Le sue parole d'ordine sono perestrojka, cioè ristrutturazione dell'economia, e glasnost, cioè trasparenza."
+},
+{
+"t": "L'effetto a sorpresa",
+"b": "Appena si può parlare, la gente parla. Nel 1986 c'è Chernobyl, e nel 1989 finisce la guerra persa in Afghanistan. Nello stesso anno cade il Muro di Berlino e Gorbaciov non manda i carri armati."
+},
+{
+"t": "Il 1991, passo per passo",
+"steps": [
+{
+"k": "Marzo",
+"v": "In un referendum la maggioranza vuole un'Unione rinnovata, ma sei repubbliche non partecipano"
+},
+{
+"k": "19 agosto",
+"v": "Dei comunisti contrari alle riforme tentano un colpo di Stato"
+},
+{
+"k": "22 agosto",
+"v": "Il colpo di Stato è fallito"
+},
+{
+"k": "8 dicembre",
+"v": "Russia, Ucraina e Bielorussia dichiarano finita l'URSS"
+},
+{
+"k": "25 dicembre",
+"v": "Gorbaciov si dimette"
+}
+]
+},
+{
+"t": "L'uomo sul carro armato",
+"b": "Durante il colpo di Stato il presidente della Russia, Boris Eltsin, sale su un carro armato e invita a resistere. Da quel momento il potere vero è suo, non più di Gorbaciov."
+},
+{
+"big": "25/12/1991",
+"t": "L'ultima bandiera",
+"b": "La sera di Natale la bandiera rossa viene ammainata dal Cremlino, il palazzo del potere a Mosca. Al suo posto sale quella russa. Nascono 15 Stati indipendenti."
+},
+{
+"t": "Il dopo",
+"b": "Negli anni '90 la Russia passa di colpo al mercato. Pochi si arricchiscono comprando le aziende di Stato, molti perdono lavoro e risparmi. Quel trauma aiuta a capire il consenso di Vladimir Putin, al potere dal 1999-2000."
+},
+{
+"t": "Perché conta oggi",
+"b": "Confini, minoranze e alleanze nate allora sono al centro di molti conflitti di oggi, compresa la guerra in Ucraina."
+}
+],
+"src": [
+{
+"t": "Radio Free Europe, cronologia",
+"u": "https://www.rferl.org/a/soviet-union-collapse-timeline/31487661.html"
+},
+{
+"t": "Michigan State University",
+"u": "https://soviethistory.msu.edu/1991/end-of-the-soviet-union/"
+}
+],
+"facts": [
+"L'URSS è esistita dal 1922 al 1991.",
+"Era formata da 15 repubbliche.",
+"Gorbaciov la guidò dal 1985.",
+"Il colpo di Stato dell'agosto 1991 fallì in tre giorni."
+],
+"theme": "Gorbaciov è stato un eroe o ha perso il controllo?",
+"a": "Ha dato libertà di parola, ha fatto finire la Guerra fredda e non ha usato i carri armati per fermare l'Europa dell'Est: ha evitato una tragedia.",
+"b": "Ha avviato riforme senza un piano solido: l'economia è crollata, lo Stato si è sfasciato e milioni di persone hanno pagato con anni di miseria.",
+"hard": "Perché le riforme pensate per salvare l'URSS l'hanno fatta cadere?",
+"quiz": {
+"q": "Che cosa significa glasnost?",
+"o": [
+"Ristrutturazione",
+"Rivoluzione",
+"Trasparenza"
+],
+"a": 2
+},
+"ph": [
+"Cremlino di Mosca",
+"Piazza Rossa",
+"Muro di Berlino"
+]
+},
+{
+"id": "2026-12-31-balena-esplosa",
+"title": "Cosa succede se fai saltare in aria una balena",
+"cat": "Curiosità",
+"name": "La balena esplosa",
+"day": "2026-12-31",
+"slides": [
+{
+"t": "Fecero saltare in aria una balena. Andò malissimo",
+"b": "Oregon, Stati Uniti, 12 novembre 1970."
+},
+{
+"t": "Il problema",
+"b": "Un capodoglio di circa 14 metri e 7 tonnellate finisce morto su una spiaggia di Florence. Dopo tre giorni la puzza è insopportabile. Le spiagge le gestisce chi si occupa delle strade."
+},
+{
+"big": "450 kg",
+"t": "L'idea geniale",
+"b": "Lo trattano come un masso: venti casse di dinamite. Il piano è ridurlo in pezzetti, così al resto pensano i gabbiani. Un uomo esperto di esplosivi avvisa che la quantità è sbagliata. Non lo ascoltano."
+},
+{
+"t": "Pioggia di grasso",
+"b": "L'esplosione lancia pezzi enormi dappertutto. La gente scappa. Un pezzo schiaccia il tetto di un'auto parcheggiata lontano. Nessun ferito, e buona parte della balena è ancora lì."
+},
+{
+"t": "Hanno imparato",
+"b": "Nel 1979 si spiaggiano 41 capodogli nella stessa zona: stavolta li seppelliscono. Nel 2020 la città ha dedicato un parco alla balena esplosa."
+}
+],
+"src": [
+{
+"t": "Oregon Encyclopedia",
+"u": "https://oregonencyclopedia.org/articles/florence_whale_explosion/"
+},
+{
+"t": "OPB, radio pubblica dell'Oregon",
+"u": "https://opb.org/artsandlife/series/history/florence-oregon-whale-explosion-history"
+}
+],
+"facts": [
+"È successo a Florence, in Oregon, nel 1970.",
+"Usarono circa 450 kg di dinamite.",
+"Oggi le balene spiaggiate lì vengono sepolte."
+],
+"quiz": {
+"q": "Che cosa fu distrutto?",
+"o": [
+"Una casa",
+"Un'auto",
+"Un faro"
+],
+"a": 1
+},
+"ph": [
+"Physeter macrocephalus",
+"Oregon"
+]
+},
+{
+"id": "2026-12-31-tesla",
+"title": "Nikola Tesla: il genio che morì quasi senza soldi",
+"cat": "Personaggi",
+"name": "Nikola Tesla",
+"day": "2026-12-31",
+"slides": [
+{
+"t": "La corrente di casa tua deve molto a Nikola Tesla",
+"b": "Inventore serbo-americano, morto quasi senza un soldo."
+},
+{
+"t": "Da dove viene",
+"b": "Nasce nel 1856 a Smiljan, oggi in Croatia, in una famiglia serba. Il padre è un prete ortodosso e lo vorrebbe prete. Lui sogna l'ingegneria. Studia, ma non finisce il politecnico."
+},
+{
+"big": "1884",
+"t": "New York",
+"b": "Arriva in America e lavora per Thomas Edison, l'inventore più famoso del mondo. Dura pochi mesi. Tesla racconterà che gli avevano promesso 50.000 dollari per migliorare delle macchine e poi gli dissero che era uno scherzo."
+},
+{
+"t": "Due tipi di corrente",
+"duo": [
+{
+"k": "Continua, quella di Edison",
+"v": "Allora servivano centrali ogni pochi chilometri"
+},
+{
+"k": "Alternata, quella di Tesla",
+"v": "Si alza di tensione e viaggia lontano perdendo poco"
+}
+],
+"b": "Mancava un buon motore a corrente alternata. Tesla lo inventa."
+},
+{
+"t": "L'alleato",
+"b": "Nel 1888 l'imprenditore George Westinghouse compra il diritto di usare i suoi brevetti. Comincia la guerra delle correnti: Edison sostiene che l'alternata sia pericolosa e fa di tutto per screditarla."
+},
+{
+"t": "La vittoria",
+"steps": [
+{
+"k": "1888",
+"v": "Westinghouse prende i brevetti"
+},
+{
+"k": "1893",
+"v": "L'alternata illumina la grande esposizione di Chicago"
+},
+{
+"k": "1896",
+"v": "L'energia delle cascate del Niagara arriva a Buffalo"
+}
+]
+},
+{
+"t": "Il contratto strappato",
+"b": "Westinghouse è in difficoltà e i compensi dovuti a Tesla sono enormi. Secondo il racconto tradizionale lui vi rinuncia. Se li avesse tenuti sarebbe stato ricchissimo."
+},
+{
+"big": "57 metri",
+"t": "La torre dei sogni",
+"b": "Dal 1901 costruisce a Wardenclyffe, vicino a New York, una torre per mandare messaggi e perfino energia senza fili. I soldi li mette il banchiere J.P. Morgan. Poi smette, e il progetto muore."
+},
+{
+"t": "E la radio?",
+"b": "Marconi ottiene il Nobel nel 1909. Nel 1943 la Corte Suprema americana annulla in parte i brevetti di Marconi, anche per lavori precedenti di Tesla e altri. Chi abbia inventato la radio è ancora discusso: fu un lavoro di molti."
+},
+{
+"t": "Gli ultimi anni",
+"b": "Vive da solo in albergo, dà da mangiare ai piccioni e annuncia armi mai costruite. Muore il 7 gennaio 1943 in una stanza d'hotel a New York."
+},
+{
+"t": "Genio e mito",
+"b": "Su internet gli attribuiscono di tutto, dall'energia gratis al laser. Il merito vero basta: il suo sistema a corrente alternata è alla base della rete elettrica del mondo."
+}
+],
+"src": [
+{
+"t": "Smithsonian Magazine",
+"u": "https://www.smithsonianmag.com/innovation/extraordinary-life-nikola-tesla-180967758/"
+},
+{
+"t": "American Physical Society",
+"u": "https://aps.org/publications/apsnews/200305/history.cfm"
+}
+],
+"facts": [
+"Nacque nel 1856 a Smiljan, oggi Croatia.",
+"Lavorò per Edison nel 1884.",
+"Il suo motore usa la corrente alternata.",
+"Morì a New York il 7 gennaio 1943."
+],
+"theme": "Un genio ha bisogno di saper fare affari?",
+"a": "Sì. Edison e Westinghouse hanno cambiato il mondo perché sapevano trovare soldi e vendere: senza quello le idee restano nel cassetto.",
+"b": "No. Tesla ha cambiato il mondo lo stesso: agli affari ci può pensare un altro, ma le idee vere non si comprano.",
+"hard": "Perché la corrente alternata ha battuto la continua?",
+"quiz": {
+"q": "Chi comprò l'uso dei brevetti di Tesla?",
+"o": [
+"Edison",
+"Westinghouse",
+"Marconi"
+],
+"a": 1
+},
+"ph": [
+"Bobina di Tesla",
+"Wardenclyffe Tower",
+"Cascate del Niagara",
+"Smiljan"
+]
+},
+{
+"id": "2026-12-31-maratona-1904",
+"title": "1904: auto, veleno e cani randagi alle Olimpiadi",
+"cat": "Curiosità",
+"name": "La maratona più assurda",
+"day": "2026-12-31",
+"slides": [
+{
+"t": "La maratona vinta in auto, o quasi",
+"b": "Olimpiadi di St. Louis, 1904."
+},
+{
+"t": "Una pessima idea",
+"b": "Si corre d'estate, con un caldo terribile, su strade sterrate piene di polvere. Gli organizzatori danno pochissima acqua. Partono in 32 e arrivano in 14."
+},
+{
+"t": "Primo: l'imbroglione",
+"b": "Fred Lorz ha i crampi, sale su un'auto e fa ciao al pubblico. L'auto si rompe, lui scende e taglia il traguardo per primo. Lo scoprono quando stanno per premiarlo."
+},
+{
+"t": "Il vero vincitore",
+"b": "Thomas Hicks è così distrutto che gli danno stricnina, oggi nota come veleno per topi, con albume e brandy. Allora non era vietato. Arriva sorretto dai suoi, quasi svenuto."
+},
+{
+"t": "Gli altri",
+"b": "Il postino cubano Félix Carvajal corre con scarpe normali, mangia mele guaste, sta male, fa un pisolino e arriva quarto. Un sudafricano, Len Taunyane, finisce fuori strada inseguito dai cani."
+}
+],
+"src": [
+{
+"t": "Comitato Olimpico Internazionale",
+"u": "https://www.olympics.com/ioc/news/the-strange-case-of-the-st-louis-1904-marathon"
+},
+{
+"t": "Smithsonian Magazine",
+"u": "https://www.smithsonianmag.com/history/how-the-1904-marathon-became-one-of-the-weirdest-olympic-events-of-all-time-14910747/"
+}
+],
+"facts": [
+"Partirono in 32 e arrivarono in 14.",
+"Lorz fece una parte del percorso in auto.",
+"Hicks vinse in 3 ore e 28 minuti."
+],
+"quiz": {
+"q": "Come arrivò Carvajal dopo mele e pisolino?",
+"o": [
+"Quarto",
+"Ultimo",
+"Non arrivò"
+],
+"a": 0
+},
+"ph": [
+"Giochi della III Olimpiade",
+"Saint Louis"
+]
+},
+{
+"id": "2026-12-31-giulio-cesare",
+"title": "Giulio Cesare: dai pirati alle 23 pugnalate",
+"cat": "Storia antica",
+"name": "Giulio Cesare",
+"day": "2026-12-31",
+"slides": [
+{
+"t": "Giulio Cesare non è mai stato imperatore",
+"b": "Ma ha chiuso la Repubblica e aperto la strada agli imperatori."
+},
+{
+"t": "Roma prima di lui",
+"b": "Nel 100 a.C. Roma è una repubblica. Comandano il Senato, cioè le grandi famiglie, e due consoli che cambiano ogni anno. Nessuno deve avere troppo potere. Ma le conquiste hanno creato generali ricchissimi con eserciti fedeli a loro."
+},
+{
+"t": "Un nobile senza soldi",
+"b": "Cesare nasce in una famiglia antica ma non potente. Da giovane rischia la vita perché è dalla parte sbagliata rispetto a Silla, il dittatore del momento."
+},
+{
+"big": "75 a.C.",
+"t": "I pirati",
+"b": "Lo rapiscono e chiedono 20 talenti. Lui si offende e dice di valerne almeno 50. Promette che li farà crocifiggere, e loro ridono. Una volta libero torna con delle navi e lo fa davvero."
+},
+{
+"t": "L'accordo a tre",
+"b": "Nel 60 a.C. si allea con Pompeo, il generale più famoso, e Crasso, tra gli uomini più ricchi di Roma. È il primo triumvirato: un patto privato per dividersi il potere."
+},
+{
+"big": "58-50 a.C.",
+"t": "La Gallia",
+"b": "Conquista quasi tutta la Francia e il Belgio di oggi e sconfigge il capo gallo Vercingetorige. Diventa ricco e amatissimo dai soldati. Il prezzo è altissimo: i morti e gli schiavi furono probabilmente centinaia di migliaia."
+},
+{
+"t": "Il Rubicone",
+"b": "Crasso è morto e Pompeo si è schierato con il Senato, che ordina a Cesare di lasciare l'esercito. Nel gennaio del 49 a.C. lui attraversa con i soldati il Rubicone, il confine vietato. È guerra civile."
+},
+{
+"t": "La guerra e il potere",
+"steps": [
+{
+"k": "49 a.C.",
+"v": "Entra in Italia, Pompeo fugge"
+},
+{
+"k": "48 a.C.",
+"v": "Lo batte a Farsalo, in Grecia. Pompeo viene ucciso in Egitto"
+},
+{
+"k": "47 a.C.",
+"v": "Appoggia Cleopatra come regina d'Egitto"
+},
+{
+"k": "44 a.C.",
+"v": "È dittatore a vita"
+}
+]
+},
+{
+"t": "Cosa ha cambiato",
+"b": "Dà terre ai veterani, allarga la cittadinanza e riforma il calendario: anno di 365 giorni con uno in più ogni quattro. Il mese di luglio porta il suo nome."
+},
+{
+"big": "23",
+"t": "Le pugnalate",
+"b": "Il 15 marzo del 44 a.C., le Idi di marzo, circa 60 congiurati lo uccidono durante una riunione del Senato. Li guidano Bruto e Cassio. Temono che voglia diventare re."
+},
+{
+"t": "L'effetto contrario",
+"b": "Volevano salvare la Repubblica e l'hanno finita. Dopo altre guerre civili vince Ottaviano, l'erede adottato da Cesare, che nel 27 a.C. diventa Augusto, il primo imperatore. Da Cesare vengono le parole Kaiser e zar."
+}
+],
+"src": [
+{
+"t": "World History Encyclopedia",
+"u": "https://www.worldhistory.org/Julius_Caesar/"
+},
+{
+"t": "National Geographic",
+"u": "https://www.nationalgeographic.com/culture/article/julius-caesar"
+}
+],
+"facts": [
+"Attraversò il Rubicone nel gennaio del 49 a.C.",
+"Fu ucciso il 15 marzo del 44 a.C.",
+"Non fu mai imperatore: il primo fu Augusto.",
+"Kaiser e zar derivano dal suo nome."
+],
+"theme": "Cesare ha distrutto la Repubblica o era già morta?",
+"a": "L'ha distrutta lui: ha portato l'esercito contro il suo Stato e si è preso un potere senza limiti e senza scadenza.",
+"b": "Era già malata: da decenni i generali si facevano guerra e il Senato difendeva i privilegi di pochi. Lui è stato l'effetto, non la causa.",
+"hard": "Perché uccidere Cesare non ha salvato la Repubblica?",
+"quiz": {
+"q": "Chi fu il primo imperatore romano?",
+"o": [
+"Giulio Cesare",
+"Pompeo",
+"Augusto"
+],
+"a": 2
+},
+"ph": [
+"Foro di Cesare",
+"Rubicone",
+"Largo di Torre Argentina",
+"Alesia"
+]
+},
+{
+"id": "2026-12-31-turco-scacchi",
+"title": "Il robot del 1770 che giocava a scacchi",
+"cat": "Curiosità",
+"name": "Il robot che batté Napoleone",
+"day": "2026-12-31",
+"slides": [
+{
+"t": "Un robot del 1770 batteva tutti a scacchi",
+"b": "Sfidò anche Napoleone. Ma c'era un trucco."
+},
+{
+"t": "La meraviglia",
+"b": "L'inventore Wolfgang von Kempelen lo mostra all'imperatrice Maria Teresa d'Austria. È un manichino vestito da turco, seduto a un mobile pieno di ingranaggi. Muove i pezzi da solo e quasi sempre vince."
+},
+{
+"t": "In tournée",
+"b": "Gira l'Europa e l'America. Gioca con Benjamin Franklin e nel 1809 con Napoleone. Si racconta che Napoleone provò a barare e che il Turco rimise a posto il pezzo."
+},
+{
+"t": "Il trucco",
+"b": "Dentro c'era una persona, un ottimo giocatore. Prima della partita aprivano gli sportelli per far vedere che era vuoto, e lui scivolava da una parte all'altra su un sedile mobile. Dei magneti gli mostravano le mosse."
+},
+{
+"t": "Il finale",
+"b": "Brucia in un incendio a Filadelfia nel 1854. Nel 2005 Amazon ha chiamato Mechanical Turk il suo servizio in cui delle persone fanno piccoli lavori che sembrano svolti dal computer."
+}
+],
+"src": [
+{
+"t": "History.com",
+"u": "https://www.history.com/articles/how-a-phony-18th-century-chess-robot-fooled-the-world"
+},
+{
+"t": "Heinz Nixdorf MuseumsForum",
+"u": "https://hnf.de/en/permanent-exhibition/exhibition-areas/the-mechanization-of-information-technology/early-automatons-miracles-of-technology/wolfgang-von-kempelens-chess-turk.html"
+}
+],
+"facts": [
+"Fu presentato nel 1770 a Vienna.",
+"Dentro c'era un giocatore nascosto.",
+"Fu distrutto in un incendio nel 1854."
+],
+"quiz": {
+"q": "Come faceva il Turco a vincere?",
+"o": [
+"Con un orologio programmato",
+"Con una persona nascosta dentro",
+"Con delle calamite automatiche"
+],
+"a": 1
+},
+"ph": [
+"Il Turco",
+"Scacchi",
+"Castello di Schönbrunn"
+]
+},
+{
+"id": "2026-12-31-crisi-2008",
+"title": "La crisi del 2008 spiegata dall'inizio",
+"cat": "Economia",
+"name": "La crisi del 2008",
+"day": "2026-12-31",
+"slides": [
+{
+"t": "Nel 2008 dei mutui americani fecero tremare il mondo",
+"b": "La grande crisi finanziaria, senza parole difficili."
+},
+{
+"t": "Partiamo dal mutuo",
+"b": "Per comprare casa chiedi soldi alla banca e li restituisci per anni con gli interessi. Se non paghi, la banca si prende la casa. Di solito quindi presta solo a chi può restituire."
+},
+{
+"t": "Il denaro facile",
+"b": "Nei primi anni 2000 la Federal Reserve, la banca centrale americana, tiene i tassi molto bassi. Prestare costa poco, le case salgono di prezzo e tutti pensano che saliranno per sempre."
+},
+{
+"t": "I mutui subprime",
+"b": "Si comincia a prestare anche a chi ha redditi bassi o ha già avuto problemi con i debiti. Il ragionamento era: se non paga, rivendiamo la casa, che nel frattempo vale di più."
+},
+{
+"t": "Il rischio cambia mani",
+"steps": [
+{
+"k": "1",
+"v": "La banca concede mille mutui"
+},
+{
+"k": "2",
+"v": "Li impacchetta in un titolo e lo vende"
+},
+{
+"k": "3",
+"v": "Le agenzie di rating, che danno i voti ai titoli, lo giudicano sicuro"
+},
+{
+"k": "4",
+"v": "Lo comprano banche e fondi di tutto il mondo"
+}
+]
+},
+{
+"t": "Il difetto",
+"b": "Chi concedeva il mutuo incassava subito e passava il rischio a un altro. Così nessuno controllava davvero se la gente potesse pagare."
+},
+{
+"t": "Il meccanismo si rompe",
+"duo": [
+{
+"k": "I tassi salgono",
+"v": "Dal 2004 al 2006 passano dall'1% al 5,25% e le rate aumentano"
+},
+{
+"k": "Le case scendono",
+"v": "Chi non paga non può nemmeno rivendere"
+}
+],
+"b": "I titoli costruiti sui mutui perdono valore, e nessuno sa più quale banca ne è piena."
+},
+{
+"big": "15/9/2008",
+"t": "Fallisce Lehman",
+"b": "Lehman Brothers, banca d'affari con oltre 150 anni di storia, chiude con più di 600 miliardi di dollari di debiti. Lo Stato non la salva. Le banche smettono di fidarsi e di prestarsi soldi."
+},
+{
+"big": "700 mld $",
+"t": "Il salvataggio",
+"b": "A ottobre il Congresso americano approva un piano da 700 miliardi. A settembre, il giorno dopo Lehman, aveva già salvato il gigante delle assicurazioni AIG, con un prestito da 85 miliardi."
+},
+{
+"t": "Arriva da noi",
+"b": "Senza prestiti le aziende si fermano e licenziano. In Europa la crisi si trasforma in crisi dei debiti pubblici: Grecia, Irlanda, Portogallo, Spagna e Italia sono sotto pressione. In Italia il culmine è l'autunno 2011."
+},
+{
+"t": "Cosa è rimasto",
+"b": "Le banche oggi devono tenere più capitale di riserva. Ma molti hanno perso casa e lavoro, mentre pochissimi banchieri sono finiti sotto processo. Quella rabbia ha cambiato la politica in tanti Paesi."
+}
+],
+"src": [
+{
+"t": "EBSCO, Financial crisis of 2008",
+"u": "https://www.ebsco.com/research-starters/history/financial-crisis-2008"
+},
+{
+"t": "History.com, cronologia",
+"u": "https://www.history.com/topics/21st-century/great-recession-timeline"
+},
+{
+"t": "Nasdaq",
+"u": "https://www.nasdaq.com/articles/a-short-history-of-the-great-recession"
+}
+],
+"facts": [
+"Lehman Brothers fallì il 15 settembre 2008.",
+"I subprime erano mutui a clienti rischiosi.",
+"Il piano americano di salvataggio valeva 700 miliardi.",
+"I tassi americani salirono dall'1% al 5,25%."
+],
+"theme": "Era giusto salvare le banche con soldi pubblici?",
+"a": "Sì. Senza salvataggi sarebbero saltati conti, stipendi e aziende: il conto per la gente comune sarebbe stato molto più alto.",
+"b": "No. Così chi rischia si tiene i guadagni e scarica le perdite sugli altri, e la prossima volta rischierà di nuovo.",
+"hard": "Perché vendere il mutuo a qualcun altro ha reso le banche meno prudenti?",
+"quiz": {
+"q": "Che cosa fallì il 15 settembre 2008?",
+"o": [
+"Lehman Brothers",
+"AIG",
+"La Federal Reserve"
+],
+"a": 0
+},
+"ph": [
+"Wall Street",
+"Lehman Brothers",
+"Federal Reserve"
+]
+},
+{
+"id": "2026-12-31-talpa-nuda",
+"title": "L'animale brutto che non invecchia",
+"cat": "Curiosità",
+"name": "L'eterocefalo glabro",
+"day": "2026-12-31",
+"slides": [
+{
+"t": "È brutto, nudo e quasi non invecchia",
+"b": "L'eterocefalo glabro, detto anche ratto talpa nudo."
+},
+{
+"t": "Vive come un'ape",
+"b": "Sta in gallerie sotto terra nell'Africa orientale. La colonia ha una sola regina che fa i figli. Gli altri scavano, cercano cibo e fanno la guardia. Tra i mammiferi è quasi un caso unico."
+},
+{
+"big": "Oltre 30",
+"t": "Gli anni che può vivere",
+"b": "Un topo della stessa taglia ne vive due o tre. E secondo uno studio il suo rischio di morire non aumenta con l'età, come succede invece a noi."
+},
+{
+"big": "18 minuti",
+"t": "Senza ossigeno",
+"b": "È quanto ha resistito in laboratorio, perdendo i sensi ma senza danni evidenti. Il suo corpo passa a un altro carburante, il fruttosio, un po' come fanno le piante."
+},
+{
+"t": "Perché lo studiano",
+"b": "Si ammala di tumore molto raramente e non sente certi tipi di dolore, come il bruciore dell'acido. Attenzione: non è immortale, e i segreti sono ancora in gran parte da capire."
+}
+],
+"src": [
+{
+"t": "NPR",
+"u": "https://www.npr.org/sections/health-shots/2019/08/21/751532220/naked-and-unafraid-6-wild-facts-about-naked-mole-rats"
+},
+{
+"t": "PBS",
+"u": "https://www.pbs.org/newshour/science/naked-mole-rats-can-survive-18-minutes-without-oxygen-heres"
+}
+],
+"facts": [
+"Vive oltre 30 anni.",
+"Resiste 18 minuti senza ossigeno.",
+"Ha una regina, come le api."
+],
+"quiz": {
+"q": "Che cosa usa quando manca l'ossigeno?",
+"o": [
+"Il fruttosio",
+"Il ferro",
+"Il grasso della coda"
+],
+"a": 0
+},
+"ph": [
+"Heterocephalus glaber"
+]
+},
+{
+"id": "2026-12-31-unita-italia",
+"title": "Come è nata l'Italia, dall'inizio",
+"cat": "Storia d'Italia",
+"name": "L'Unità d'Italia",
+"day": "2026-12-31",
+"slides": [
+{
+"t": "Nel 1858 l'Italia non esisteva. Nel 1861 sì",
+"b": "La storia dell'Unità, con le sue ombre."
+},
+{
+"t": "Prima: sette Stati",
+"b": "Dopo Napoleone, nel 1815, la penisola è divisa. C'è il Regno di Sardegna dei Savoia, con capitale Torino. Milano e Venezia sono dell'Austria. Al centro c'è il papa, a sud il Regno delle Due Sicilie dei Borbone."
+},
+{
+"t": "I quattro protagonisti",
+"steps": [
+{
+"k": "Mazzini",
+"v": "Il pensatore: vuole una repubblica nata dal popolo"
+},
+{
+"k": "Cavour",
+"v": "Il politico: primo ministro a Torino, tesse alleanze"
+},
+{
+"k": "Garibaldi",
+"v": "Il combattente: guida i volontari"
+},
+{
+"k": "Vittorio Emanuele II",
+"v": "Il re di Sardegna"
+}
+]
+},
+{
+"big": "1848",
+"t": "Il primo tentativo",
+"b": "In mezza Europa scoppiano rivolte. Il Regno di Sardegna attacca l'Austria e perde. Cavour impara la lezione: da soli non si vince, serve una potenza straniera."
+},
+{
+"big": "1859",
+"t": "L'accordo con la Francia",
+"b": "Cavour convince l'imperatore francese Napoleone III. Insieme battono l'Austria e prendono la Lombardia. In cambio la Francia ottiene Nizza e la Savoia. Poi il Centro vota per unirsi."
+},
+{
+"big": "1860",
+"t": "I Mille",
+"b": "A maggio Garibaldi parte da Quarto, vicino a Genova, con poco più di mille volontari. Sbarca a Marsala e in pochi mesi conquista la Sicilia e Napoli contro un esercito molto più grande, ma mal guidato e pieno di diserzioni."
+},
+{
+"t": "L'incontro di Teano",
+"b": "Garibaldi è repubblicano e ha in mano mezzo Paese. Il 26 ottobre 1860 incontra il re vicino a Teano e gli consegna il Sud. Poi torna nella sua isola, Caprera."
+},
+{
+"big": "17/3/1861",
+"t": "Nasce il Regno d'Italia",
+"b": "Capitale Torino, re Vittorio Emanuele II. Mancano ancora Venezia, che arriva nel 1866, e Roma, presa nel 1870 e capitale dal 1871. Trento e Trieste arrivano dopo la Prima guerra mondiale."
+},
+{
+"t": "Un Paese da costruire",
+"duo": [
+{
+"k": "La lingua",
+"v": "Pochi parlavano italiano, quasi tutti il dialetto"
+},
+{
+"k": "La scuola",
+"v": "Circa tre italiani su quattro non sapevano leggere"
+}
+],
+"b": "Nel 1861 votava meno del 2% della popolazione."
+},
+{
+"t": "La parte meno raccontata",
+"b": "Al Sud arrivano nuove tasse e la leva obbligatoria, mentre le terre promesse spesso no. Scoppia il brigantaggio: in parte criminalità, in parte rivolta. Lo Stato risponde con l'esercito e la legge marziale. I morti furono migliaia."
+},
+{
+"t": "Cosa resta oggi",
+"b": "Il divario tra Nord e Sud. Gli storici discutono ancora su quanto esistesse prima e quanto sia nato dal modo in cui fu fatta l'Unità."
+}
+],
+"src": [
+{
+"t": "Geopop, la spedizione dei Mille",
+"u": "https://www.geopop.it/la-storia-della-spedizione-dei-mille-la-campagna-di-garibaldi-per-lunificazione-italiana/"
+},
+{
+"t": "Focus Junior, l'Unità d'Italia",
+"u": "https://www.focusjunior.it/scuola/storia/storia-lunita-ditalia/"
+},
+{
+"t": "Studenti.it, cronologia",
+"u": "https://www.studenti.it/l-unita-d-italia.html"
+}
+],
+"facts": [
+"Il Regno d'Italia nasce il 17 marzo 1861.",
+"I Mille partirono da Quarto nel maggio 1860.",
+"Roma diventa capitale nel 1871.",
+"Nizza e la Savoia andarono alla Francia."
+],
+"theme": "L'Unità fu una liberazione o una conquista del Sud?",
+"a": "Una liberazione: finì un regno assoluto, nacque uno Stato con un parlamento e delle leggi, e migliaia di volontari ci credevano davvero.",
+"b": "Una conquista: le leggi del Piemonte furono estese a tutti, le terre non arrivarono e le proteste furono represse con l'esercito.",
+"hard": "Perché Garibaldi, repubblicano, consegnò il Sud a un re?",
+"quiz": {
+"q": "Che cosa ottenne la Francia per l'aiuto?",
+"o": [
+"La Lombardia",
+"Nizza e la Savoia",
+"La Sardegna"
+],
+"a": 1
+},
+"ph": [
+"Palazzo Carignano",
+"Marsala",
+"Teano",
+"Caprera"
+]
+},
+{
+"id": "2026-12-31-dieci-giorni",
+"title": "Il 10 ottobre 1582 non è mai esistito",
+"cat": "Curiosità",
+"name": "I dieci giorni spariti",
+"day": "2026-12-31",
+"slides": [
+{
+"t": "Il 10 ottobre 1582 in Italia non è mai esistito",
+"b": "Andarono a letto il 4 e si svegliarono il 15."
+},
+{
+"t": "Un errore minuscolo",
+"b": "Il calendario di Giulio Cesare contava un anno di 365 giorni e 6 ore. È troppo lungo di circa 11 minuti. Sembra niente, ma fa un giorno ogni 128 anni."
+},
+{
+"t": "Il papa decide",
+"b": "Nel 1582 l'errore è di dieci giorni e la primavera arriva troppo presto. Per la Chiesa è un problema, perché da lì si calcola la Pasqua. Papa Gregorio XIII taglia dieci giorni."
+},
+{
+"t": "La regola nuova",
+"b": "Gli anni come 1700, 1800 e 1900 non sono bisestili. Il 2000 sì, perché si divide per 400. È il calendario che usi ancora."
+},
+{
+"t": "Chi ci ha messo di più",
+"duo": [
+{
+"k": "Regno Unito",
+"v": "1752, undici giorni tolti"
+},
+{
+"k": "Russia",
+"v": "1918"
+}
+],
+"b": "Per questo la rivoluzione russa di ottobre si ricorda a novembre. Le rivolte degli inglesi che rivolevano i giorni rubati, invece, sono quasi certamente un mito."
+}
+],
+"src": [
+{
+"t": "Encyclopedia Virginia",
+"u": "https://encyclopediavirginia.org/entries/the-gregorian-calendar/"
+},
+{
+"t": "Atlas Obscura",
+"u": "https://www.atlasobscura.com/articles/when-the-pope-made-10-days-disappear"
+}
+],
+"facts": [
+"Al 4 ottobre 1582 seguì il 15 ottobre.",
+"Il calendario si chiama gregoriano da papa Gregorio XIII.",
+"Il 1900 non è stato bisestile, il 2000 sì."
+],
+"quiz": {
+"q": "Quale di questi anni non è stato bisestile?",
+"o": [
+"1996",
+"2000",
+"1900"
+],
+"a": 2
+},
+"ph": [
+"Calendario gregoriano",
+"Torre dei Venti (Città del Vaticano)",
+"Basilica di San Pietro in Vaticano"
+]
+},
+{
+"id": "2026-12-31-chernobyl",
+"title": "Chernobyl: cosa è successo davvero quella notte",
+"cat": "Scienza",
+"name": "Chernobyl",
+"day": "2026-12-31",
+"slides": [
+{
+"t": "Chernobyl è esplosa durante una prova di sicurezza",
+"b": "26 aprile 1986, il peggior incidente nucleare della storia."
+},
+{
+"t": "Come funziona una centrale",
+"b": "Gli atomi di uranio si spezzano e liberano calore. Il calore fa bollire l'acqua e il vapore fa girare una turbina. Le barre di controllo servono a frenare: assorbono le particelle che tengono viva la reazione."
+},
+{
+"t": "Dove siamo",
+"b": "Nel nord dell'Ucraina, allora parte dell'Unione Sovietica. Vicino c'è Pripyat, una città nuova costruita per i lavoratori, con circa 49.000 abitanti."
+},
+{
+"t": "I due difetti",
+"duo": [
+{
+"k": "Instabile",
+"v": "A bassa potenza, più vapore voleva dire più reazione"
+},
+{
+"k": "Freno al contrario",
+"v": "Le barre avevano punte di grafite: all'inizio acceleravano"
+}
+],
+"b": "Gli operatori non erano stati informati bene di questi rischi."
+},
+{
+"t": "La prova",
+"b": "Vogliono vedere se la turbina, rallentando, può alimentare le pompe durante un blackout. La prova viene rinviata di ore e tocca al turno di notte, poco preparato. La potenza crolla troppo e la rialzano togliendo quasi tutte le barre."
+},
+{
+"big": "1:23",
+"t": "L'esplosione",
+"b": "Premono il pulsante di emergenza. Le barre scendono, le punte accelerano la reazione e la potenza schizza. Il vapore fa saltare il tetto. Non è stata una bomba atomica: è stata un'esplosione di vapore, seguita da una seconda."
+},
+{
+"t": "I pompieri",
+"b": "Arrivano subito e non sanno delle radiazioni. Due lavoratori muoiono quella notte. Altre 28 persone muoiono nelle settimane dopo per le radiazioni."
+},
+{
+"t": "Il silenzio",
+"b": "Pripyat viene evacuata solo il giorno dopo. Dicono alla gente di prendere poche cose, per tre giorni. Non torneranno più. Il mondo lo scopre il 28 aprile, quando suonano gli allarmi di una centrale in Svezia."
+},
+{
+"big": "600.000",
+"t": "I liquidatori",
+"b": "È circa il numero di soldati, minatori e operai che lavorano per anni alla bonifica. Alcuni potevano restare sul tetto solo pochi secondi o minuti."
+},
+{
+"t": "Quanti morti?",
+"b": "Quelli accertati subito sono 30. Le Nazioni Unite collegano all'incidente migliaia di tumori alla tiroide, quasi tutti curati, in chi era bambino. Le stime sul lungo periodo vanno da poche migliaia a molte di più, e sono discusse."
+},
+{
+"t": "Oggi",
+"b": "L'ultimo reattore si è spento nel 2000. Dal 2016 un enorme arco d'acciaio copre quello esploso. Nella zona vietata sono tornati lupi, alci e cavalli selvatici."
+}
+],
+"src": [
+{
+"t": "World Nuclear Association",
+"u": "https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/chernobyl-accident"
+},
+{
+"t": "Organizzazione Mondiale della Sanità",
+"u": "https://www.who.int/news-room/questions-and-answers/item/radiation-the-chernobyl-accident"
+},
+{
+"t": "Commissione nucleare degli Stati Uniti",
+"u": "https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/chernobyl-bg.html"
+}
+],
+"facts": [
+"L'incidente è del 26 aprile 1986.",
+"Le morti immediate accertate sono 30.",
+"Non fu un'esplosione atomica.",
+"Gorbaciov disse che pesò sulla fine dell'URSS."
+],
+"theme": "Dopo Chernobyl ha senso usare il nucleare?",
+"a": "Sì. Quel reattore aveva difetti che le centrali occidentali non hanno, e per energia prodotta il nucleare causa molte meno morti di carbone e petrolio.",
+"b": "No. Un incidente è raro ma può rovinare un territorio per generazioni, e restano costi alti, tempi lunghi e scorie da custodire.",
+"hard": "Perché il pulsante di emergenza ha peggiorato la situazione?",
+"quiz": {
+"q": "Che cosa fece saltare il reattore?",
+"o": [
+"Una bomba atomica",
+"Il vapore ad altissima pressione",
+"Un terremoto"
+],
+"a": 1
+},
+"ph": [
+"Pryp\"jat'",
+"Centrale nucleare di Černobyl'",
+"Zona di alienazione di Černobyl'"
+]
+},
+{
+"id": "2026-12-31-post-it",
+"title": "Il Post-it è nato da una colla sbagliata",
+"cat": "Curiosità",
+"name": "Il Post-it",
+"day": "2026-12-31",
+"slides": [
+{
+"t": "Il Post-it è nato da un errore",
+"b": "Una colla così scarsa che nessuno la voleva."
+},
+{
+"t": "La colla sbagliata",
+"b": "Nel 1968 Spencer Silver, chimico della 3M, cerca una colla fortissima. Ne ottiene una debole: attacca, ma si stacca subito e senza lasciare segni. Per anni chiede ai colleghi a cosa possa servire."
+},
+{
+"t": "Il coro",
+"b": "Il collega Art Fry canta in chiesa, e i foglietti che usa come segnalibro cadono sempre dal libro dei canti. Nel 1974 pensa alla colla di Silver."
+},
+{
+"t": "Perché gialli?",
+"b": "Per caso: il laboratorio accanto aveva solo carta gialla da buttare."
+},
+{
+"big": "90%",
+"t": "La prova",
+"b": "Le prime vendite vanno male, perché nessuno capisce a cosa servano. Allora li regalano in una città, Boise. Nove persone su dieci dicono che li comprerebbero. Il 6 aprile 1980 arrivano in tutti gli Stati Uniti."
+},
+{
+"t": "La lezione",
+"b": "Dall'invenzione al successo passano 12 anni. A volte non hai un'idea sbagliata: non hai ancora trovato il problema che risolve."
+}
+],
+"src": [
+{
+"t": "Post-it, storia ufficiale",
+"u": "https://post-it.com/3M/en_US/post-it/contact-us/about-us/"
+},
+{
+"t": "MIT, programma Lemelson",
+"u": "https://lemelson.mit.edu/resources/art-fry-spencer-silver"
+}
+],
+"facts": [
+"La colla è del 1968, il lancio del 1980.",
+"Il giallo fu scelto per caso.",
+"L'idea nacque da un segnalibro che cadeva."
+],
+"quiz": {
+"q": "Che cosa cercava l'inventore della colla?",
+"o": [
+"Una colla fortissima",
+"Un segnalibro",
+"Una carta che non si strappa"
+],
+"a": 0
+},
+"ph": [
+"Post-it",
+"3M"
+]
+},
+{
+"id": "2026-12-31-due-coree",
+"title": "Perché esistono due Coree",
+"cat": "Politica",
+"name": "Le due Coree",
+"day": "2026-12-31",
+"slides": [
+{
+"t": "Un solo popolo, due Paesi ancora in guerra",
+"b": "Perché esistono la Corea del Nord e la Corea del Sud."
+},
+{
+"t": "Prima: una sola Corea",
+"b": "Per secoli è un regno unito, con una lingua e una cultura. Nel 1910 il Giappone se la prende e la domina per 35 anni, vietando perfino i nomi coreani negli ultimi anni."
+},
+{
+"big": "38°",
+"t": "Una riga sulla mappa",
+"b": "Nell'agosto 1945 il Giappone perde la guerra. Due giovani ufficiali americani dividono la Corea lungo il 38° parallelo: a nord si arrendono ai sovietici, a sud agli americani. Doveva essere una cosa provvisoria."
+},
+{
+"t": "Nascono due Stati, 1948",
+"duo": [
+{
+"k": "Nord",
+"v": "Comunista, guidato da Kim Il-sung con l'appoggio di Mosca"
+},
+{
+"k": "Sud",
+"v": "Alleato degli Stati Uniti, guidato da Syngman Rhee, anche lui autoritario"
+}
+],
+"b": "Tutti e due dicono di essere l'unica vera Corea."
+},
+{
+"big": "25/6/1950",
+"t": "L'invasione",
+"b": "Il Nord attacca e in tre giorni prende Seul, la capitale del Sud. L'ONU condanna l'attacco e manda truppe, soprattutto americane."
+},
+{
+"t": "Avanti e indietro",
+"steps": [
+{
+"k": "Estate 1950",
+"v": "Il Sud è quasi sconfitto, resta la zona di Busan"
+},
+{
+"k": "Settembre",
+"v": "Gli americani sbarcano a Incheon e ribaltano tutto"
+},
+{
+"k": "Autunno",
+"v": "Arrivano quasi al confine con la Cina"
+},
+{
+"k": "Inverno",
+"v": "La Cina entra in guerra e li respinge"
+},
+{
+"k": "1951-1953",
+"v": "Fronte fermo, trattative infinite"
+}
+]
+},
+{
+"big": "27/7/1953",
+"t": "Una tregua, non la pace",
+"b": "Firmano un armistizio, cioè si smette di sparare. Un trattato di pace non c'è mai stato: tecnicamente sono ancora in guerra. I morti furono circa tre milioni, in gran parte civili."
+},
+{
+"t": "La zona smilitarizzata",
+"b": "Una striscia larga circa 4 km e lunga circa 250 divide i due Paesi. È tra i confini più sorvegliati del mondo. Siccome non ci vive quasi nessuno, è diventata un rifugio per animali rari."
+},
+{
+"t": "Due strade opposte",
+"duo": [
+{
+"k": "Nord",
+"v": "Una famiglia al potere da tre generazioni, economia chiusa, armi nucleari dal 2006"
+},
+{
+"k": "Sud",
+"v": "Dittature fino al 1987, poi democrazia. È il Paese di Samsung, Hyundai e del K-pop"
+}
+],
+"b": "Negli anni '50 erano entrambi poverissimi."
+},
+{
+"t": "Le famiglie divise",
+"b": "Milioni di persone si sono ritrovate da una parte e dall'altra senza potersi scrivere né telefonare. Ci sono stati pochi incontri organizzati, di poche ore, dopo decenni."
+},
+{
+"t": "Perché conta oggi",
+"b": "Il Nord ha missili che possono raggiungere bersagli lontanissimi, e al Sud ci sono ancora migliaia di soldati americani. Uno scontro lì coinvolgerebbe subito Stati Uniti e Cina."
+}
+],
+"src": [
+{
+"t": "Radio Free Europe",
+"u": "https://www.rferl.org/a/forgotten-war-the-korean-conflict-70-years-later/30678009.html"
+},
+{
+"t": "Live Science",
+"u": "https://livescience.com/korean-war"
+},
+{
+"t": "National Geographic",
+"u": "https://www.nationalgeographic.com/history/article/why-korean-war-never-technically-ended"
+}
+],
+"facts": [
+"La Corea è stata divisa nel 1945 lungo il 38° parallelo.",
+"La guerra iniziò il 25 giugno 1950.",
+"Nel 1953 fu firmata una tregua, non la pace.",
+"Il Sud è una democrazia dal 1987."
+],
+"theme": "Con la Corea del Nord meglio le sanzioni o il dialogo?",
+"a": "Le sanzioni: senza pressione il regime prende gli aiuti e continua con le armi, come è già successo dopo accordi precedenti.",
+"b": "Il dialogo: decenni di sanzioni non hanno fermato le bombe e pesano sulla gente comune. Parlare riduce il rischio di un errore fatale.",
+"hard": "Come mai due Paesi con lo stesso popolo sono diventati così diversi?",
+"quiz": {
+"q": "Come è finita la guerra di Corea?",
+"o": [
+"Con un trattato di pace",
+"Con la vittoria del Sud",
+"Con una tregua"
+],
+"a": 2
+},
+"ph": [
+"Zona demilitarizzata coreana",
+"Seul",
+"Pyongyang",
+"Panmunjeom"
+]
+},
+{
 "id": "2026-12-31-pittima",
 "title": "11 giorni di volo senza mai fermarsi",
 "cat": "Curiosità",
