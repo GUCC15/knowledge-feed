@@ -1,6 +1,3306 @@
 {
 "posts": [
 {
+"title": "Come fa un vulcano a esplodere?",
+"name": "Il vulcano",
+"cat": "Scienza",
+"facts": [
+"Il magma sale perché è più leggero della roccia.",
+"Sono i gas a dare la forza all'esplosione.",
+"Magma fluido: lava. Magma denso: esplosione."
+],
+"quiz": {
+"q": "Che cosa fa esplodere un vulcano?",
+"o": [
+"Il gas intrappolato",
+"Il fuoco",
+"La pioggia"
+],
+"a": 0
+},
+"src": [
+{
+"t": "USGS, come eruttano i vulcani",
+"u": "https://www.usgs.gov/faqs/how-do-volcanoes-erupt"
+},
+{
+"t": "British Geological Survey",
+"u": "https://www.bgs.ac.uk/discoveringGeology/hazards/volcanoes/eruptions.html"
+}
+],
+"svg": "<rect x=\"-400\" y=\"-200\" width=\"1160\" height=\"520\" fill=\"#cfe8f7\"/><rect x=\"-400\" y=\"318\" width=\"1160\" height=\"400\" fill=\"#7a5a3c\"/><path d=\"M20 320L142 150H218L340 320Z\" stroke=\"#39424c\" stroke-width=\"4\" fill=\"#8b6f47\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M110 400C96 358 140 342 180 342S264 358 250 400Z\" stroke=\"#39424c\" stroke-width=\"4\" fill=\"#5a2a1c\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g id=\"mag\" opacity=\"0\"><path d=\"M116 398C106 364 146 350 180 350S254 364 244 398Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#e8562a\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><path d=\"M171 350V156H189V350Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#5a2a1c\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><defs><clipPath id=\"co\"><rect x=\"171\" y=\"150\" width=\"18\" height=\"202\"/></clipPath></defs><g clip-path=\"url(#co)\"><g id=\"col\"><rect x=\"171\" y=\"352\" width=\"18\" height=\"210\" fill=\"#e8562a\"/></g></g><g id=\"bol\" opacity=\"0\"><circle cx=\"140\" cy=\"380\" r=\"5\" fill=\"#ffd9a0\" class=\"pu\"/><circle cx=\"166\" cy=\"368\" r=\"4\" fill=\"#ffd9a0\" class=\"pu\"/><circle cx=\"190\" cy=\"378\" r=\"6\" fill=\"#ffd9a0\" class=\"pu\"/><circle cx=\"216\" cy=\"372\" r=\"5\" fill=\"#ffd9a0\" class=\"pu\"/><circle cx=\"180\" cy=\"330\" r=\"4\" fill=\"#ffd9a0\" class=\"pu\"/><circle cx=\"178\" cy=\"290\" r=\"5\" fill=\"#ffd9a0\" class=\"pu\"/><circle cx=\"182\" cy=\"250\" r=\"6\" fill=\"#ffd9a0\" class=\"pu\"/><circle cx=\"179\" cy=\"210\" r=\"7\" fill=\"#ffd9a0\" class=\"pu\"/></g><g id=\"tap\" opacity=\"0\"><rect x=\"166\" y=\"146\" width=\"28\" height=\"26\" fill=\"#39424c\" rx=\"4\"/></g><g id=\"lava\" opacity=\"0\"><path d=\"M180 150C196 176 214 182 226 206S250 262 282 316\" stroke=\"#ff7a2f\" stroke-width=\"15\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M176 152C160 190 140 210 124 246S96 300 84 318\" stroke=\"#ff7a2f\" stroke-width=\"11\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M180 150C196 176 214 182 226 206S250 262 282 316\" stroke=\"#ffd23f\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"fw\"/></g><g id=\"nube\" data-o=\"180 150\" opacity=\"0\"><circle cx=\"180\" cy=\"96\" r=\"34\" fill=\"#6b7682\"/><circle cx=\"146\" cy=\"104\" r=\"26\" fill=\"#7a838b\"/><circle cx=\"214\" cy=\"102\" r=\"28\" fill=\"#7a838b\"/><circle cx=\"166\" cy=\"72\" r=\"26\" fill=\"#8d99a6\"/><circle cx=\"200\" cy=\"72\" r=\"24\" fill=\"#8d99a6\"/><rect x=\"168\" y=\"110\" width=\"24\" height=\"44\" fill=\"#6b7682\"/><circle cx=\"130\" cy=\"130\" r=\"4\" fill=\"#ff7a2f\"/><circle cx=\"228\" cy=\"126\" r=\"4\" fill=\"#ff7a2f\"/><circle cx=\"150\" cy=\"140\" r=\"4\" fill=\"#ff7a2f\"/><circle cx=\"212\" cy=\"140\" r=\"4\" fill=\"#ff7a2f\"/></g><g id=\"piro\" opacity=\"0\"><circle cx=\"228\" cy=\"190\" r=\"16\" fill=\"#8d8078\"/><circle cx=\"250\" cy=\"214\" r=\"20\" fill=\"#8d8078\"/><circle cx=\"274\" cy=\"244\" r=\"23\" fill=\"#8d8078\"/><circle cx=\"300\" cy=\"276\" r=\"25\" fill=\"#8d8078\"/><circle cx=\"330\" cy=\"302\" r=\"24\" fill=\"#8d8078\"/><path d=\"M224 176L330 290\" stroke=\"#ff7a2f\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"fw\"/></g>",
+"clips": [
+{
+"cap": "Un vulcano dorme per secoli, poi esplode. Come fa?",
+"tag": "dorme, poi esplode",
+"tc": "y"
+},
+{
+"cap": "Sotto terra, in alcuni punti, la roccia fonde. Si chiama magma.",
+"big": "MAGMA",
+"cam": [
+180,
+350,
+1.4
+],
+"set": [
+{},
+{
+"mag": {
+"o": 1
+}
+}
+]
+},
+{
+"cap": "È più leggero della roccia intorno, quindi tende a salire.",
+"cam": [
+180,
+290,
+1.2
+],
+"set": [
+{},
+{
+"col": {
+"y": -90,
+"d": 2.5
+}
+}
+],
+"tag": "più leggero, sale",
+"tc": "y"
+},
+{
+"cap": "Si ferma in una specie di serbatoio, e lì si accumula.",
+"big": "CAMERA MAGMATICA",
+"cam": [
+180,
+350,
+1.4
+]
+},
+{
+"cap": "Dentro ha dei gas disciolti. Come una bottiglia di acqua gassata.",
+"set": [
+{
+"bol": {
+"o": 1
+}
+}
+],
+"tag": "gas nascosti",
+"tc": "y"
+},
+{
+"cap": "Salendo, la pressione cala. I gas formano bolle, e le bolle spingono.",
+"cam": [
+180,
+260,
+1.1
+],
+"set": [
+{
+"col": {
+"y": -150,
+"d": 2
+}
+}
+],
+"tag": "le bolle spingono",
+"tc": "r"
+},
+{
+"cap": "Se il magma è fluido, il gas scappa facilmente. La lava cola piano, come alle Hawaii.",
+"cam": [
+180,
+240,
+1
+],
+"set": [
+{
+"col": {
+"y": -205,
+"d": 1
+}
+},
+{
+"lava": {
+"o": 1,
+"d": 1.5
+}
+}
+],
+"tag": "fluido: cola",
+"tc": "g"
+},
+{
+"cap": "Se invece è denso e appiccicoso, il gas resta intrappolato.",
+"cam": [
+180,
+220,
+1.2
+],
+"set": [
+{
+"lava": {
+"o": 0
+},
+"col": {
+"y": -175
+}
+},
+{
+"tap": {
+"o": 1
+}
+}
+],
+"tag": "denso: fa da tappo",
+"tc": "r"
+},
+{
+"cap": "La pressione cresce, finché il tappo salta.",
+"big": "ESPLOSIONE",
+"mark": "no",
+"cam": [
+180,
+220,
+1
+],
+"set": [
+{},
+{
+"tap": {
+"o": 0
+},
+"col": {
+"y": -205,
+"d": 0.2
+},
+"nube": {
+"o": 1,
+"s": 1.1,
+"d": 0.4
+}
+}
+]
+},
+{
+"cap": "Il pericolo più grande spesso non è la lava. È una nube di gas, cenere e roccia che corre giù dal fianco.",
+"cam": [
+210,
+230,
+1.1
+],
+"set": [
+{},
+{
+"piro": {
+"o": 1,
+"d": 1
+}
+}
+],
+"tag": "nube ardente",
+"tc": "r"
+},
+{
+"cap": "Può superare gli ottocento gradi, ed è troppo veloce per scappare a piedi.",
+"mark": "no",
+"tag": "oltre 800 gradi",
+"tc": "r"
+},
+{
+"cap": "Per questo i vulcani si sorvegliano. Terremoti, gas e terreno che si gonfia possono avvisare.",
+"mark": "ok",
+"cam": [
+180,
+240,
+1
+],
+"set": [
+{
+"piro": {
+"o": 0
+},
+"nube": {
+"o": 0
+},
+"bol": {
+"o": 0
+}
+}
+],
+"tag": "si tengono d'occhio",
+"tc": "g"
+}
+],
+"id": "v-vulcano",
+"day": "2026-12-31",
+"vo": "https://raw.githubusercontent.com/GUCC15/knowledge-feed/main/v/"
+},
+{
+"title": "Come nasce una legge in Italia?",
+"name": "Come nasce una legge",
+"cat": "Politica",
+"facts": [
+"Camera e Senato devono approvare lo stesso testo.",
+"Il Presidente può rinviare la legge una volta.",
+"Di norma entra in vigore dopo 15 giorni."
+],
+"quiz": {
+"q": "Che cosa succede se il Senato cambia una parola?",
+"o": [
+"Il testo torna alla Camera",
+"La legge passa lo stesso",
+"Decide il governo"
+],
+"a": 0
+},
+"src": [
+{
+"t": "Senato, articolo 73 della Costituzione",
+"u": "https://www.senato.it/istituzione/la-costituzione/parte-ii/titolo-i/sezione-ii/articolo-73"
+},
+{
+"t": "Portale europeo della giustizia",
+"u": "https://e-justice.europa.eu/pdf-export/2467_it"
+}
+],
+"svg": "<g id=\"due\" opacity=\"0\"><g transform=\"translate(92 230) scale(1.1)\"><path d=\"M-46 -22L0 -48L46 -22Z\" stroke=\"#39424c\" stroke-width=\"3\" fill=\"#dfe6ec\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-38\" y=\"-20\" width=\"10\" height=\"38\" fill=\"#dfe6ec\" stroke=\"#39424c\" stroke-width=\"2\"/><rect x=\"-18\" y=\"-20\" width=\"10\" height=\"38\" fill=\"#dfe6ec\" stroke=\"#39424c\" stroke-width=\"2\"/><rect x=\"2\" y=\"-20\" width=\"10\" height=\"38\" fill=\"#dfe6ec\" stroke=\"#39424c\" stroke-width=\"2\"/><rect x=\"22\" y=\"-20\" width=\"10\" height=\"38\" fill=\"#dfe6ec\" stroke=\"#39424c\" stroke-width=\"2\"/><rect x=\"-46\" y=\"18\" width=\"92\" height=\"10\" fill=\"#dfe6ec\" stroke=\"#39424c\" stroke-width=\"3\"/></g><g transform=\"translate(268 230) scale(1.1)\"><path d=\"M-46 -22L0 -48L46 -22Z\" stroke=\"#39424c\" stroke-width=\"3\" fill=\"#dfe6ec\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-38\" y=\"-20\" width=\"10\" height=\"38\" fill=\"#dfe6ec\" stroke=\"#39424c\" stroke-width=\"2\"/><rect x=\"-18\" y=\"-20\" width=\"10\" height=\"38\" fill=\"#dfe6ec\" stroke=\"#39424c\" stroke-width=\"2\"/><rect x=\"2\" y=\"-20\" width=\"10\" height=\"38\" fill=\"#dfe6ec\" stroke=\"#39424c\" stroke-width=\"2\"/><rect x=\"22\" y=\"-20\" width=\"10\" height=\"38\" fill=\"#dfe6ec\" stroke=\"#39424c\" stroke-width=\"2\"/><rect x=\"-46\" y=\"18\" width=\"92\" height=\"10\" fill=\"#dfe6ec\" stroke=\"#39424c\" stroke-width=\"3\"/></g><text x=\"92\" y=\"286\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#13202b\">Camera</text><text x=\"268\" y=\"286\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#13202b\">Senato</text><text x=\"92\" y=\"306\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#5f6b77\">400 deputati</text><text x=\"268\" y=\"306\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#5f6b77\">200 senatori</text><text x=\"268\" y=\"322\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#5f6b77\">+ quelli a vita</text></g><g id=\"chi\" opacity=\"0\"><g transform=\"translate(70 240) scale(1.3)\"><circle cx=\"0\" cy=\"-22\" r=\"10\" fill=\"#f0c8a0\" stroke=\"#39424c\" stroke-width=\"2\"/><path d=\"M-15 16C-15 -8 15 -8 15 16Z\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"#e5484d\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(140 240) scale(1.3)\"><circle cx=\"0\" cy=\"-22\" r=\"10\" fill=\"#f0c8a0\" stroke=\"#39424c\" stroke-width=\"2\"/><path d=\"M-15 16C-15 -8 15 -8 15 16Z\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"#4aa8ea\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(220 240) scale(1.3)\"><circle cx=\"0\" cy=\"-22\" r=\"10\" fill=\"#f0c8a0\" stroke=\"#39424c\" stroke-width=\"2\"/><path d=\"M-15 16C-15 -8 15 -8 15 16Z\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"#2fae66\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(290 240) scale(1.3)\"><circle cx=\"0\" cy=\"-22\" r=\"10\" fill=\"#f0c8a0\" stroke=\"#39424c\" stroke-width=\"2\"/><path d=\"M-15 16C-15 -8 15 -8 15 16Z\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"#ff8a3d\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><text x=\"70\" y=\"290\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#13202b\">governo</text><text x=\"140\" y=\"290\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#13202b\">parlam.</text><text x=\"220\" y=\"290\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#13202b\">regioni</text><text x=\"290\" y=\"290\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#13202b\">cittadini</text></g><g id=\"com\" opacity=\"0\"><circle cx=\"180\" cy=\"262\" r=\"56\" fill=\"#a5713d\" stroke=\"#39424c\" stroke-width=\"4\"/><g transform=\"translate(272 268) scale(0.9)\"><circle cx=\"0\" cy=\"-22\" r=\"10\" fill=\"#f0c8a0\" stroke=\"#39424c\" stroke-width=\"2\"/><path d=\"M-15 16C-15 -8 15 -8 15 16Z\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"#e5484d\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(226 334) scale(0.9)\"><circle cx=\"0\" cy=\"-22\" r=\"10\" fill=\"#f0c8a0\" stroke=\"#39424c\" stroke-width=\"2\"/><path d=\"M-15 16C-15 -8 15 -8 15 16Z\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"#4aa8ea\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(134 334) scale(0.9)\"><circle cx=\"0\" cy=\"-22\" r=\"10\" fill=\"#f0c8a0\" stroke=\"#39424c\" stroke-width=\"2\"/><path d=\"M-15 16C-15 -8 15 -8 15 16Z\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"#2fae66\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(88 268) scale(0.9)\"><circle cx=\"0\" cy=\"-22\" r=\"10\" fill=\"#f0c8a0\" stroke=\"#39424c\" stroke-width=\"2\"/><path d=\"M-15 16C-15 -8 15 -8 15 16Z\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"#ff8a3d\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(134 202) scale(0.9)\"><circle cx=\"0\" cy=\"-22\" r=\"10\" fill=\"#f0c8a0\" stroke=\"#39424c\" stroke-width=\"2\"/><path d=\"M-15 16C-15 -8 15 -8 15 16Z\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"#ffd23f\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(226 202) scale(0.9)\"><circle cx=\"0\" cy=\"-22\" r=\"10\" fill=\"#f0c8a0\" stroke=\"#39424c\" stroke-width=\"2\"/><path d=\"M-15 16C-15 -8 15 -8 15 16Z\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"#b58cff\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></g><g id=\"voto\" opacity=\"0\"><rect x=\"100\" y=\"330\" width=\"24\" height=\"24\" fill=\"#2fae66\" rx=\"4\"/><rect x=\"134\" y=\"330\" width=\"24\" height=\"24\" fill=\"#2fae66\" rx=\"4\"/><rect x=\"168\" y=\"330\" width=\"24\" height=\"24\" fill=\"#2fae66\" rx=\"4\"/><rect x=\"202\" y=\"330\" width=\"24\" height=\"24\" fill=\"#e5484d\" rx=\"4\"/><rect x=\"236\" y=\"330\" width=\"24\" height=\"24\" fill=\"#e5484d\" rx=\"4\"/></g><g id=\"qui\" opacity=\"0\"><g transform=\"translate(180 240) scale(1.3)\"><path d=\"M-46 -22L0 -48L46 -22Z\" stroke=\"#39424c\" stroke-width=\"3\" fill=\"#ffe9a8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-38\" y=\"-20\" width=\"10\" height=\"38\" fill=\"#ffe9a8\" stroke=\"#39424c\" stroke-width=\"2\"/><rect x=\"-18\" y=\"-20\" width=\"10\" height=\"38\" fill=\"#ffe9a8\" stroke=\"#39424c\" stroke-width=\"2\"/><rect x=\"2\" y=\"-20\" width=\"10\" height=\"38\" fill=\"#ffe9a8\" stroke=\"#39424c\" stroke-width=\"2\"/><rect x=\"22\" y=\"-20\" width=\"10\" height=\"38\" fill=\"#ffe9a8\" stroke=\"#39424c\" stroke-width=\"2\"/><rect x=\"-46\" y=\"18\" width=\"92\" height=\"10\" fill=\"#ffe9a8\" stroke=\"#39424c\" stroke-width=\"3\"/></g><text x=\"180\" y=\"306\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#13202b\">Quirinale</text></g><g id=\"gaz\" opacity=\"0\"><rect x=\"110\" y=\"170\" width=\"140\" height=\"180\" fill=\"#fff\" rx=\"6\" stroke=\"#39424c\" stroke-width=\"4\"/><text x=\"180\" y=\"200\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#13202b\">GAZZETTA</text><text x=\"180\" y=\"220\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#13202b\">UFFICIALE</text><path d=\"M128 242H232\" stroke=\"#5f6b77\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M128 258H232\" stroke=\"#5f6b77\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M128 274H232\" stroke=\"#5f6b77\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M128 290H232\" stroke=\"#5f6b77\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M128 306H232\" stroke=\"#5f6b77\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M128 322H232\" stroke=\"#5f6b77\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g id=\"cal\" opacity=\"0\"><rect x=\"120\" y=\"180\" width=\"120\" height=\"120\" fill=\"#fff\" rx=\"8\" stroke=\"#39424c\" stroke-width=\"4\"/><rect x=\"120\" y=\"180\" width=\"120\" height=\"28\" fill=\"#e5484d\" rx=\"6\"/><text x=\"180\" y=\"272\" font-size=\"52\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#13202b\">15</text></g><g id=\"va\" opacity=\"0\"><path d=\"M130 170L230 170M220.9 163.8L230 170L220.9 176.2\" stroke=\"#2fae66\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g id=\"to\" opacity=\"0\"><path d=\"M230 340L130 340M139.1 346.2L130 340L139.1 333.8\" stroke=\"#ff8a3d\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g id=\"fir\" opacity=\"0\"><path d=\"M160 150c10-16 16 12 26-4s14 8 26-6\" stroke=\"#2f7de1\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g id=\"leg\"><rect x=\"156\" y=\"108\" width=\"48\" height=\"64\" fill=\"#fff\" rx=\"4\" stroke=\"#39424c\" stroke-width=\"3\"/><text x=\"180\" y=\"128\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#13202b\">LEGGE</text><path d=\"M166 140h28M166 150h28M166 160h18\" stroke=\"#5f6b77\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+"clips": [
+{
+"cap": "Un'idea diventa legge, e vale per tutti. Quale strada fa?",
+"cam": [
+180,
+190,
+1.4
+],
+"tag": "dall'idea alla legge",
+"tc": "y"
+},
+{
+"cap": "Prima qualcuno la propone: il governo, un parlamentare, una regione, o almeno cinquantamila cittadini.",
+"big": "PROPOSTA",
+"cam": [
+180,
+240,
+1
+],
+"set": [
+{
+"chi": {
+"o": 1
+}
+}
+]
+},
+{
+"cap": "Arriva in Parlamento. In Italia ha due camere, con gli stessi poteri.",
+"set": [
+{
+"chi": {
+"o": 0
+},
+"due": {
+"o": 1
+},
+"leg": {
+"x": -88,
+"y": -6
+}
+}
+],
+"tag": "due camere uguali",
+"tc": "y"
+},
+{
+"cap": "Il testo va prima in una commissione, un gruppo piccolo che lo studia e lo corregge.",
+"big": "COMMISSIONE",
+"set": [
+{
+"due": {
+"o": 0
+},
+"com": {
+"o": 1
+},
+"leg": {
+"x": 0,
+"y": 122,
+"s": 1
+}
+}
+]
+},
+{
+"cap": "Poi tutta l'aula discute e vota: prima ogni articolo, poi il testo intero.",
+"set": [
+{
+"com": {
+"o": 0
+},
+"due": {
+"o": 1
+},
+"leg": {
+"x": -88,
+"y": -6
+}
+},
+{
+"voto": {
+"o": 1
+}
+}
+],
+"tag": "si vota",
+"tc": "y"
+},
+{
+"cap": "Se passa, va all'altra camera. Che deve approvare lo stesso identico testo.",
+"set": [
+{
+"voto": {
+"o": 0
+},
+"va": {
+"o": 1
+},
+"leg": {
+"x": 88,
+"y": -6,
+"d": 1.5
+}
+}
+],
+"tag": "testo identico",
+"tc": "r"
+},
+{
+"cap": "Se cambia anche solo una parola, torna indietro. E può andare avanti e indietro più volte.",
+"big": "NAVETTA",
+"set": [
+{
+"va": {
+"o": 0
+},
+"to": {
+"o": 1
+},
+"leg": {
+"x": -88,
+"d": 1.2
+}
+},
+{
+"leg": {
+"x": 88,
+"d": 1.2
+}
+}
+]
+},
+{
+"cap": "Quando il testo è uguale, va al Presidente della Repubblica, che ha un mese per firmare.",
+"set": [
+{
+"due": {
+"o": 0
+},
+"to": {
+"o": 0
+},
+"qui": {
+"o": 1
+},
+"leg": {
+"x": 0,
+"y": 0
+}
+},
+{
+"fir": {
+"o": 1
+}
+}
+],
+"tag": "la firma",
+"tc": "g"
+},
+{
+"cap": "Può anche rimandarla alle camere, una volta, spiegando il perché. Se la riapprovano, deve firmare.",
+"tag": "può rinviarla una volta",
+"tc": "r"
+},
+{
+"cap": "Poi si pubblica, perché tutti possano conoscerla.",
+"big": "PUBBLICATA",
+"set": [
+{
+"qui": {
+"o": 0
+},
+"fir": {
+"o": 0
+},
+"leg": {
+"o": 0
+},
+"gaz": {
+"o": 1
+}
+}
+]
+},
+{
+"cap": "Di norma entra in vigore il quindicesimo giorno dopo la pubblicazione.",
+"mark": "ok",
+"set": [
+{
+"gaz": {
+"o": 0
+},
+"cal": {
+"o": 1
+}
+}
+],
+"tag": "dopo 15 giorni",
+"tc": "g"
+},
+{
+"cap": "C'è chi trova utile il doppio controllo, e chi lo trova troppo lento. Tu che ne pensi?",
+"set": [
+{
+"cal": {
+"o": 0
+},
+"due": {
+"o": 1
+},
+"leg": {
+"o": 1,
+"x": 0,
+"y": 0
+}
+}
+],
+"tag": "controllo o lentezza?",
+"tc": "y"
+}
+],
+"id": "v-legge",
+"day": "2026-12-31",
+"vo": "https://raw.githubusercontent.com/GUCC15/knowledge-feed/main/v/"
+},
+{
+"title": "Come fa la lavatrice a lavare?",
+"name": "La lavatrice",
+"cat": "Scienza",
+"facts": [
+"Il cestello interno gira ed è pieno di buchi.",
+"Il detersivo lega il grasso all'acqua.",
+"Nella centrifuga l'acqua esce dai buchi."
+],
+"quiz": {
+"q": "Che cosa ama una faccia del detersivo?",
+"o": [
+"Il freddo",
+"Il grasso",
+"Il metallo"
+],
+"a": 1
+},
+"src": [
+{
+"t": "Wikipedia, Lavatrice",
+"u": "https://it.wikipedia.org/wiki/Lavatrice"
+}
+],
+"svg": "<rect x=\"56\" y=\"100\" width=\"248\" height=\"296\" fill=\"#f8fafb\" rx=\"12\" stroke=\"#5f6b77\" stroke-width=\"8\"/><rect x=\"74\" y=\"114\" width=\"90\" height=\"22\" fill=\"#dfe6ec\" rx=\"5\"/><circle cx=\"262\" cy=\"125\" r=\"11\" fill=\"#dfe6ec\" stroke=\"#5f6b77\" stroke-width=\"3\"/><circle cx=\"180\" cy=\"262\" r=\"96\" fill=\"#c9d3da\" stroke=\"#5f6b77\" stroke-width=\"6\"/><defs><clipPath id=\"va\"><circle cx=\"180\" cy=\"262\" r=\"92\"/></clipPath></defs><g clip-path=\"url(#va)\"><g id=\"aq\" opacity=\"0\"><rect x=\"80\" y=\"300\" width=\"200\" height=\"90\" fill=\"#7cc4f5\"/><path d=\"M80 300H280\" stroke=\"#d8f0ff\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></g><g id=\"ces\" data-o=\"180 262\"><circle cx=\"180\" cy=\"262\" r=\"82\" fill=\"none\" stroke=\"#39424c\" stroke-width=\"5\"/><circle cx=\"262.0\" cy=\"262.0\" r=\"5\" fill=\"#39424c\"/><circle cx=\"253.9\" cy=\"297.6\" r=\"5\" fill=\"#39424c\"/><circle cx=\"231.1\" cy=\"326.1\" r=\"5\" fill=\"#39424c\"/><circle cx=\"198.2\" cy=\"341.9\" r=\"5\" fill=\"#39424c\"/><circle cx=\"161.8\" cy=\"341.9\" r=\"5\" fill=\"#39424c\"/><circle cx=\"128.9\" cy=\"326.1\" r=\"5\" fill=\"#39424c\"/><circle cx=\"106.1\" cy=\"297.6\" r=\"5\" fill=\"#39424c\"/><circle cx=\"98.0\" cy=\"262.0\" r=\"5\" fill=\"#39424c\"/><circle cx=\"106.1\" cy=\"226.4\" r=\"5\" fill=\"#39424c\"/><circle cx=\"128.9\" cy=\"197.9\" r=\"5\" fill=\"#39424c\"/><circle cx=\"161.8\" cy=\"182.1\" r=\"5\" fill=\"#39424c\"/><circle cx=\"198.2\" cy=\"182.1\" r=\"5\" fill=\"#39424c\"/><circle cx=\"231.1\" cy=\"197.9\" r=\"5\" fill=\"#39424c\"/><circle cx=\"253.9\" cy=\"226.4\" r=\"5\" fill=\"#39424c\"/><path d=\"M180 342L180 318\" stroke=\"#39424c\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M111 222L131 234\" stroke=\"#39424c\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M249 222L229 234\" stroke=\"#39424c\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g id=\"pan\" data-o=\"180 262\"><rect x=\"146\" y=\"298\" width=\"34\" height=\"26\" fill=\"#e5484d\" rx=\"8\"/><rect x=\"178\" y=\"304\" width=\"32\" height=\"22\" fill=\"#ffd23f\" rx=\"8\"/><rect x=\"162\" y=\"282\" width=\"34\" height=\"22\" fill=\"#2f7de1\" rx=\"8\"/></g><g id=\"sch\" opacity=\"0\"><circle cx=\"130\" cy=\"300\" r=\"10\" fill=\"#fff\" stroke=\"#a9dcff\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"310\" r=\"8\" fill=\"#fff\" stroke=\"#a9dcff\" stroke-width=\"2\"/><circle cx=\"214\" cy=\"302\" r=\"11\" fill=\"#fff\" stroke=\"#a9dcff\" stroke-width=\"2\"/><circle cx=\"232\" cy=\"312\" r=\"8\" fill=\"#fff\" stroke=\"#a9dcff\" stroke-width=\"2\"/><circle cx=\"190\" cy=\"322\" r=\"9\" fill=\"#fff\" stroke=\"#a9dcff\" stroke-width=\"2\"/><circle cx=\"116\" cy=\"314\" r=\"7\" fill=\"#fff\" stroke=\"#a9dcff\" stroke-width=\"2\"/></g><g id=\"res\" opacity=\"0\"><path d=\"M130 348q8-9 16 0t16 0 16 0 16 0 16 0 16 0\" stroke=\"#e5484d\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g id=\"mot\" opacity=\"0\"><circle cx=\"180\" cy=\"378\" r=\"15\" fill=\"#ff8a3d\" stroke=\"#39424c\" stroke-width=\"3\"/><text x=\"180\" y=\"384\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#13202b\">M</text></g><g id=\"goc\" opacity=\"0\"><path d=\"M262 287L283 294\" stroke=\"#4aa8ea\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M232 331L245 348\" stroke=\"#4aa8ea\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M181 348L182 370\" stroke=\"#4aa8ea\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M130 332L118 350\" stroke=\"#4aa8ea\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M99 290L78 297\" stroke=\"#4aa8ea\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M98 237L77 230\" stroke=\"#4aa8ea\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M128 193L115 176\" stroke=\"#4aa8ea\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M179 176L178 154\" stroke=\"#4aa8ea\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M230 192L242 174\" stroke=\"#4aa8ea\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M261 234L282 227\" stroke=\"#4aa8ea\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g id=\"mol\" opacity=\"0\"><g><rect x=\"56\" y=\"100\" width=\"248\" height=\"296\" fill=\"#d8efff\" rx=\"12\" stroke=\"#4aa8ea\" stroke-width=\"6\"/><circle cx=\"180\" cy=\"250\" r=\"46\" fill=\"#8b6f47\"/><text x=\"180\" y=\"256\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">grasso</text><path d=\"M228 250L256 250\" stroke=\"#ffd23f\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"264\" cy=\"250\" r=\"10\" fill=\"#2f7de1\"/><path d=\"M222 274L246 288\" stroke=\"#ffd23f\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"253\" cy=\"292\" r=\"10\" fill=\"#2f7de1\"/><path d=\"M204 292L218 316\" stroke=\"#ffd23f\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"222\" cy=\"323\" r=\"10\" fill=\"#2f7de1\"/><path d=\"M180 298L180 326\" stroke=\"#ffd23f\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"180\" cy=\"334\" r=\"10\" fill=\"#2f7de1\"/><path d=\"M156 292L142 316\" stroke=\"#ffd23f\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"138\" cy=\"323\" r=\"10\" fill=\"#2f7de1\"/><path d=\"M138 274L114 288\" stroke=\"#ffd23f\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"107\" cy=\"292\" r=\"10\" fill=\"#2f7de1\"/><path d=\"M132 250L104 250\" stroke=\"#ffd23f\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"96\" cy=\"250\" r=\"10\" fill=\"#2f7de1\"/><path d=\"M138 226L114 212\" stroke=\"#ffd23f\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"107\" cy=\"208\" r=\"10\" fill=\"#2f7de1\"/><path d=\"M156 208L142 184\" stroke=\"#ffd23f\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"138\" cy=\"177\" r=\"10\" fill=\"#2f7de1\"/><path d=\"M180 202L180 174\" stroke=\"#ffd23f\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"180\" cy=\"166\" r=\"10\" fill=\"#2f7de1\"/><path d=\"M204 208L218 184\" stroke=\"#ffd23f\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"222\" cy=\"177\" r=\"10\" fill=\"#2f7de1\"/><path d=\"M222 226L246 212\" stroke=\"#ffd23f\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"253\" cy=\"208\" r=\"10\" fill=\"#2f7de1\"/></g></g>",
+"clips": [
+{
+"cap": "La lavatrice toglie le macchie senza strofinare. Come fa?",
+"tag": "non strofina",
+"tc": "y"
+},
+{
+"cap": "Ci sono due contenitori, uno dentro l'altro. Quello interno gira, ed è pieno di buchi.",
+"big": "CESTELLO",
+"cam": [
+180,
+262,
+1.3
+],
+"set": [
+{},
+{
+"ces": {
+"r": 120,
+"d": 2
+}
+}
+]
+},
+{
+"cap": "Quello esterno tiene l'acqua. Ne entra solo un po', sul fondo.",
+"set": [
+{},
+{
+"aq": {
+"o": 1
+}
+}
+],
+"tag": "poca acqua sul fondo",
+"tc": "y"
+},
+{
+"cap": "Una resistenza la scalda, come in un bollitore.",
+"cam": [
+180,
+310,
+1.6
+],
+"set": [
+{
+"res": {
+"o": 1
+}
+}
+],
+"tag": "resistenza",
+"tc": "y"
+},
+{
+"cap": "Il detersivo ha molecole con due facce. Una ama l'acqua, l'altra ama il grasso.",
+"big": "DETERSIVO",
+"cam": [
+180,
+245,
+1.05
+],
+"set": [
+{
+"mol": {
+"o": 1
+}
+}
+]
+},
+{
+"cap": "Circondano lo sporco, lo staccano dal tessuto, e l'acqua lo porta via.",
+"mark": "ok",
+"tag": "sporco prigioniero",
+"tc": "g"
+},
+{
+"cap": "Intanto il cestello solleva i panni e li lascia ricadere. È questo che li lava.",
+"cam": [
+180,
+262,
+1.2
+],
+"set": [
+{
+"mol": {
+"o": 0
+},
+"sch": {
+"o": 1
+}
+},
+{
+"ces": {
+"r": 300,
+"d": 1.3
+},
+"pan": {
+"r": 95,
+"d": 1.3
+}
+},
+{
+"ces": {
+"r": 420,
+"d": 0.5
+},
+"pan": {
+"r": 0,
+"d": 0.5
+}
+},
+{
+"ces": {
+"r": 600,
+"d": 1.3
+},
+"pan": {
+"r": 95,
+"d": 1.3
+}
+},
+{
+"ces": {
+"r": 720,
+"d": 0.5
+},
+"pan": {
+"r": 0,
+"d": 0.5
+}
+}
+],
+"tag": "su, e giù",
+"tc": "y"
+},
+{
+"cap": "Ogni tanto cambia verso, così i panni non si annodano.",
+"set": [
+{
+"ces": {
+"r": 540,
+"d": 1.3
+},
+"pan": {
+"r": -95,
+"d": 1.3
+}
+},
+{
+"ces": {
+"r": 420,
+"d": 0.5
+},
+"pan": {
+"r": 0,
+"d": 0.5
+}
+},
+{
+"ces": {
+"r": 240,
+"d": 1.3
+},
+"pan": {
+"r": -95,
+"d": 1.3
+}
+},
+{
+"ces": {
+"r": 120,
+"d": 0.5
+},
+"pan": {
+"r": 0,
+"d": 0.5
+}
+}
+],
+"tag": "cambia verso",
+"tc": "y"
+},
+{
+"cap": "Poi scarica l'acqua sporca, e risciacqua con quella pulita.",
+"set": [
+{
+"aq": {
+"y": 70,
+"d": 1.5
+},
+"sch": {
+"o": 0
+},
+"res": {
+"o": 0
+}
+},
+{
+"aq": {
+"y": 0,
+"d": 1.5
+}
+}
+],
+"tag": "risciacquo",
+"tc": "y"
+},
+{
+"cap": "Alla fine gira fortissimo: più di mille giri al minuto.",
+"big": "CENTRIFUGA",
+"set": [
+{
+"aq": {
+"o": 0
+},
+"mot": {
+"o": 1
+}
+},
+{
+"ces": {
+"r": 2600,
+"d": 4
+},
+"pan": {
+"r": 2480,
+"d": 4
+}
+}
+]
+},
+{
+"cap": "I panni vorrebbero andare dritti, ma il cestello li trattiene. L'acqua invece passa dai buchi.",
+"mark": "ok",
+"set": [
+{
+"goc": {
+"o": 1
+},
+"ces": {
+"r": 5000,
+"d": 5
+},
+"pan": {
+"r": 4880,
+"d": 5
+}
+}
+],
+"tag": "l'acqua scappa",
+"tc": "g"
+},
+{
+"cap": "Acqua, calore, chimica e movimento. Servono tutti e quattro.",
+"cam": [
+180,
+245,
+1.05
+],
+"set": [
+{
+"goc": {
+"o": 0
+}
+}
+],
+"tag": "4 cose insieme",
+"tc": "g"
+}
+],
+"id": "v-lavatrice",
+"day": "2026-12-31",
+"vo": "https://raw.githubusercontent.com/GUCC15/knowledge-feed/main/v/"
+},
+{
+"title": "Chi sceglie il governo in Italia?",
+"name": "Come nasce un governo",
+"cat": "Politica",
+"facts": [
+"I cittadini eleggono il Parlamento, non il capo del governo.",
+"Entro 10 giorni il governo deve chiedere la fiducia.",
+"Se una camera toglie la fiducia, il governo si dimette."
+],
+"quiz": {
+"q": "Chi nomina il Presidente del Consiglio?",
+"o": [
+"I cittadini",
+"Il Senato",
+"Il Presidente della Repubblica"
+],
+"a": 2
+},
+"src": [
+{
+"t": "Governo italiano",
+"u": "https://governo.it/it/node/11818"
+},
+{
+"t": "Articolo 94 della Costituzione",
+"u": "https://www.brocardi.it/costituzione/parte-ii/titolo-iii/sezione-i/art94.html"
+}
+],
+"svg": "<g id=\"ele\" opacity=\"0\"><rect x=\"130\" y=\"190\" width=\"100\" height=\"120\" fill=\"#fff\" rx=\"8\" stroke=\"#39424c\" stroke-width=\"4\"/><rect x=\"160\" y=\"186\" width=\"40\" height=\"8\" fill=\"#39424c\"/><g id=\"sch\"><rect x=\"156\" y=\"118\" width=\"48\" height=\"64\" fill=\"#fff\" rx=\"4\" stroke=\"#39424c\" stroke-width=\"3\"/><text x=\"180\" y=\"138\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#13202b\">VOTO</text><path d=\"M166 150h28M166 160h28M166 170h18\" stroke=\"#5f6b77\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></g><g id=\"aul\"><circle cx=\"130.0\" cy=\"320.0\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"132.4\" cy=\"304.5\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"139.5\" cy=\"290.6\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"150.6\" cy=\"279.5\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"164.5\" cy=\"272.4\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"180.0\" cy=\"270.0\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"195.5\" cy=\"272.4\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"209.4\" cy=\"279.5\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"220.5\" cy=\"290.6\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"227.6\" cy=\"304.5\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"230.0\" cy=\"320.0\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"110.0\" cy=\"320.0\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"111.8\" cy=\"304.4\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"116.9\" cy=\"289.6\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"125.3\" cy=\"276.4\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"136.4\" cy=\"265.3\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"149.6\" cy=\"256.9\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"164.4\" cy=\"251.8\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"180.0\" cy=\"250.0\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"195.6\" cy=\"251.8\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"210.4\" cy=\"256.9\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"223.6\" cy=\"265.3\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"234.7\" cy=\"276.4\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"243.1\" cy=\"289.6\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"248.2\" cy=\"304.4\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"250.0\" cy=\"320.0\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"90.0\" cy=\"320.0\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"91.4\" cy=\"304.4\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"95.4\" cy=\"289.2\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"102.1\" cy=\"275.0\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"111.1\" cy=\"262.1\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"122.1\" cy=\"251.1\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"135.0\" cy=\"242.1\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"149.2\" cy=\"235.4\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"164.4\" cy=\"231.4\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"180.0\" cy=\"230.0\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"195.6\" cy=\"231.4\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"210.8\" cy=\"235.4\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"225.0\" cy=\"242.1\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"237.9\" cy=\"251.1\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"248.9\" cy=\"262.1\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"257.9\" cy=\"275.0\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"264.6\" cy=\"289.2\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"268.6\" cy=\"304.4\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"270.0\" cy=\"320.0\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"70.0\" cy=\"320.0\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"71.1\" cy=\"304.3\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"74.5\" cy=\"289.0\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"79.9\" cy=\"274.3\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"87.5\" cy=\"260.5\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"96.9\" cy=\"248.0\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"108.0\" cy=\"236.9\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"120.5\" cy=\"227.5\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"134.3\" cy=\"219.9\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"149.0\" cy=\"214.5\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"164.3\" cy=\"211.1\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"180.0\" cy=\"210.0\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"195.7\" cy=\"211.1\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"211.0\" cy=\"214.5\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"225.7\" cy=\"219.9\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"239.5\" cy=\"227.5\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"252.0\" cy=\"236.9\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"263.1\" cy=\"248.0\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"272.5\" cy=\"260.5\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"280.1\" cy=\"274.3\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"285.5\" cy=\"289.0\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"288.9\" cy=\"304.3\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"290.0\" cy=\"320.0\" r=\"7\" fill=\"#b5c0c8\"/></g><g id=\"mag\" opacity=\"0\"><circle cx=\"130.0\" cy=\"320.0\" r=\"7\" fill=\"#2fae66\"/><circle cx=\"132.4\" cy=\"304.5\" r=\"7\" fill=\"#2fae66\"/><circle cx=\"139.5\" cy=\"290.6\" r=\"7\" fill=\"#2fae66\"/><circle cx=\"150.6\" cy=\"279.5\" r=\"7\" fill=\"#2fae66\"/><circle cx=\"164.5\" cy=\"272.4\" r=\"7\" fill=\"#2fae66\"/><circle cx=\"180.0\" cy=\"270.0\" r=\"7\" fill=\"#2fae66\"/><circle cx=\"195.5\" cy=\"272.4\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"209.4\" cy=\"279.5\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"220.5\" cy=\"290.6\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"227.6\" cy=\"304.5\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"230.0\" cy=\"320.0\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"110.0\" cy=\"320.0\" r=\"7\" fill=\"#2fae66\"/><circle cx=\"111.8\" cy=\"304.4\" r=\"7\" fill=\"#2fae66\"/><circle cx=\"116.9\" cy=\"289.6\" r=\"7\" fill=\"#2fae66\"/><circle cx=\"125.3\" cy=\"276.4\" r=\"7\" fill=\"#2fae66\"/><circle cx=\"136.4\" cy=\"265.3\" r=\"7\" fill=\"#2fae66\"/><circle cx=\"149.6\" cy=\"256.9\" r=\"7\" fill=\"#2fae66\"/><circle cx=\"164.4\" cy=\"251.8\" r=\"7\" fill=\"#2fae66\"/><circle cx=\"180.0\" cy=\"250.0\" r=\"7\" fill=\"#2fae66\"/><circle cx=\"195.6\" cy=\"251.8\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"210.4\" cy=\"256.9\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"223.6\" cy=\"265.3\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"234.7\" cy=\"276.4\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"243.1\" cy=\"289.6\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"248.2\" cy=\"304.4\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"250.0\" cy=\"320.0\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"90.0\" cy=\"320.0\" r=\"7\" fill=\"#2fae66\"/><circle cx=\"91.4\" cy=\"304.4\" r=\"7\" fill=\"#2fae66\"/><circle cx=\"95.4\" cy=\"289.2\" r=\"7\" fill=\"#2fae66\"/><circle cx=\"102.1\" cy=\"275.0\" r=\"7\" fill=\"#2fae66\"/><circle cx=\"111.1\" cy=\"262.1\" r=\"7\" fill=\"#2fae66\"/><circle cx=\"122.1\" cy=\"251.1\" r=\"7\" fill=\"#2fae66\"/><circle cx=\"135.0\" cy=\"242.1\" r=\"7\" fill=\"#2fae66\"/><circle cx=\"149.2\" cy=\"235.4\" r=\"7\" fill=\"#2fae66\"/><circle cx=\"164.4\" cy=\"231.4\" r=\"7\" fill=\"#2fae66\"/><circle cx=\"180.0\" cy=\"230.0\" r=\"7\" fill=\"#2fae66\"/><circle cx=\"195.6\" cy=\"231.4\" r=\"7\" fill=\"#2fae66\"/><circle cx=\"210.8\" cy=\"235.4\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"225.0\" cy=\"242.1\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"237.9\" cy=\"251.1\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"248.9\" cy=\"262.1\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"257.9\" cy=\"275.0\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"264.6\" cy=\"289.2\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"268.6\" cy=\"304.4\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"270.0\" cy=\"320.0\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"70.0\" cy=\"320.0\" r=\"7\" fill=\"#2fae66\"/><circle cx=\"71.1\" cy=\"304.3\" r=\"7\" fill=\"#2fae66\"/><circle cx=\"74.5\" cy=\"289.0\" r=\"7\" fill=\"#2fae66\"/><circle cx=\"79.9\" cy=\"274.3\" r=\"7\" fill=\"#2fae66\"/><circle cx=\"87.5\" cy=\"260.5\" r=\"7\" fill=\"#2fae66\"/><circle cx=\"96.9\" cy=\"248.0\" r=\"7\" fill=\"#2fae66\"/><circle cx=\"108.0\" cy=\"236.9\" r=\"7\" fill=\"#2fae66\"/><circle cx=\"120.5\" cy=\"227.5\" r=\"7\" fill=\"#2fae66\"/><circle cx=\"134.3\" cy=\"219.9\" r=\"7\" fill=\"#2fae66\"/><circle cx=\"149.0\" cy=\"214.5\" r=\"7\" fill=\"#2fae66\"/><circle cx=\"164.3\" cy=\"211.1\" r=\"7\" fill=\"#2fae66\"/><circle cx=\"180.0\" cy=\"210.0\" r=\"7\" fill=\"#2fae66\"/><circle cx=\"195.7\" cy=\"211.1\" r=\"7\" fill=\"#2fae66\"/><circle cx=\"211.0\" cy=\"214.5\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"225.7\" cy=\"219.9\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"239.5\" cy=\"227.5\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"252.0\" cy=\"236.9\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"263.1\" cy=\"248.0\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"272.5\" cy=\"260.5\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"280.1\" cy=\"274.3\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"285.5\" cy=\"289.0\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"288.9\" cy=\"304.3\" r=\"7\" fill=\"#b5c0c8\"/><circle cx=\"290.0\" cy=\"320.0\" r=\"7\" fill=\"#b5c0c8\"/></g><g id=\"sfi\" opacity=\"0\"><circle cx=\"130.0\" cy=\"320.0\" r=\"7\" fill=\"#7a838b\"/><circle cx=\"132.4\" cy=\"304.5\" r=\"7\" fill=\"#7a838b\"/><circle cx=\"139.5\" cy=\"290.6\" r=\"7\" fill=\"#7a838b\"/><circle cx=\"150.6\" cy=\"279.5\" r=\"7\" fill=\"#7a838b\"/><circle cx=\"164.5\" cy=\"272.4\" r=\"7\" fill=\"#7a838b\"/><circle cx=\"180.0\" cy=\"270.0\" r=\"7\" fill=\"#e5484d\"/><circle cx=\"195.5\" cy=\"272.4\" r=\"7\" fill=\"#e5484d\"/><circle cx=\"209.4\" cy=\"279.5\" r=\"7\" fill=\"#e5484d\"/><circle cx=\"220.5\" cy=\"290.6\" r=\"7\" fill=\"#e5484d\"/><circle cx=\"227.6\" cy=\"304.5\" r=\"7\" fill=\"#e5484d\"/><circle cx=\"230.0\" cy=\"320.0\" r=\"7\" fill=\"#e5484d\"/><circle cx=\"110.0\" cy=\"320.0\" r=\"7\" fill=\"#7a838b\"/><circle cx=\"111.8\" cy=\"304.4\" r=\"7\" fill=\"#7a838b\"/><circle cx=\"116.9\" cy=\"289.6\" r=\"7\" fill=\"#7a838b\"/><circle cx=\"125.3\" cy=\"276.4\" r=\"7\" fill=\"#7a838b\"/><circle cx=\"136.4\" cy=\"265.3\" r=\"7\" fill=\"#7a838b\"/><circle cx=\"149.6\" cy=\"256.9\" r=\"7\" fill=\"#7a838b\"/><circle cx=\"164.4\" cy=\"251.8\" r=\"7\" fill=\"#7a838b\"/><circle cx=\"180.0\" cy=\"250.0\" r=\"7\" fill=\"#e5484d\"/><circle cx=\"195.6\" cy=\"251.8\" r=\"7\" fill=\"#e5484d\"/><circle cx=\"210.4\" cy=\"256.9\" r=\"7\" fill=\"#e5484d\"/><circle cx=\"223.6\" cy=\"265.3\" r=\"7\" fill=\"#e5484d\"/><circle cx=\"234.7\" cy=\"276.4\" r=\"7\" fill=\"#e5484d\"/><circle cx=\"243.1\" cy=\"289.6\" r=\"7\" fill=\"#e5484d\"/><circle cx=\"248.2\" cy=\"304.4\" r=\"7\" fill=\"#e5484d\"/><circle cx=\"250.0\" cy=\"320.0\" r=\"7\" fill=\"#e5484d\"/><circle cx=\"90.0\" cy=\"320.0\" r=\"7\" fill=\"#7a838b\"/><circle cx=\"91.4\" cy=\"304.4\" r=\"7\" fill=\"#7a838b\"/><circle cx=\"95.4\" cy=\"289.2\" r=\"7\" fill=\"#7a838b\"/><circle cx=\"102.1\" cy=\"275.0\" r=\"7\" fill=\"#7a838b\"/><circle cx=\"111.1\" cy=\"262.1\" r=\"7\" fill=\"#7a838b\"/><circle cx=\"122.1\" cy=\"251.1\" r=\"7\" fill=\"#7a838b\"/><circle cx=\"135.0\" cy=\"242.1\" r=\"7\" fill=\"#7a838b\"/><circle cx=\"149.2\" cy=\"235.4\" r=\"7\" fill=\"#7a838b\"/><circle cx=\"164.4\" cy=\"231.4\" r=\"7\" fill=\"#7a838b\"/><circle cx=\"180.0\" cy=\"230.0\" r=\"7\" fill=\"#e5484d\"/><circle cx=\"195.6\" cy=\"231.4\" r=\"7\" fill=\"#e5484d\"/><circle cx=\"210.8\" cy=\"235.4\" r=\"7\" fill=\"#e5484d\"/><circle cx=\"225.0\" cy=\"242.1\" r=\"7\" fill=\"#e5484d\"/><circle cx=\"237.9\" cy=\"251.1\" r=\"7\" fill=\"#e5484d\"/><circle cx=\"248.9\" cy=\"262.1\" r=\"7\" fill=\"#e5484d\"/><circle cx=\"257.9\" cy=\"275.0\" r=\"7\" fill=\"#e5484d\"/><circle cx=\"264.6\" cy=\"289.2\" r=\"7\" fill=\"#e5484d\"/><circle cx=\"268.6\" cy=\"304.4\" r=\"7\" fill=\"#e5484d\"/><circle cx=\"270.0\" cy=\"320.0\" r=\"7\" fill=\"#e5484d\"/><circle cx=\"70.0\" cy=\"320.0\" r=\"7\" fill=\"#7a838b\"/><circle cx=\"71.1\" cy=\"304.3\" r=\"7\" fill=\"#7a838b\"/><circle cx=\"74.5\" cy=\"289.0\" r=\"7\" fill=\"#7a838b\"/><circle cx=\"79.9\" cy=\"274.3\" r=\"7\" fill=\"#7a838b\"/><circle cx=\"87.5\" cy=\"260.5\" r=\"7\" fill=\"#7a838b\"/><circle cx=\"96.9\" cy=\"248.0\" r=\"7\" fill=\"#7a838b\"/><circle cx=\"108.0\" cy=\"236.9\" r=\"7\" fill=\"#7a838b\"/><circle cx=\"120.5\" cy=\"227.5\" r=\"7\" fill=\"#7a838b\"/><circle cx=\"134.3\" cy=\"219.9\" r=\"7\" fill=\"#7a838b\"/><circle cx=\"149.0\" cy=\"214.5\" r=\"7\" fill=\"#7a838b\"/><circle cx=\"164.3\" cy=\"211.1\" r=\"7\" fill=\"#7a838b\"/><circle cx=\"180.0\" cy=\"210.0\" r=\"7\" fill=\"#e5484d\"/><circle cx=\"195.7\" cy=\"211.1\" r=\"7\" fill=\"#e5484d\"/><circle cx=\"211.0\" cy=\"214.5\" r=\"7\" fill=\"#e5484d\"/><circle cx=\"225.7\" cy=\"219.9\" r=\"7\" fill=\"#e5484d\"/><circle cx=\"239.5\" cy=\"227.5\" r=\"7\" fill=\"#e5484d\"/><circle cx=\"252.0\" cy=\"236.9\" r=\"7\" fill=\"#e5484d\"/><circle cx=\"263.1\" cy=\"248.0\" r=\"7\" fill=\"#e5484d\"/><circle cx=\"272.5\" cy=\"260.5\" r=\"7\" fill=\"#e5484d\"/><circle cx=\"280.1\" cy=\"274.3\" r=\"7\" fill=\"#e5484d\"/><circle cx=\"285.5\" cy=\"289.0\" r=\"7\" fill=\"#e5484d\"/><circle cx=\"288.9\" cy=\"304.3\" r=\"7\" fill=\"#e5484d\"/><circle cx=\"290.0\" cy=\"320.0\" r=\"7\" fill=\"#e5484d\"/></g><g id=\"pre\" opacity=\"0\"><g transform=\"translate(180 220) scale(1.5)\"><path d=\"M-46 -22L0 -48L46 -22Z\" stroke=\"#39424c\" stroke-width=\"3\" fill=\"#ffe9a8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-38\" y=\"-20\" width=\"10\" height=\"38\" fill=\"#ffe9a8\" stroke=\"#39424c\" stroke-width=\"2\"/><rect x=\"-18\" y=\"-20\" width=\"10\" height=\"38\" fill=\"#ffe9a8\" stroke=\"#39424c\" stroke-width=\"2\"/><rect x=\"2\" y=\"-20\" width=\"10\" height=\"38\" fill=\"#ffe9a8\" stroke=\"#39424c\" stroke-width=\"2\"/><rect x=\"22\" y=\"-20\" width=\"10\" height=\"38\" fill=\"#ffe9a8\" stroke=\"#39424c\" stroke-width=\"2\"/><rect x=\"-46\" y=\"18\" width=\"92\" height=\"10\" fill=\"#ffe9a8\" stroke=\"#39424c\" stroke-width=\"3\"/></g><text x=\"180\" y=\"292\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#13202b\">Presidente della Repubblica</text></g><g id=\"par\" opacity=\"0\"><g transform=\"translate(60 350) scale(1)\"><circle cx=\"0\" cy=\"-22\" r=\"10\" fill=\"#f0c8a0\" stroke=\"#39424c\" stroke-width=\"2\"/><path d=\"M-15 16C-15 -8 15 -8 15 16Z\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"#e5484d\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(110 350) scale(1)\"><circle cx=\"0\" cy=\"-22\" r=\"10\" fill=\"#f0c8a0\" stroke=\"#39424c\" stroke-width=\"2\"/><path d=\"M-15 16C-15 -8 15 -8 15 16Z\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"#4aa8ea\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(250 350) scale(1)\"><circle cx=\"0\" cy=\"-22\" r=\"10\" fill=\"#f0c8a0\" stroke=\"#39424c\" stroke-width=\"2\"/><path d=\"M-15 16C-15 -8 15 -8 15 16Z\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"#2fae66\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(300 350) scale(1)\"><circle cx=\"0\" cy=\"-22\" r=\"10\" fill=\"#f0c8a0\" stroke=\"#39424c\" stroke-width=\"2\"/><path d=\"M-15 16C-15 -8 15 -8 15 16Z\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"#ff8a3d\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></g><g id=\"pdc\" opacity=\"0\"><g transform=\"translate(180 240) scale(2)\"><circle cx=\"0\" cy=\"-22\" r=\"10\" fill=\"#f0c8a0\" stroke=\"#39424c\" stroke-width=\"2\"/><path d=\"M-15 16C-15 -8 15 -8 15 16Z\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"#2f7de1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><text x=\"180\" y=\"296\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#13202b\">Presidente del Consiglio</text></g><g id=\"min\" opacity=\"0\"><g transform=\"translate(60 350) scale(0.95)\"><circle cx=\"0\" cy=\"-22\" r=\"10\" fill=\"#f0c8a0\" stroke=\"#39424c\" stroke-width=\"2\"/><path d=\"M-15 16C-15 -8 15 -8 15 16Z\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"#e5484d\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(108 350) scale(0.95)\"><circle cx=\"0\" cy=\"-22\" r=\"10\" fill=\"#f0c8a0\" stroke=\"#39424c\" stroke-width=\"2\"/><path d=\"M-15 16C-15 -8 15 -8 15 16Z\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"#2fae66\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(156 350) scale(0.95)\"><circle cx=\"0\" cy=\"-22\" r=\"10\" fill=\"#f0c8a0\" stroke=\"#39424c\" stroke-width=\"2\"/><path d=\"M-15 16C-15 -8 15 -8 15 16Z\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"#ff8a3d\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(204 350) scale(0.95)\"><circle cx=\"0\" cy=\"-22\" r=\"10\" fill=\"#f0c8a0\" stroke=\"#39424c\" stroke-width=\"2\"/><path d=\"M-15 16C-15 -8 15 -8 15 16Z\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"#ffd23f\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(252 350) scale(0.95)\"><circle cx=\"0\" cy=\"-22\" r=\"10\" fill=\"#f0c8a0\" stroke=\"#39424c\" stroke-width=\"2\"/><path d=\"M-15 16C-15 -8 15 -8 15 16Z\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"#b58cff\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(300 350) scale(0.95)\"><circle cx=\"0\" cy=\"-22\" r=\"10\" fill=\"#f0c8a0\" stroke=\"#39424c\" stroke-width=\"2\"/><path d=\"M-15 16C-15 -8 15 -8 15 16Z\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"#4aa8ea\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><text x=\"180\" y=\"392\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">i ministri</text></g><g id=\"giu\" opacity=\"0\"><rect x=\"156\" y=\"108\" width=\"48\" height=\"64\" fill=\"#fff\" rx=\"4\" stroke=\"#39424c\" stroke-width=\"3\"/><text x=\"180\" y=\"128\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#13202b\">GIURO</text><path d=\"M166 140h28M166 150h28M166 160h18\" stroke=\"#5f6b77\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g id=\"dieci\" opacity=\"0\"><rect x=\"140\" y=\"110\" width=\"80\" height=\"70\" fill=\"#fff\" rx=\"8\" stroke=\"#39424c\" stroke-width=\"4\"/><rect x=\"140\" y=\"110\" width=\"80\" height=\"18\" fill=\"#e5484d\" rx=\"5\"/><text x=\"180\" y=\"168\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#13202b\">10</text></g><g id=\"via\" opacity=\"0\"><path d=\"M130 200L230 300M230 200L130 300\" stroke=\"#e5484d\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g id=\"fr\" opacity=\"0\"><path d=\"M70 240L120 240M110.9 233.8L120 240L110.9 246.2\" stroke=\"#2fae66\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+"clips": [
+{
+"cap": "In Italia nessuno vota direttamente il capo del governo. Allora chi lo sceglie?",
+"set": [
+{
+"aul": {
+"o": 0
+}
+},
+{
+"pdc": {
+"o": 1
+}
+}
+],
+"tag": "non lo voti tu",
+"tc": "y"
+},
+{
+"cap": "I cittadini votano il Parlamento: deputati e senatori.",
+"big": "ELEZIONI",
+"set": [
+{
+"pdc": {
+"o": 0
+},
+"ele": {
+"o": 1
+},
+"sch": {
+"y": -20
+}
+},
+{
+"sch": {
+"y": 70,
+"d": 1
+}
+}
+]
+},
+{
+"cap": "Poi il Presidente della Repubblica ascolta i partiti, uno per uno.",
+"big": "CONSULTAZIONI",
+"set": [
+{
+"ele": {
+"o": 0
+},
+"pre": {
+"o": 1
+}
+},
+{
+"par": {
+"o": 1
+}
+}
+]
+},
+{
+"cap": "Cerca una persona che possa avere la maggioranza in Parlamento.",
+"set": [
+{
+"pre": {
+"o": 0
+},
+"par": {
+"o": 0
+},
+"aul": {
+"o": 1
+}
+},
+{
+"mag": {
+"o": 1
+}
+}
+],
+"tag": "serve la maggioranza",
+"tc": "y"
+},
+{
+"cap": "Le dà l'incarico. Se la trattativa riesce, la nomina Presidente del Consiglio.",
+"big": "INCARICO",
+"set": [
+{
+"aul": {
+"o": 0
+},
+"mag": {
+"o": 0
+},
+"pdc": {
+"o": 1
+}
+}
+]
+},
+{
+"cap": "Il Presidente del Consiglio propone i ministri, e il Presidente della Repubblica li nomina.",
+"set": [
+{
+"min": {
+"o": 1
+}
+}
+],
+"tag": "la squadra",
+"tc": "y"
+},
+{
+"cap": "Il nuovo governo giura. Da quel momento è in carica.",
+"big": "GIURAMENTO",
+"set": [
+{
+"giu": {
+"o": 1
+},
+"pdc": {
+"y": 0
+}
+}
+]
+},
+{
+"cap": "Ma non basta. Entro dieci giorni deve chiedere la fiducia alle due camere.",
+"set": [
+{
+"giu": {
+"o": 0
+},
+"pdc": {
+"o": 0
+},
+"min": {
+"o": 0
+},
+"aul": {
+"o": 1
+},
+"dieci": {
+"o": 1
+}
+}
+],
+"tag": "entro 10 giorni",
+"tc": "r"
+},
+{
+"cap": "Se entrambe dicono sì, può governare.",
+"big": "FIDUCIA",
+"mark": "ok",
+"set": [
+{
+"dieci": {
+"o": 0
+},
+"mag": {
+"o": 1
+}
+}
+]
+},
+{
+"cap": "La fiducia deve durare. Se una delle due camere la toglie, il governo deve dimettersi.",
+"big": "SFIDUCIA",
+"mark": "no",
+"set": [
+{
+"mag": {
+"o": 0
+},
+"sfi": {
+"o": 1
+}
+}
+]
+},
+{
+"cap": "Allora si ricomincia. O si trova un'altra maggioranza, o si torna a votare.",
+"set": [
+{
+"aul": {
+"o": 0
+},
+"sfi": {
+"o": 0
+},
+"pre": {
+"o": 1
+}
+}
+],
+"tag": "nuovo governo o voto",
+"tc": "y"
+},
+{
+"cap": "Per questo un governo può cambiare senza nuove elezioni. È la regola delle repubbliche parlamentari.",
+"set": [
+{
+"pre": {
+"o": 0
+},
+"aul": {
+"o": 1
+}
+},
+{
+"mag": {
+"o": 1
+}
+}
+],
+"tag": "repubblica parlamentare",
+"tc": "g"
+}
+],
+"id": "v-governo",
+"day": "2026-12-31",
+"vo": "https://raw.githubusercontent.com/GUCC15/knowledge-feed/main/v/"
+},
+{
+"title": "Come fa lo schermo a sentire il dito?",
+"name": "Il touchscreen",
+"cat": "Scienza",
+"facts": [
+"Lo schermo sente la carica elettrica, non la forza.",
+"Sotto il vetro c'è una griglia trasparente.",
+"La lana non conduce: coi guanti normali non va."
+],
+"quiz": {
+"q": "Perché i guanti di lana non funzionano?",
+"o": [
+"Sono troppo caldi",
+"Non conducono",
+"Graffiano il vetro"
+],
+"a": 1
+},
+"src": [
+{
+"t": "Wikipedia, Touch screen",
+"u": "https://it.wikipedia.org/wiki/Touch_screen"
+}
+],
+"svg": "<rect x=\"84\" y=\"96\" width=\"192\" height=\"290\" fill=\"#16313d\" rx=\"20\" stroke=\"#39424c\" stroke-width=\"6\"/><rect x=\"98\" y=\"116\" width=\"164\" height=\"248\" fill=\"#4aa8ea\" rx=\"6\"/><rect x=\"112\" y=\"132\" width=\"36\" height=\"36\" fill=\"#ffd23f\" rx=\"9\"/><rect x=\"162\" y=\"132\" width=\"36\" height=\"36\" fill=\"#e5484d\" rx=\"9\"/><rect x=\"212\" y=\"132\" width=\"36\" height=\"36\" fill=\"#2fae66\" rx=\"9\"/><rect x=\"112\" y=\"186\" width=\"36\" height=\"36\" fill=\"#fff\" rx=\"9\"/><rect x=\"162\" y=\"186\" width=\"36\" height=\"36\" fill=\"#ff8a3d\" rx=\"9\"/><rect x=\"212\" y=\"186\" width=\"36\" height=\"36\" fill=\"#b58cff\" rx=\"9\"/><g id=\"gri\" opacity=\"0\"><path d=\"M98 136H262\" stroke=\"#d8f0ff\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M98 160H262\" stroke=\"#d8f0ff\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M98 184H262\" stroke=\"#d8f0ff\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M98 208H262\" stroke=\"#d8f0ff\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M98 232H262\" stroke=\"#d8f0ff\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M98 256H262\" stroke=\"#d8f0ff\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M98 280H262\" stroke=\"#d8f0ff\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M98 304H262\" stroke=\"#d8f0ff\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M98 328H262\" stroke=\"#d8f0ff\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M98 352H262\" stroke=\"#d8f0ff\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M112 116V364\" stroke=\"#d8f0ff\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M136 116V364\" stroke=\"#d8f0ff\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M160 116V364\" stroke=\"#d8f0ff\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M184 116V364\" stroke=\"#d8f0ff\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M208 116V364\" stroke=\"#d8f0ff\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M232 116V364\" stroke=\"#d8f0ff\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M256 116V364\" stroke=\"#d8f0ff\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g id=\"dit\" opacity=\"0\"><g transform=\"translate(176 262)\"><path d=\"M20 -4C6 -4 0 10 0 22V120H64V22C64 6 48 -4 32 -4Z\" stroke=\"#39424c\" stroke-width=\"4\" fill=\"#f0c8a0\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M16 10C20 2 44 2 48 10\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></g><g id=\"onde\" data-o=\"208 256\" opacity=\"0\"><circle cx=\"208\" cy=\"256\" r=\"20\" fill=\"none\" stroke=\"#ffd23f\" stroke-width=\"5\"/><circle cx=\"208\" cy=\"256\" r=\"38\" fill=\"none\" stroke=\"#ffd23f\" stroke-width=\"3\"/></g><g id=\"sez\" opacity=\"0\"><rect x=\"-60\" y=\"90\" width=\"480\" height=\"320\" fill=\"#e8eef2\"/><rect x=\"-60\" y=\"250\" width=\"480\" height=\"26\" fill=\"#bfe3f2\" stroke=\"#7fb2cf\" stroke-width=\"3\"/><text x=\"52\" y=\"268\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#33698a\">vetro</text><rect x=\"-60\" y=\"276\" width=\"480\" height=\"10\" fill=\"#ffd9a0\"/><rect x=\"20\" y=\"276\" width=\"30\" height=\"10\" fill=\"#ff8a3d\"/><rect x=\"66\" y=\"276\" width=\"30\" height=\"10\" fill=\"#ff8a3d\"/><rect x=\"112\" y=\"276\" width=\"30\" height=\"10\" fill=\"#ff8a3d\"/><rect x=\"158\" y=\"276\" width=\"30\" height=\"10\" fill=\"#ff8a3d\"/><rect x=\"204\" y=\"276\" width=\"30\" height=\"10\" fill=\"#ff8a3d\"/><rect x=\"250\" y=\"276\" width=\"30\" height=\"10\" fill=\"#ff8a3d\"/><rect x=\"296\" y=\"276\" width=\"30\" height=\"10\" fill=\"#ff8a3d\"/><rect x=\"342\" y=\"276\" width=\"30\" height=\"10\" fill=\"#ff8a3d\"/><rect x=\"-60\" y=\"286\" width=\"480\" height=\"60\" fill=\"#16313d\"/><text x=\"60\" y=\"322\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">schermo</text></g><g id=\"campo\" opacity=\"0\"><path d=\"M35 274C35 236 81 236 81 274\" stroke=\"#ffd23f\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"fw\"/><path d=\"M81 274C81 236 127 236 127 274\" stroke=\"#ffd23f\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"fw\"/><path d=\"M127 274C127 236 173 236 173 274\" stroke=\"#ffd23f\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"fw\"/><path d=\"M173 274C173 236 219 236 219 274\" stroke=\"#ffd23f\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"fw\"/><path d=\"M219 274C219 236 265 236 265 274\" stroke=\"#ffd23f\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"fw\"/><path d=\"M265 274C265 236 311 236 311 274\" stroke=\"#ffd23f\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"fw\"/><path d=\"M311 274C311 236 357 236 357 274\" stroke=\"#ffd23f\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"fw\"/></g><g id=\"di2\" opacity=\"0\"><g transform=\"translate(212 252) rotate(180)\"><path d=\"M20 -4C6 -4 0 10 0 22V120H64V22C64 6 48 -4 32 -4Z\" stroke=\"#39424c\" stroke-width=\"4\" fill=\"#f0c8a0\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M16 10C20 2 44 2 48 10\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></g><g id=\"gua\" opacity=\"0\"><g transform=\"translate(212 252) rotate(180)\"><path d=\"M20 -4C6 -4 0 10 0 22V120H64V22C64 6 48 -4 32 -4Z\" stroke=\"#39424c\" stroke-width=\"4\" fill=\"#7a838b\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M16 10C20 2 44 2 48 10\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></g><g id=\"car\" opacity=\"0\"><path d=\"M150 272L165 244\" stroke=\"#e5484d\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"fw\"/><path d=\"M170 272L175 244\" stroke=\"#e5484d\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"fw\"/><path d=\"M192 272L186 244\" stroke=\"#e5484d\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"fw\"/><path d=\"M212 272L196 244\" stroke=\"#e5484d\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"fw\"/></g><g id=\"hx\" opacity=\"0\"><rect x=\"98\" y=\"250\" width=\"164\" height=\"14\" fill=\"#e5484d\" opacity=\".7\"/><rect x=\"201\" y=\"116\" width=\"14\" height=\"248\" fill=\"#e5484d\" opacity=\".7\"/></g><g id=\"acq\" opacity=\"0\"><circle cx=\"130\" cy=\"220\" r=\"14\" fill=\"#fff\" opacity=\".8\"/><circle cx=\"170\" cy=\"310\" r=\"18\" fill=\"#fff\" opacity=\".8\"/><circle cx=\"236\" cy=\"180\" r=\"12\" fill=\"#fff\" opacity=\".8\"/><circle cx=\"120\" cy=\"340\" r=\"10\" fill=\"#fff\" opacity=\".8\"/><circle cx=\"230\" cy=\"330\" r=\"13\" fill=\"#fff\" opacity=\".8\"/></g>",
+"clips": [
+{
+"cap": "Sfiori appena il telefono, e lui sa dove lo hai toccato. Come fa?",
+"set": [
+{
+"dit": {
+"o": 1,
+"y": 40
+}
+},
+{
+"dit": {
+"o": 1,
+"y": 0
+}
+},
+{
+"onde": {
+"o": 1
+}
+}
+],
+"tag": "basta sfiorarlo",
+"tc": "y"
+},
+{
+"cap": "Non sente la forza. Sente l'elettricità del tuo corpo.",
+"cam": [
+208,
+280,
+1.5
+],
+"tag": "non è la pressione",
+"tc": "r"
+},
+{
+"cap": "Sotto il vetro c'è una griglia di fili trasparenti, così sottili che non li vedi.",
+"big": "GRIGLIA",
+"cam": [
+180,
+240,
+1.05
+],
+"set": [
+{
+"dit": {
+"o": 0
+},
+"onde": {
+"o": 0
+}
+},
+{
+"gri": {
+"o": 1
+}
+}
+]
+},
+{
+"cap": "Guardiamolo di lato. Tra i fili c'è un piccolo campo elettrico.",
+"set": [
+{
+"sez": {
+"o": 1
+}
+},
+{
+"campo": {
+"o": 1
+}
+}
+],
+"tag": "campo elettrico",
+"tc": "y"
+},
+{
+"cap": "Il corpo umano conduce, perché è pieno di acqua e sali.",
+"cam": [
+180,
+230,
+1.2
+],
+"set": [
+{
+"di2": {
+"o": 1,
+"y": -60
+}
+}
+],
+"tag": "tu conduci",
+"tc": "y"
+},
+{
+"cap": "Quando avvicini il dito, porti via una minuscola parte di carica.",
+"big": "CAPACITÀ",
+"set": [
+{
+"di2": {
+"o": 1,
+"y": 0
+}
+},
+{
+"car": {
+"o": 1
+}
+}
+]
+},
+{
+"cap": "Il telefono controlla tutta la griglia, decine di volte al secondo.",
+"cam": [
+180,
+240,
+1.05
+],
+"set": [
+{
+"sez": {
+"o": 0
+},
+"campo": {
+"o": 0
+},
+"di2": {
+"o": 0
+},
+"car": {
+"o": 0
+}
+}
+],
+"tag": "sempre in ascolto",
+"tc": "y"
+},
+{
+"cap": "Trova la riga e la colonna dove la carica è calata. Lì c'è il dito.",
+"mark": "ok",
+"set": [
+{
+"dit": {
+"o": 1,
+"y": 0
+}
+},
+{
+"hx": {
+"o": 1
+}
+}
+],
+"tag": "riga + colonna",
+"tc": "g"
+},
+{
+"cap": "Con tante misure insieme, segue anche due o più dita.",
+"tag": "anche più dita",
+"tc": "y"
+},
+{
+"cap": "I guanti normali non funzionano, perché la lana non conduce.",
+"mark": "no",
+"cam": [
+180,
+230,
+1.2
+],
+"set": [
+{
+"dit": {
+"o": 0
+},
+"hx": {
+"o": 0
+},
+"sez": {
+"o": 1
+},
+"campo": {
+"o": 1
+},
+"gua": {
+"o": 1
+}
+}
+],
+"tag": "guanti: niente",
+"tc": "r"
+},
+{
+"cap": "E l'acqua lo confonde: conduce anche lei, e sembra un dito.",
+"mark": "no",
+"cam": [
+180,
+240,
+1.05
+],
+"set": [
+{
+"sez": {
+"o": 0
+},
+"campo": {
+"o": 0
+},
+"gua": {
+"o": 0
+},
+"acq": {
+"o": 1
+}
+}
+],
+"tag": "schermo bagnato",
+"tc": "r"
+},
+{
+"cap": "Lo schermo, quindi, non sente quanto premi. Sente che ci sei.",
+"set": [
+{
+"acq": {
+"o": 0
+},
+"dit": {
+"o": 1,
+"y": 0
+}
+},
+{
+"onde": {
+"o": 1
+}
+}
+],
+"tag": "sente la carica",
+"tc": "g"
+}
+],
+"id": "v-touch",
+"day": "2026-12-31",
+"vo": "https://raw.githubusercontent.com/GUCC15/knowledge-feed/main/v/"
+},
+{
+"title": "Come si elegge il presidente degli Stati Uniti?",
+"name": "I grandi elettori",
+"cat": "Politica",
+"facts": [
+"I grandi elettori sono 538, ne servono 270.",
+"In 48 Stati chi vince prende tutto.",
+"Cinque volte ha vinto chi aveva meno voti."
+],
+"quiz": {
+"q": "Quanti grandi elettori servono per vincere?",
+"o": [
+"538",
+"100",
+"270"
+],
+"a": 2
+},
+"src": [
+{
+"t": "USA.gov, il collegio elettorale",
+"u": "https://usa.gov/electoral-college"
+},
+{
+"t": "National Geographic",
+"u": "https://www.nationalgeographic.com/history/reference/united-states-history/history-electoral-college-could-be-reformed/"
+}
+],
+"svg": "<g id=\"urna\" opacity=\"0\"><rect x=\"130\" y=\"200\" width=\"100\" height=\"110\" fill=\"#fff\" rx=\"8\" stroke=\"#39424c\" stroke-width=\"4\"/><rect x=\"160\" y=\"196\" width=\"40\" height=\"8\" fill=\"#39424c\"/><g transform=\"translate(70 330) scale(1.3)\"><circle cx=\"0\" cy=\"-22\" r=\"10\" fill=\"#f0c8a0\" stroke=\"#39424c\" stroke-width=\"2\"/><path d=\"M-15 16C-15 -8 15 -8 15 16Z\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"#4aa8ea\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(290 330) scale(1.3)\"><circle cx=\"0\" cy=\"-22\" r=\"10\" fill=\"#f0c8a0\" stroke=\"#39424c\" stroke-width=\"2\"/><path d=\"M-15 16C-15 -8 15 -8 15 16Z\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"#ff8a3d\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></g><g id=\"map\" opacity=\"0\"><rect x=\"36\" y=\"130\" width=\"72\" height=\"60\" fill=\"#8d99a6\" rx=\"5\" stroke=\"#fff\" stroke-width=\"3\"/><text x=\"72.0\" y=\"166.0\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">54</text><rect x=\"112\" y=\"130\" width=\"58\" height=\"60\" fill=\"#8d99a6\" rx=\"5\" stroke=\"#fff\" stroke-width=\"3\"/><text x=\"141.0\" y=\"166.0\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">10</text><rect x=\"174\" y=\"130\" width=\"74\" height=\"60\" fill=\"#8d99a6\" rx=\"5\" stroke=\"#fff\" stroke-width=\"3\"/><text x=\"211.0\" y=\"166.0\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">15</text><rect x=\"252\" y=\"130\" width=\"72\" height=\"60\" fill=\"#8d99a6\" rx=\"5\" stroke=\"#fff\" stroke-width=\"3\"/><text x=\"288.0\" y=\"166.0\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">28</text><rect x=\"36\" y=\"194\" width=\"60\" height=\"74\" fill=\"#8d99a6\" rx=\"5\" stroke=\"#fff\" stroke-width=\"3\"/><text x=\"66.0\" y=\"237.0\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">11</text><rect x=\"100\" y=\"194\" width=\"96\" height=\"74\" fill=\"#8d99a6\" rx=\"5\" stroke=\"#fff\" stroke-width=\"3\"/><text x=\"148.0\" y=\"237.0\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">40</text><rect x=\"200\" y=\"194\" width=\"56\" height=\"74\" fill=\"#8d99a6\" rx=\"5\" stroke=\"#fff\" stroke-width=\"3\"/><text x=\"228.0\" y=\"237.0\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">16</text><rect x=\"260\" y=\"194\" width=\"64\" height=\"74\" fill=\"#8d99a6\" rx=\"5\" stroke=\"#fff\" stroke-width=\"3\"/><text x=\"292.0\" y=\"237.0\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">30</text><rect x=\"60\" y=\"272\" width=\"86\" height=\"60\" fill=\"#8d99a6\" rx=\"5\" stroke=\"#fff\" stroke-width=\"3\"/><text x=\"103.0\" y=\"308.0\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">19</text><rect x=\"150\" y=\"272\" width=\"70\" height=\"60\" fill=\"#8d99a6\" rx=\"5\" stroke=\"#fff\" stroke-width=\"3\"/><text x=\"185.0\" y=\"308.0\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">4</text><rect x=\"224\" y=\"272\" width=\"80\" height=\"60\" fill=\"#8d99a6\" rx=\"5\" stroke=\"#fff\" stroke-width=\"3\"/><text x=\"264.0\" y=\"308.0\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">17</text></g><g id=\"col\" opacity=\"0\"><rect x=\"36\" y=\"130\" width=\"72\" height=\"60\" fill=\"#7b4fc9\" rx=\"5\" stroke=\"#fff\" stroke-width=\"3\"/><text x=\"72.0\" y=\"166.0\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">54</text><rect x=\"112\" y=\"130\" width=\"58\" height=\"60\" fill=\"#7b4fc9\" rx=\"5\" stroke=\"#fff\" stroke-width=\"3\"/><text x=\"141.0\" y=\"166.0\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">10</text><rect x=\"174\" y=\"130\" width=\"74\" height=\"60\" fill=\"#2f9e8f\" rx=\"5\" stroke=\"#fff\" stroke-width=\"3\"/><text x=\"211.0\" y=\"166.0\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">15</text><rect x=\"252\" y=\"130\" width=\"72\" height=\"60\" fill=\"#7b4fc9\" rx=\"5\" stroke=\"#fff\" stroke-width=\"3\"/><text x=\"288.0\" y=\"166.0\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">28</text><rect x=\"36\" y=\"194\" width=\"60\" height=\"74\" fill=\"#2f9e8f\" rx=\"5\" stroke=\"#fff\" stroke-width=\"3\"/><text x=\"66.0\" y=\"237.0\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">11</text><rect x=\"100\" y=\"194\" width=\"96\" height=\"74\" fill=\"#2f9e8f\" rx=\"5\" stroke=\"#fff\" stroke-width=\"3\"/><text x=\"148.0\" y=\"237.0\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">40</text><rect x=\"200\" y=\"194\" width=\"56\" height=\"74\" fill=\"#7b4fc9\" rx=\"5\" stroke=\"#fff\" stroke-width=\"3\"/><text x=\"228.0\" y=\"237.0\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">16</text><rect x=\"260\" y=\"194\" width=\"64\" height=\"74\" fill=\"#2f9e8f\" rx=\"5\" stroke=\"#fff\" stroke-width=\"3\"/><text x=\"292.0\" y=\"237.0\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">30</text><rect x=\"60\" y=\"272\" width=\"86\" height=\"60\" fill=\"#7b4fc9\" rx=\"5\" stroke=\"#fff\" stroke-width=\"3\"/><text x=\"103.0\" y=\"308.0\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">19</text><rect x=\"150\" y=\"272\" width=\"70\" height=\"60\" fill=\"#2f9e8f\" rx=\"5\" stroke=\"#fff\" stroke-width=\"3\"/><text x=\"185.0\" y=\"308.0\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">4</text><rect x=\"224\" y=\"272\" width=\"80\" height=\"60\" fill=\"#2f9e8f\" rx=\"5\" stroke=\"#fff\" stroke-width=\"3\"/><text x=\"264.0\" y=\"308.0\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">17</text></g><g id=\"uno\" opacity=\"0\"><rect x=\"70\" y=\"150\" width=\"220\" height=\"170\" fill=\"#fff\" rx=\"10\" stroke=\"#39424c\" stroke-width=\"4\"/><text x=\"180\" y=\"180\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#13202b\">uno Stato</text><rect x=\"90\" y=\"200\" width=\"180\" height=\"34\" fill=\"#e3e8ea\" rx=\"6\"/><rect x=\"90\" y=\"200\" width=\"92\" height=\"34\" fill=\"#7b4fc9\" rx=\"6\"/><rect x=\"182\" y=\"200\" width=\"88\" height=\"34\" fill=\"#2f9e8f\" rx=\"6\"/><text x=\"136\" y=\"223\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">51%</text><text x=\"226\" y=\"223\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">49%</text></g><g id=\"tut\" opacity=\"0\"><rect x=\"90\" y=\"256\" width=\"180\" height=\"40\" fill=\"#7b4fc9\" rx=\"6\"/><text x=\"180\" y=\"283\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">tutti i grandi elettori</text></g><g id=\"num\" opacity=\"0\"><text x=\"180\" y=\"250\" font-size=\"84\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#13202b\">538</text><text x=\"180\" y=\"284\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#5f6b77\">grandi elettori</text></g><g id=\"n27\" opacity=\"0\"><text x=\"180\" y=\"250\" font-size=\"84\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#2fae66\">270</text><text x=\"180\" y=\"284\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#5f6b77\">per vincere</text></g><g id=\"due\" opacity=\"0\"><text x=\"70\" y=\"170\" font-size=\"14\" font-weight=\"700\" text-anchor=\"start\" fill=\"#13202b\">voti dei cittadini</text><rect x=\"70\" y=\"180\" width=\"220\" height=\"30\" fill=\"#2f9e8f\" rx=\"5\"/><rect x=\"70\" y=\"214\" width=\"196\" height=\"30\" fill=\"#7b4fc9\" rx=\"5\"/><text x=\"70\" y=\"282\" font-size=\"14\" font-weight=\"700\" text-anchor=\"start\" fill=\"#13202b\">grandi elettori</text><rect x=\"70\" y=\"292\" width=\"186\" height=\"30\" fill=\"#2f9e8f\" rx=\"5\"/><rect x=\"70\" y=\"326\" width=\"220\" height=\"30\" fill=\"#7b4fc9\" rx=\"5\"/></g><g id=\"cas\" opacity=\"0\"><g transform=\"translate(180 240) scale(1.6)\"><path d=\"M-46 -22L0 -48L46 -22Z\" stroke=\"#39424c\" stroke-width=\"3\" fill=\"#dfe6ec\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-38\" y=\"-20\" width=\"10\" height=\"38\" fill=\"#dfe6ec\" stroke=\"#39424c\" stroke-width=\"2\"/><rect x=\"-18\" y=\"-20\" width=\"10\" height=\"38\" fill=\"#dfe6ec\" stroke=\"#39424c\" stroke-width=\"2\"/><rect x=\"2\" y=\"-20\" width=\"10\" height=\"38\" fill=\"#dfe6ec\" stroke=\"#39424c\" stroke-width=\"2\"/><rect x=\"22\" y=\"-20\" width=\"10\" height=\"38\" fill=\"#dfe6ec\" stroke=\"#39424c\" stroke-width=\"2\"/><rect x=\"-46\" y=\"18\" width=\"92\" height=\"10\" fill=\"#dfe6ec\" stroke=\"#39424c\" stroke-width=\"3\"/></g><text x=\"180\" y=\"306\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#13202b\">Casa Bianca</text></g>",
+"clips": [
+{
+"cap": "Negli Stati Uniti può vincere chi prende meno voti. Come è possibile?",
+"set": [
+{
+"cas": {
+"o": 1
+}
+}
+],
+"tag": "meno voti, ma vince",
+"tc": "y"
+},
+{
+"cap": "Perché non è un'unica elezione. Sono tante elezioni, una per ogni Stato.",
+"big": "50 STATI",
+"set": [
+{
+"cas": {
+"o": 0
+},
+"map": {
+"o": 1
+}
+}
+]
+},
+{
+"cap": "Ogni Stato ha un certo numero di grandi elettori. Chi ha più abitanti, ne ha di più.",
+"cam": [
+180,
+230,
+1.1
+],
+"tag": "il peso di ogni Stato",
+"tc": "y"
+},
+{
+"cap": "In tutto sono cinquecentotrentotto.",
+"big": "GRANDI ELETTORI",
+"cam": [
+180,
+240,
+1
+],
+"set": [
+{
+"map": {
+"o": 0
+},
+"num": {
+"o": 1
+}
+}
+]
+},
+{
+"cap": "In quasi tutti gli Stati chi arriva primo prende tutto. Anche se vince per un voto.",
+"set": [
+{
+"num": {
+"o": 0
+},
+"uno": {
+"o": 1
+}
+},
+{
+"tut": {
+"o": 1
+}
+}
+],
+"tag": "chi vince prende tutto",
+"tc": "r"
+},
+{
+"cap": "Fanno eccezione il Maine e il Nebraska, che possono dividerli.",
+"tag": "2 eccezioni",
+"tc": "y"
+},
+{
+"cap": "Per diventare presidente ne servono duecentosettanta.",
+"big": "270",
+"set": [
+{
+"uno": {
+"o": 0
+},
+"tut": {
+"o": 0
+},
+"n27": {
+"o": 1
+}
+}
+]
+},
+{
+"cap": "Molti Stati votano quasi sempre allo stesso modo. Così la sfida si gioca in pochi Stati incerti.",
+"big": "STATI IN BILICO",
+"set": [
+{
+"n27": {
+"o": 0
+},
+"col": {
+"o": 1
+}
+}
+]
+},
+{
+"cap": "Se vinci di poco in tanti Stati, e perdi di molto in altri, puoi avere meno voti e vincere lo stesso.",
+"set": [
+{
+"col": {
+"o": 0
+},
+"due": {
+"o": 1
+}
+}
+],
+"tag": "i conti non coincidono",
+"tc": "r"
+},
+{
+"cap": "È successo cinque volte. Le ultime nel duemila e nel duemilasedici.",
+"tag": "5 volte nella storia",
+"tc": "y"
+},
+{
+"cap": "Chi lo difende dice che dà peso anche agli Stati piccoli, e obbliga a cercare voti ovunque.",
+"set": [
+{
+"due": {
+"o": 0
+},
+"map": {
+"o": 1
+}
+}
+],
+"tag": "la tesi a favore",
+"tc": "y"
+},
+{
+"cap": "Chi lo critica dice che ogni voto dovrebbe contare uguale. Il dibattito è aperto da due secoli.",
+"tag": "la tesi contraria",
+"tc": "y"
+}
+],
+"id": "v-usa",
+"day": "2026-12-31",
+"vo": "https://raw.githubusercontent.com/GUCC15/knowledge-feed/main/v/"
+},
+{
+"title": "Come fa un pannello solare a dare corrente?",
+"name": "Il pannello solare",
+"cat": "Scienza",
+"facts": [
+"I fotoni liberano elettroni nel silicio.",
+"Gli elettroni vanno in un verso solo.",
+"L'inverter rende la corrente adatta alla casa."
+],
+"quiz": {
+"q": "Che cosa libera un fotone?",
+"o": [
+"Un elettrone",
+"Un atomo di ossigeno",
+"Una scintilla"
+],
+"a": 0
+},
+"src": [
+{
+"t": "Wikipedia, Cella fotovoltaica",
+"u": "https://it.wikipedia.org/wiki/Cella_fotovoltaica"
+}
+],
+"svg": "<rect x=\"-400\" y=\"-200\" width=\"1160\" height=\"900\" fill=\"#cfe8f7\"/><circle cx=\"300\" cy=\"120\" r=\"30\" fill=\"#ffd23f\"/><g id=\"rag\"><path d=\"M284 146L190 236\" stroke=\"#ffd23f\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"fw\"/><path d=\"M268 150L168 238\" stroke=\"#ffd23f\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"fw\"/><path d=\"M252 154L146 240\" stroke=\"#ffd23f\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"fw\"/><path d=\"M236 158L124 242\" stroke=\"#ffd23f\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"fw\"/><path d=\"M220 162L102 244\" stroke=\"#ffd23f\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"fw\"/></g><g id=\"tet\"><path d=\"M-20 402L60 300H300L380 402Z\" stroke=\"#39424c\" stroke-width=\"4\" fill=\"#b5563f\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M96 296L132 236H292L268 296Z\" stroke=\"#39424c\" stroke-width=\"4\" fill=\"#1f3f7a\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M150 236L118 296M190 236L164 296M232 236L212 296M112 266H282\" stroke=\"#8fb4e8\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g id=\"sez\" opacity=\"0\"><rect x=\"-60\" y=\"84\" width=\"480\" height=\"330\" fill=\"#e8eef2\"/><rect x=\"40\" y=\"190\" width=\"280\" height=\"56\" fill=\"#7db8ff\" stroke=\"#39424c\" stroke-width=\"3\"/><rect x=\"40\" y=\"246\" width=\"280\" height=\"84\" fill=\"#2f5fae\" stroke=\"#39424c\" stroke-width=\"3\"/><text x=\"94\" y=\"224\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#13202b\">strato 1</text><text x=\"94\" y=\"300\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">strato 2</text><path d=\"M40 246H320\" stroke=\"#fff\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"8 6\"/></g><g id=\"fot\" opacity=\"0\"><path d=\"M300 100L226 196\" stroke=\"#ffd23f\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"fw\"/><path d=\"M330 130L256 210\" stroke=\"#ffd23f\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"fw\"/><circle cx=\"222\" cy=\"200\" r=\"8\" fill=\"#ffd23f\"/><circle cx=\"252\" cy=\"214\" r=\"8\" fill=\"#ffd23f\"/></g><g id=\"el\" opacity=\"0\"><circle cx=\"180\" cy=\"276\" r=\"10\" fill=\"#fff\" stroke=\"#e5484d\" stroke-width=\"3\"/><path d=\"M176 276h8\" stroke=\"#39424c\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"222\" cy=\"290\" r=\"10\" fill=\"#fff\" stroke=\"#e5484d\" stroke-width=\"3\"/><path d=\"M218 290h8\" stroke=\"#39424c\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"264\" cy=\"272\" r=\"10\" fill=\"#fff\" stroke=\"#e5484d\" stroke-width=\"3\"/><path d=\"M260 272h8\" stroke=\"#39424c\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g id=\"fil\" opacity=\"0\"><path d=\"M320 210H346V376H30V300H40\" stroke=\"#39424c\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M320 210H346V376H30V300H40\" stroke=\"#ffd23f\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"fw\"/><circle cx=\"188\" cy=\"376\" r=\"18\" fill=\"#fff7c4\" stroke=\"#39424c\" stroke-width=\"3\"/><path d=\"M181 382l7-14 7 14\" stroke=\"#ff8a3d\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g id=\"inv\" opacity=\"0\"><rect x=\"60\" y=\"320\" width=\"70\" height=\"44\" fill=\"#f8fafb\" rx=\"5\" stroke=\"#39424c\" stroke-width=\"3\"/><text x=\"95\" y=\"347\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#13202b\">inverter</text></g><g id=\"not\" opacity=\"0\"><rect x=\"-400\" y=\"-200\" width=\"1160\" height=\"900\" fill=\"#0d1b2a\" opacity=\".72\"/><circle cx=\"300\" cy=\"120\" r=\"20\" fill=\"#f4f1de\"/></g>",
+"clips": [
+{
+"cap": "Un pannello solare fa corrente senza muovere niente. Come fa?",
+"tag": "nessuna parte che gira",
+"tc": "y"
+},
+{
+"cap": "È fatto di celle di silicio. Il silicio si ricava dalla sabbia.",
+"big": "SILICIO",
+"cam": [
+195,
+260,
+1.5
+]
+},
+{
+"cap": "Ogni cella ha due strati, trattati in modo diverso.",
+"cam": [
+180,
+250,
+1
+],
+"set": [
+{
+"sez": {
+"o": 1
+}
+}
+],
+"tag": "dentro una cella",
+"tc": "y"
+},
+{
+"cap": "Al confine tra i due nasce una spinta elettrica che va in un verso solo.",
+"cam": [
+180,
+250,
+1.3
+],
+"tag": "come una porta girevole",
+"tc": "y"
+},
+{
+"cap": "La luce arriva a pacchetti: i fotoni.",
+"big": "FOTONI",
+"cam": [
+200,
+220,
+1.05
+],
+"set": [
+{
+"fot": {
+"o": 1
+}
+}
+]
+},
+{
+"cap": "Un fotone colpisce il silicio, e libera un elettrone.",
+"set": [
+{},
+{
+"el": {
+"o": 1
+}
+}
+],
+"tag": "l'elettrone si stacca",
+"tc": "g"
+},
+{
+"cap": "La spinta lo manda sempre dalla stessa parte.",
+"set": [
+{},
+{
+"el": {
+"y": -66,
+"d": 1.4
+}
+}
+],
+"tag": "tutti in un verso",
+"tc": "y"
+},
+{
+"cap": "Se colleghi un filo, gli elettroni ci corrono dentro. È corrente.",
+"big": "CORRENTE",
+"mark": "ok",
+"set": [
+{
+"fil": {
+"o": 1
+}
+}
+]
+},
+{
+"cap": "È corrente continua. Un apparecchio, l'inverter, la trasforma in quella di casa.",
+"cam": [
+180,
+250,
+1
+],
+"set": [
+{
+"sez": {
+"o": 0
+},
+"fot": {
+"o": 0
+},
+"el": {
+"o": 0
+},
+"fil": {
+"o": 0
+}
+},
+{
+"inv": {
+"o": 1
+}
+}
+],
+"tag": "inverter",
+"tc": "y"
+},
+{
+"cap": "Un pannello comune trasforma in corrente circa un quinto della luce che riceve.",
+"tag": "circa il 20%",
+"tc": "y"
+},
+{
+"cap": "Di notte non produce. Per questo servono la rete, o delle batterie.",
+"mark": "no",
+"set": [
+{
+"not": {
+"o": 1
+}
+}
+],
+"tag": "di notte: zero",
+"tc": "r"
+},
+{
+"cap": "Il Sole manda sulla Terra molta più energia di quanta ne usiamo. Il difficile è raccoglierla e conservarla.",
+"set": [
+{
+"not": {
+"o": 0
+}
+}
+],
+"tag": "il problema è conservarla",
+"tc": "g"
+}
+],
+"id": "v-solare",
+"day": "2026-12-31",
+"vo": "https://raw.githubusercontent.com/GUCC15/knowledge-feed/main/v/"
+},
+{
+"title": "Perché all'ONU un solo Paese può bloccare tutto?",
+"name": "Il veto all'ONU",
+"cat": "Politica",
+"facts": [
+"Il Consiglio di sicurezza ha 15 membri, 5 permanenti.",
+"Servono 9 sì e nessun no dei cinque.",
+"Astenersi non è mettere il veto."
+],
+"quiz": {
+"q": "Che cosa fa cadere una decisione?",
+"o": [
+"Il no di un membro permanente",
+"L'astensione della Francia",
+"Quattro no qualsiasi"
+],
+"a": 0
+},
+"src": [
+{
+"t": "Nazioni Unite, il sistema di voto",
+"u": "https://www.un.org/securitycouncil/content/voting-system"
+},
+{
+"t": "Biblioteca ONU",
+"u": "https://research.un.org/en/docs/sc/voting"
+}
+],
+"svg": "<g id=\"tav\" opacity=\"0\"><path d=\"M180 206C236 206 262 232 262 262S236 318 180 318 98 292 98 262 124 206 180 206Z\" stroke=\"#39424c\" stroke-width=\"4\" fill=\"#c9a06a\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"180\" cy=\"178\" r=\"15\" fill=\"#ffd23f\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"228\" cy=\"185\" r=\"15\" fill=\"#b5c0c8\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"268\" cy=\"206\" r=\"15\" fill=\"#b5c0c8\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"292\" cy=\"236\" r=\"15\" fill=\"#ffd23f\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"297\" cy=\"271\" r=\"15\" fill=\"#b5c0c8\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"282\" cy=\"304\" r=\"15\" fill=\"#b5c0c8\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"249\" cy=\"330\" r=\"15\" fill=\"#ffd23f\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"205\" cy=\"344\" r=\"15\" fill=\"#b5c0c8\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"155\" cy=\"344\" r=\"15\" fill=\"#b5c0c8\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"111\" cy=\"330\" r=\"15\" fill=\"#ffd23f\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"78\" cy=\"304\" r=\"15\" fill=\"#b5c0c8\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"63\" cy=\"271\" r=\"15\" fill=\"#b5c0c8\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"68\" cy=\"236\" r=\"15\" fill=\"#ffd23f\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"92\" cy=\"206\" r=\"15\" fill=\"#b5c0c8\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"132\" cy=\"185\" r=\"15\" fill=\"#b5c0c8\" stroke=\"#39424c\" stroke-width=\"3\"/></g><g id=\"nom\" opacity=\"0\"><text x=\"180\" y=\"160\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#13202b\">USA</text><text x=\"318\" y=\"212\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#13202b\">Russia</text><text x=\"256\" y=\"366\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#13202b\">Cina</text><text x=\"100\" y=\"366\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#13202b\">Francia</text><text x=\"46\" y=\"212\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#13202b\">R. Unito</text></g><g id=\"si9\" opacity=\"0\"><circle cx=\"180\" cy=\"178\" r=\"15\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"228\" cy=\"185\" r=\"15\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"268\" cy=\"206\" r=\"15\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"292\" cy=\"236\" r=\"15\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"297\" cy=\"271\" r=\"15\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"282\" cy=\"304\" r=\"15\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"249\" cy=\"330\" r=\"15\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"205\" cy=\"344\" r=\"15\" fill=\"#b5c0c8\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"155\" cy=\"344\" r=\"15\" fill=\"#b5c0c8\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"111\" cy=\"330\" r=\"15\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"78\" cy=\"304\" r=\"15\" fill=\"#b5c0c8\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"63\" cy=\"271\" r=\"15\" fill=\"#b5c0c8\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"68\" cy=\"236\" r=\"15\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"92\" cy=\"206\" r=\"15\" fill=\"#b5c0c8\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"132\" cy=\"185\" r=\"15\" fill=\"#b5c0c8\" stroke=\"#39424c\" stroke-width=\"3\"/></g><g id=\"vet\" opacity=\"0\"><circle cx=\"180\" cy=\"178\" r=\"15\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"228\" cy=\"185\" r=\"15\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"268\" cy=\"206\" r=\"15\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"292\" cy=\"236\" r=\"15\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"297\" cy=\"271\" r=\"15\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"282\" cy=\"304\" r=\"15\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"249\" cy=\"330\" r=\"15\" fill=\"#e5484d\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"205\" cy=\"344\" r=\"15\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"155\" cy=\"344\" r=\"15\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"111\" cy=\"330\" r=\"15\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"78\" cy=\"304\" r=\"15\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"63\" cy=\"271\" r=\"15\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"68\" cy=\"236\" r=\"15\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"92\" cy=\"206\" r=\"15\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"132\" cy=\"185\" r=\"15\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"3\"/></g><g id=\"ast\" opacity=\"0\"><circle cx=\"180\" cy=\"178\" r=\"15\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"228\" cy=\"185\" r=\"15\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"268\" cy=\"206\" r=\"15\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"292\" cy=\"236\" r=\"15\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"297\" cy=\"271\" r=\"15\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"282\" cy=\"304\" r=\"15\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"249\" cy=\"330\" r=\"15\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"205\" cy=\"344\" r=\"15\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"155\" cy=\"344\" r=\"15\" fill=\"#b5c0c8\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"111\" cy=\"330\" r=\"15\" fill=\"#fff\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"78\" cy=\"304\" r=\"15\" fill=\"#b5c0c8\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"63\" cy=\"271\" r=\"15\" fill=\"#b5c0c8\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"68\" cy=\"236\" r=\"15\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"92\" cy=\"206\" r=\"15\" fill=\"#b5c0c8\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"132\" cy=\"185\" r=\"15\" fill=\"#b5c0c8\" stroke=\"#39424c\" stroke-width=\"3\"/></g><g id=\"ris\" opacity=\"0\"><rect x=\"156\" y=\"230\" width=\"48\" height=\"64\" fill=\"#fff\" rx=\"4\" stroke=\"#39424c\" stroke-width=\"3\"/><text x=\"180\" y=\"250\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#13202b\">RISOL.</text><path d=\"M166 262h28M166 272h28M166 282h18\" stroke=\"#5f6b77\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g id=\"blo\" opacity=\"0\"><path d=\"M150 230L210 294M210 230L150 294\" stroke=\"#e5484d\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g id=\"ass\" opacity=\"0\"><circle cx=\"134.0\" cy=\"330.0\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"135.6\" cy=\"318.1\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"140.2\" cy=\"307.0\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"147.5\" cy=\"297.5\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"157.0\" cy=\"290.2\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"168.1\" cy=\"285.6\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"180.0\" cy=\"284.0\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"191.9\" cy=\"285.6\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"203.0\" cy=\"290.2\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"212.5\" cy=\"297.5\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"219.8\" cy=\"307.0\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"224.4\" cy=\"318.1\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"226.0\" cy=\"330.0\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"116.0\" cy=\"330.0\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"117.2\" cy=\"317.5\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"120.9\" cy=\"305.5\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"126.8\" cy=\"294.4\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"134.7\" cy=\"284.7\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"144.4\" cy=\"276.8\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"155.5\" cy=\"270.9\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"167.5\" cy=\"267.2\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"180.0\" cy=\"266.0\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"192.5\" cy=\"267.2\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"204.5\" cy=\"270.9\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"215.6\" cy=\"276.8\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"225.3\" cy=\"284.7\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"233.2\" cy=\"294.4\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"239.1\" cy=\"305.5\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"242.8\" cy=\"317.5\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"244.0\" cy=\"330.0\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"98.0\" cy=\"330.0\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"99.0\" cy=\"317.2\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"102.0\" cy=\"304.7\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"106.9\" cy=\"292.8\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"113.7\" cy=\"281.8\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"122.0\" cy=\"272.0\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"131.8\" cy=\"263.7\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"142.8\" cy=\"256.9\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"154.7\" cy=\"252.0\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"167.2\" cy=\"249.0\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"180.0\" cy=\"248.0\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"192.8\" cy=\"249.0\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"205.3\" cy=\"252.0\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"217.2\" cy=\"256.9\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"228.2\" cy=\"263.7\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"238.0\" cy=\"272.0\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"246.3\" cy=\"281.8\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"253.1\" cy=\"292.8\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"258.0\" cy=\"304.7\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"261.0\" cy=\"317.2\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"262.0\" cy=\"330.0\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"80.0\" cy=\"330.0\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"80.9\" cy=\"316.9\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"83.4\" cy=\"304.1\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"87.6\" cy=\"291.7\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"93.4\" cy=\"280.0\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"100.7\" cy=\"269.1\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"109.3\" cy=\"259.3\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"119.1\" cy=\"250.7\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"130.0\" cy=\"243.4\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"141.7\" cy=\"237.6\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"154.1\" cy=\"233.4\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"166.9\" cy=\"230.9\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"180.0\" cy=\"230.0\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"193.1\" cy=\"230.9\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"205.9\" cy=\"233.4\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"218.3\" cy=\"237.6\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"230.0\" cy=\"243.4\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"240.9\" cy=\"250.7\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"250.7\" cy=\"259.3\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"259.3\" cy=\"269.1\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"266.6\" cy=\"280.0\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"272.4\" cy=\"291.7\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"276.6\" cy=\"304.1\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"279.1\" cy=\"316.9\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"280.0\" cy=\"330.0\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"62.0\" cy=\"330.0\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"62.7\" cy=\"316.8\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"65.0\" cy=\"303.7\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"68.6\" cy=\"291.0\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"73.7\" cy=\"278.8\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"80.1\" cy=\"267.2\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"87.7\" cy=\"256.4\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"96.6\" cy=\"246.6\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"106.4\" cy=\"237.7\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"117.2\" cy=\"230.1\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"128.8\" cy=\"223.7\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"141.0\" cy=\"218.6\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"153.7\" cy=\"215.0\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"166.8\" cy=\"212.7\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"180.0\" cy=\"212.0\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"193.2\" cy=\"212.7\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"206.3\" cy=\"215.0\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"219.0\" cy=\"218.6\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"231.2\" cy=\"223.7\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"242.8\" cy=\"230.1\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"253.6\" cy=\"237.7\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"263.4\" cy=\"246.6\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"272.3\" cy=\"256.4\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"279.9\" cy=\"267.2\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"286.3\" cy=\"278.8\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"291.4\" cy=\"291.0\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"295.0\" cy=\"303.7\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"297.3\" cy=\"316.8\" r=\"5\" fill=\"#5b9bd8\"/><circle cx=\"298.0\" cy=\"330.0\" r=\"5\" fill=\"#5b9bd8\"/><text x=\"180\" y=\"366\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#13202b\">193 Paesi</text></g><g id=\"gue\" opacity=\"0\"><circle cx=\"180\" cy=\"250\" r=\"84\" fill=\"#2f7de1\" stroke=\"#39424c\" stroke-width=\"4\"/><path d=\"M126 220c26-20 50 0 34 22s12 34-14 46M208 190c26 6 22 34 38 40M196 286c24-8 38 6 26 22\" stroke=\"#2fae66\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+"clips": [
+{
+"cap": "All'ONU un solo Paese può bloccare tutti gli altri. Come è possibile?",
+"set": [
+{
+"ass": {
+"o": 1
+}
+}
+],
+"tag": "uno contro tutti",
+"tc": "y"
+},
+{
+"cap": "Quasi tutti i Paesi del mondo siedono nell'Assemblea. Ma i suoi voti, di solito, sono solo raccomandazioni.",
+"big": "ASSEMBLEA"
+},
+{
+"cap": "Le decisioni obbligatorie su guerra e pace le prende un gruppo più piccolo.",
+"big": "CONSIGLIO",
+"set": [
+{
+"ass": {
+"o": 0
+},
+"tav": {
+"o": 1
+}
+}
+]
+},
+{
+"cap": "Sono quindici Paesi. Dieci cambiano: restano due anni.",
+"tag": "10 a rotazione",
+"tc": "y"
+},
+{
+"cap": "Cinque invece ci sono sempre: Stati Uniti, Russia, Cina, Francia e Regno Unito.",
+"big": "I 5 PERMANENTI",
+"set": [
+{
+"nom": {
+"o": 1
+}
+}
+]
+},
+{
+"cap": "Sono i vincitori della Seconda guerra mondiale. L'ONU è nata proprio allora.",
+"set": [
+{
+"tav": {
+"o": 0
+},
+"nom": {
+"o": 0
+},
+"gue": {
+"o": 1
+}
+}
+],
+"tag": "nata nel 1945",
+"tc": "y"
+},
+{
+"cap": "Per approvare una decisione servono almeno nove sì su quindici.",
+"mark": "ok",
+"set": [
+{
+"gue": {
+"o": 0
+},
+"tav": {
+"o": 1
+},
+"ris": {
+"o": 1
+}
+},
+{
+"si9": {
+"o": 1
+}
+}
+],
+"tag": "9 sì su 15",
+"tc": "g"
+},
+{
+"cap": "Ma se uno dei cinque vota no, la decisione cade. Anche con quattordici sì.",
+"big": "VETO",
+"mark": "no",
+"set": [
+{
+"si9": {
+"o": 0
+},
+"vet": {
+"o": 1
+}
+},
+{
+"blo": {
+"o": 1
+}
+}
+]
+},
+{
+"cap": "Se non è d'accordo ma non vuole bloccare, può astenersi. E la decisione può passare.",
+"set": [
+{
+"vet": {
+"o": 0
+},
+"blo": {
+"o": 0
+},
+"ast": {
+"o": 1
+}
+}
+],
+"tag": "astenersi non blocca",
+"tc": "y"
+},
+{
+"cap": "Tutti e cinque hanno usato il veto, almeno una volta.",
+"set": [
+{
+"ast": {
+"o": 0
+},
+"nom": {
+"o": 1
+}
+}
+],
+"tag": "l'hanno usato tutti",
+"tc": "y"
+},
+{
+"cap": "Chi lo difende dice che tiene al tavolo le grandi potenze, ed evita scontri diretti tra loro.",
+"set": [
+{
+"ris": {
+"o": 0
+}
+}
+],
+"tag": "la tesi a favore",
+"tc": "y"
+},
+{
+"cap": "Chi lo critica dice che paralizza l'ONU proprio quando serve. Per cambiarlo, però, servono anche i loro voti.",
+"tag": "la tesi contraria",
+"tc": "r"
+}
+],
+"id": "v-onu",
+"day": "2026-12-31",
+"vo": "https://raw.githubusercontent.com/GUCC15/knowledge-feed/main/v/"
+},
+{
+"title": "Come fa un sottomarino a salire e scendere?",
+"name": "Il sottomarino",
+"cat": "Scienza",
+"facts": [
+"Riempie i cassoni d'acqua per scendere.",
+"Li svuota con aria compressa per salire.",
+"Ogni 10 metri la pressione sale di un'atmosfera."
+],
+"quiz": {
+"q": "Come fa a risalire?",
+"o": [
+"Accende un pallone",
+"Soffia aria nei serbatoi",
+"Butta l'ancora"
+],
+"a": 1
+},
+"src": [
+{
+"t": "Wikipedia, Sottomarino",
+"u": "https://it.wikipedia.org/wiki/Sottomarino"
+}
+],
+"svg": "<rect x=\"-400\" y=\"150\" width=\"1160\" height=\"500\" fill=\"#2b7fc4\"/><path d=\"M-20 150C60 142 120 158 200 150S320 142 400 150\" stroke=\"#a9dcff\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-400 398C-100 380 80 402 180 392S420 400 760 392V700H-400Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#c9b07a\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><defs><clipPath id=\"ta\"><path d=\"M58 150C58 128 82 118 98 116V184C82 182 58 172 58 150ZM268 116C298 120 314 138 320 150C314 162 298 180 268 184Z\"/></clipPath></defs><g id=\"sub\"><path d=\"M46 150C46 118 84 108 120 108H250C300 108 322 134 330 150C322 166 300 192 250 192H120C84 192 46 182 46 150Z\" stroke=\"#39424c\" stroke-width=\"5\" fill=\"#8d99a6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M158 108V84H206V108\" stroke=\"#39424c\" stroke-width=\"5\" fill=\"#8d99a6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M192 84V62h14\" stroke=\"#39424c\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M104 128H262V172H104Z\" stroke=\"#39424c\" stroke-width=\"3\" fill=\"#fff7e0\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(134 166) scale(0.7)\"><circle cx=\"0\" cy=\"-22\" r=\"10\" fill=\"#f0c8a0\" stroke=\"#39424c\" stroke-width=\"2\"/><path d=\"M-15 16C-15 -8 15 -8 15 16Z\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"#e5484d\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(182 166) scale(0.7)\"><circle cx=\"0\" cy=\"-22\" r=\"10\" fill=\"#f0c8a0\" stroke=\"#39424c\" stroke-width=\"2\"/><path d=\"M-15 16C-15 -8 15 -8 15 16Z\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"#2f7de1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(230 166) scale(0.7)\"><circle cx=\"0\" cy=\"-22\" r=\"10\" fill=\"#f0c8a0\" stroke=\"#39424c\" stroke-width=\"2\"/><path d=\"M-15 16C-15 -8 15 -8 15 16Z\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"#2fae66\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><path d=\"M58 150C58 128 82 118 98 116V184C82 182 58 172 58 150ZM268 116C298 120 314 138 320 150C314 162 298 180 268 184Z\" stroke=\"#39424c\" stroke-width=\"3\" fill=\"#fff\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g clip-path=\"url(#ta)\"><g id=\"zav\"><rect x=\"50\" y=\"190\" width=\"280\" height=\"90\" fill=\"#4aa8ea\"/></g></g><path d=\"M58 150C58 128 82 118 98 116V184C82 182 58 172 58 150ZM268 116C298 120 314 138 320 150C314 162 298 180 268 184Z\" stroke=\"#39424c\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g class=\"sp\"><path d=\"M36 128V172\" stroke=\"#39424c\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g id=\"aria\" opacity=\"0\"><circle cx=\"78\" cy=\"200\" r=\"5\" fill=\"#fff\"/><circle cx=\"90\" cy=\"214\" r=\"5\" fill=\"#fff\"/><circle cx=\"292\" cy=\"200\" r=\"5\" fill=\"#fff\"/><circle cx=\"280\" cy=\"214\" r=\"5\" fill=\"#fff\"/></g><g id=\"son\" opacity=\"0\"><path d=\"M340 136Q352 150 340 164\" stroke=\"#ffd23f\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M356 128Q372 150 356 172\" stroke=\"#ffd23f\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M372 120Q392 150 372 180\" stroke=\"#ffd23f\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></g><g id=\"su\" opacity=\"0\"><path d=\"M180 372L180 310M173.8 319.1L180 310L186.2 319.1\" stroke=\"#2fae66\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g id=\"giu\" opacity=\"0\"><path d=\"M180 60L180 100M186.2 90.9L180 100L173.8 90.9\" stroke=\"#e5484d\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g id=\"pr\" opacity=\"0\"><path d=\"M110 236l0 18M180 236v18M250 236v18M110 360v-18M180 360v-18M250 360v-18\" stroke=\"#ff8a3d\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+"clips": [
+{
+"cap": "Un sottomarino può galleggiare, affondare e tornare su. Quando vuole. Come fa?",
+"set": [
+{
+"sub": {
+"y": 0
+}
+}
+],
+"tag": "su e giù a comando",
+"tc": "y"
+},
+{
+"cap": "Tutto dipende dal peso. Se pesa meno dell'acqua che sposta, galleggia.",
+"cam": [
+180,
+190,
+1.1
+],
+"tag": "leggero: galleggia",
+"tc": "y"
+},
+{
+"cap": "Tra lo scafo esterno e quello interno ci sono dei serbatoi vuoti.",
+"big": "CASSONI",
+"cam": [
+180,
+150,
+1.25
+]
+},
+{
+"cap": "Per scendere li apre, ed entra acqua di mare.",
+"set": [
+{},
+{
+"zav": {
+"y": -80,
+"d": 2.2
+}
+}
+],
+"tag": "entra acqua",
+"tc": "y"
+},
+{
+"cap": "Il sottomarino diventa più pesante, e va giù.",
+"cam": [
+180,
+240,
+1
+],
+"set": [
+{
+"giu": {
+"o": 1
+}
+},
+{
+"giu": {
+"o": 0
+},
+"sub": {
+"y": 130,
+"d": 2.5
+}
+}
+],
+"tag": "pesante: scende",
+"tc": "r"
+},
+{
+"cap": "Con la giusta quantità di acqua resta sospeso: non sale e non scende.",
+"big": "IN EQUILIBRIO",
+"mark": "ok",
+"set": [
+{
+"zav": {
+"y": -52
+}
+}
+]
+},
+{
+"cap": "Poi le eliche lo spingono, e delle alette lo inclinano, come un aereo.",
+"set": [
+{
+"sub": {
+"y": 130,
+"r": 0
+}
+},
+{
+"sub": {
+"y": 150,
+"r": 6,
+"d": 1.2
+}
+},
+{
+"sub": {
+"y": 130,
+"r": 0,
+"d": 1.2
+}
+}
+],
+"tag": "eliche e alette",
+"tc": "y"
+},
+{
+"cap": "Per risalire usa aria compressa. Soffia nei serbatoi e caccia fuori l'acqua.",
+"set": [
+{
+"zav": {
+"y": 0,
+"d": 1.5
+},
+"aria": {
+"o": 1
+}
+},
+{
+"su": {
+"o": 1
+}
+},
+{
+"su": {
+"o": 0
+},
+"aria": {
+"o": 0
+},
+"sub": {
+"y": 0,
+"d": 2
+}
+}
+],
+"tag": "aria dentro, acqua fuori",
+"tc": "g"
+},
+{
+"cap": "Il nemico è la pressione. Ogni dieci metri sale di un'atmosfera.",
+"mark": "no",
+"set": [
+{
+"zav": {
+"y": -52
+},
+"sub": {
+"y": 146,
+"d": 1.5
+}
+},
+{
+"pr": {
+"o": 1
+}
+}
+],
+"tag": "+1 atmosfera ogni 10 m",
+"tc": "r"
+},
+{
+"cap": "Per questo lo scafo interno è un tubo tondo e robusto. La forma rotonda resiste meglio.",
+"tag": "tondo = più forte",
+"tc": "g"
+},
+{
+"cap": "Sott'acqua la luce arriva poco. Allora ascolta: manda un suono, e aspetta l'eco.",
+"big": "SONAR",
+"cam": [
+222,
+240,
+0.95
+],
+"set": [
+{
+"pr": {
+"o": 0
+}
+},
+{
+"son": {
+"o": 1
+}
+}
+]
+},
+{
+"cap": "In fondo è una nave che sa cambiare peso.",
+"mark": "ok",
+"set": [
+{
+"son": {
+"o": 0
+},
+"zav": {
+"y": 0
+},
+"sub": {
+"y": 0,
+"d": 2.5
+}
+}
+],
+"tag": "cambia peso",
+"tc": "g"
+}
+],
+"id": "v-sottomarino",
+"day": "2026-12-31",
+"vo": "https://raw.githubusercontent.com/GUCC15/knowledge-feed/main/v/"
+},
+{
+"title": "A chi deve i soldi lo Stato?",
+"name": "Il debito pubblico",
+"cat": "Politica",
+"facts": [
+"Il deficit è quello che manca in un anno, il debito è la somma.",
+"In Italia supera i 3.200 miliardi di euro (settembre 2026).",
+"È circa il 138% del PIL."
+],
+"quiz": {
+"q": "Che cos'è il deficit?",
+"o": [
+"Tutto il debito",
+"Quello che manca in un anno",
+"Una tassa"
+],
+"a": 1
+},
+"src": [
+{
+"t": "Osservatorio Conti Pubblici Italiani",
+"u": "https://osservatoriocpi.unicatt.it/ocpi-pubblicazioni-debito-pubblico-italiano-stabile-ma-ancora-molto-costoso"
+},
+{
+"t": "Borsa Italiana, chi detiene il debito",
+"u": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/economia/debito-pubblico-stranieri-oltre-1150-miliardi-36-dal-2022-425-miliardi-53_2026-08-17_TLB.html?lang=it"
+},
+{
+"t": "Rankia, dati di settembre 2026",
+"u": "https://rankia.it/debito-pubblico-italiano/"
+}
+],
+"svg": "<g id=\"sta\"><g transform=\"translate(180 190) scale(1.3)\"><path d=\"M-46 -22L0 -48L46 -22Z\" stroke=\"#39424c\" stroke-width=\"3\" fill=\"#dfe6ec\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-38\" y=\"-20\" width=\"10\" height=\"38\" fill=\"#dfe6ec\" stroke=\"#39424c\" stroke-width=\"2\"/><rect x=\"-18\" y=\"-20\" width=\"10\" height=\"38\" fill=\"#dfe6ec\" stroke=\"#39424c\" stroke-width=\"2\"/><rect x=\"2\" y=\"-20\" width=\"10\" height=\"38\" fill=\"#dfe6ec\" stroke=\"#39424c\" stroke-width=\"2\"/><rect x=\"22\" y=\"-20\" width=\"10\" height=\"38\" fill=\"#dfe6ec\" stroke=\"#39424c\" stroke-width=\"2\"/><rect x=\"-46\" y=\"18\" width=\"92\" height=\"10\" fill=\"#dfe6ec\" stroke=\"#39424c\" stroke-width=\"3\"/></g><text x=\"180\" y=\"250\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#13202b\">Stato</text></g><g id=\"ent\" opacity=\"0\"><circle cx=\"50\" cy=\"300\" r=\"11\" fill=\"#ffd23f\" stroke=\"#a8791a\" stroke-width=\"3\"/><text x=\"50\" y=\"305\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#7a5a10\">€</text><circle cx=\"72\" cy=\"300\" r=\"11\" fill=\"#ffd23f\" stroke=\"#a8791a\" stroke-width=\"3\"/><text x=\"72\" y=\"305\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#7a5a10\">€</text><circle cx=\"94\" cy=\"300\" r=\"11\" fill=\"#ffd23f\" stroke=\"#a8791a\" stroke-width=\"3\"/><text x=\"94\" y=\"305\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#7a5a10\">€</text><circle cx=\"116\" cy=\"300\" r=\"11\" fill=\"#ffd23f\" stroke=\"#a8791a\" stroke-width=\"3\"/><text x=\"116\" y=\"305\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#7a5a10\">€</text><text x=\"84\" y=\"336\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#13202b\">tasse</text></g><g id=\"usc\" opacity=\"0\"><circle cx=\"220\" cy=\"300\" r=\"11\" fill=\"#ffd23f\" stroke=\"#a8791a\" stroke-width=\"3\"/><text x=\"220\" y=\"305\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#7a5a10\">€</text><circle cx=\"242\" cy=\"300\" r=\"11\" fill=\"#ffd23f\" stroke=\"#a8791a\" stroke-width=\"3\"/><text x=\"242\" y=\"305\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#7a5a10\">€</text><circle cx=\"264\" cy=\"300\" r=\"11\" fill=\"#ffd23f\" stroke=\"#a8791a\" stroke-width=\"3\"/><text x=\"264\" y=\"305\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#7a5a10\">€</text><circle cx=\"286\" cy=\"300\" r=\"11\" fill=\"#ffd23f\" stroke=\"#a8791a\" stroke-width=\"3\"/><text x=\"286\" y=\"305\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#7a5a10\">€</text><circle cx=\"308\" cy=\"300\" r=\"11\" fill=\"#ffd23f\" stroke=\"#a8791a\" stroke-width=\"3\"/><text x=\"308\" y=\"305\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#7a5a10\">€</text><circle cx=\"330\" cy=\"300\" r=\"11\" fill=\"#ffd23f\" stroke=\"#a8791a\" stroke-width=\"3\"/><text x=\"330\" y=\"305\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#7a5a10\">€</text><text x=\"276\" y=\"336\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#13202b\">spese</text></g><g id=\"e1\" opacity=\"0\"><path d=\"M90 284L140 238M129.1 239.6L140 238L137.5 248.7\" stroke=\"#2fae66\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g id=\"e2\" opacity=\"0\"><path d=\"M220 238L268 284M265.7 273.2L268 284L257.1 282.2\" stroke=\"#e5484d\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g id=\"buco\" opacity=\"0\"><rect x=\"128\" y=\"300\" width=\"84\" height=\"34\" fill=\"none\" rx=\"6\" stroke=\"#e5484d\" stroke-width=\"4\" stroke-dasharray=\"7 5\"/><text x=\"170\" y=\"322\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#e5484d\">manca</text></g><g id=\"btp\" opacity=\"0\"><rect x=\"156\" y=\"278\" width=\"48\" height=\"64\" fill=\"#fff7c4\" rx=\"4\" stroke=\"#39424c\" stroke-width=\"3\"/><text x=\"180\" y=\"298\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#13202b\">BTP</text><path d=\"M166 310h28M166 320h28M166 330h18\" stroke=\"#5f6b77\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g id=\"chi\" opacity=\"0\"><g transform=\"translate(50 330) scale(1.2)\"><circle cx=\"0\" cy=\"-22\" r=\"10\" fill=\"#f0c8a0\" stroke=\"#39424c\" stroke-width=\"2\"/><path d=\"M-15 16C-15 -8 15 -8 15 16Z\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"#4aa8ea\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(108 330) scale(1.2)\"><circle cx=\"0\" cy=\"-22\" r=\"10\" fill=\"#f0c8a0\" stroke=\"#39424c\" stroke-width=\"2\"/><path d=\"M-15 16C-15 -8 15 -8 15 16Z\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"#2fae66\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(252 330) scale(1.2)\"><circle cx=\"0\" cy=\"-22\" r=\"10\" fill=\"#f0c8a0\" stroke=\"#39424c\" stroke-width=\"2\"/><path d=\"M-15 16C-15 -8 15 -8 15 16Z\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"#ff8a3d\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(310 330) scale(1.2)\"><circle cx=\"0\" cy=\"-22\" r=\"10\" fill=\"#f0c8a0\" stroke=\"#39424c\" stroke-width=\"2\"/><path d=\"M-15 16C-15 -8 15 -8 15 16Z\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"#e5484d\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><text x=\"50\" y=\"370\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#13202b\">famiglie</text><text x=\"108\" y=\"370\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#13202b\">banche</text><text x=\"252\" y=\"370\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#13202b\">fondi</text><text x=\"310\" y=\"370\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#13202b\">estero</text></g><g id=\"sol\" opacity=\"0\"><circle cx=\"50\" cy=\"284\" r=\"11\" fill=\"#ffd23f\" stroke=\"#a8791a\" stroke-width=\"3\"/><text x=\"50\" y=\"289\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#7a5a10\">€</text><circle cx=\"108\" cy=\"284\" r=\"11\" fill=\"#ffd23f\" stroke=\"#a8791a\" stroke-width=\"3\"/><text x=\"108\" y=\"289\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#7a5a10\">€</text><circle cx=\"252\" cy=\"284\" r=\"11\" fill=\"#ffd23f\" stroke=\"#a8791a\" stroke-width=\"3\"/><text x=\"252\" y=\"289\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#7a5a10\">€</text><circle cx=\"310\" cy=\"284\" r=\"11\" fill=\"#ffd23f\" stroke=\"#a8791a\" stroke-width=\"3\"/><text x=\"310\" y=\"289\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#7a5a10\">€</text></g><g id=\"mont\" opacity=\"0\"><rect x=\"60\" y=\"340\" width=\"26\" height=\"40\" fill=\"#ff8a3d\" rx=\"3\"/><rect x=\"94\" y=\"322\" width=\"26\" height=\"58\" fill=\"#ff8a3d\" rx=\"3\"/><rect x=\"128\" y=\"302\" width=\"26\" height=\"78\" fill=\"#ff8a3d\" rx=\"3\"/><rect x=\"162\" y=\"276\" width=\"26\" height=\"104\" fill=\"#ff8a3d\" rx=\"3\"/><rect x=\"196\" y=\"248\" width=\"26\" height=\"132\" fill=\"#ff8a3d\" rx=\"3\"/><rect x=\"230\" y=\"218\" width=\"26\" height=\"162\" fill=\"#ff8a3d\" rx=\"3\"/><rect x=\"264\" y=\"184\" width=\"26\" height=\"196\" fill=\"#e5484d\" rx=\"3\"/><path d=\"M50 382H310\" stroke=\"#39424c\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g id=\"num\" opacity=\"0\"><text x=\"180\" y=\"230\" font-size=\"66\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#13202b\">3.200</text><text x=\"180\" y=\"266\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#5f6b77\">miliardi di euro</text><text x=\"180\" y=\"300\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#5f6b77\">settembre 2026</text></g><g id=\"pil\" opacity=\"0\"><rect x=\"80\" y=\"190\" width=\"90\" height=\"180\" fill=\"#4aa8ea\" rx=\"4\"/><text x=\"125\" y=\"288\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">100</text><text x=\"125\" y=\"392\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">PIL</text><rect x=\"190\" y=\"122\" width=\"90\" height=\"248\" fill=\"#e5484d\" rx=\"4\"/><text x=\"235\" y=\"258\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">138</text><text x=\"235\" y=\"392\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">debito</text></g><g id=\"int\" opacity=\"0\"><rect x=\"70\" y=\"300\" width=\"220\" height=\"44\" fill=\"#e3e8ea\" rx=\"6\"/><rect x=\"70\" y=\"300\" width=\"26\" height=\"44\" fill=\"#e5484d\" rx=\"6\"/><text x=\"180\" y=\"286\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#13202b\">una fetta va solo in interessi</text></g><g id=\"fid\" opacity=\"0\"><path d=\"M40 340C100 330 130 300 180 290S270 210 320 160\" stroke=\"#e5484d\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"90\" y=\"300\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#13202b\">rischio</text><text x=\"270\" y=\"336\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#13202b\">interessi</text><path d=\"M40 350H330M40 350V140\" stroke=\"#39424c\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+"clips": [
+{
+"cap": "Anche uno Stato si indebita. Ma a chi chiede i soldi?",
+"tag": "a chi li chiede?",
+"tc": "y"
+},
+{
+"cap": "Ogni anno lo Stato incassa, soprattutto con le tasse, e spende: pensioni, sanità, scuola, strade.",
+"cam": [
+180,
+250,
+1
+],
+"set": [
+{
+"ent": {
+"o": 1
+},
+"e1": {
+"o": 1
+}
+},
+{
+"usc": {
+"o": 1
+},
+"e2": {
+"o": 1
+}
+}
+],
+"tag": "entrate e uscite",
+"tc": "y"
+},
+{
+"cap": "Se spende più di quanto incassa, manca una parte. Si chiama deficit.",
+"big": "DEFICIT",
+"set": [
+{
+"ent": {
+"x": -24
+}
+},
+{
+"buco": {
+"o": 1
+}
+}
+]
+},
+{
+"cap": "Per coprirla chiede un prestito, vendendo dei titoli. In Italia, per esempio, i BTP.",
+"big": "TITOLI DI STATO",
+"set": [
+{
+"ent": {
+"o": 0
+},
+"usc": {
+"o": 0
+},
+"e1": {
+"o": 0
+},
+"e2": {
+"o": 0
+},
+"buco": {
+"o": 0
+},
+"btp": {
+"o": 1
+}
+}
+]
+},
+{
+"cap": "Li comprano famiglie, banche, fondi e investitori stranieri. Che oggi ne hanno più di un terzo.",
+"set": [
+{
+"chi": {
+"o": 1
+}
+},
+{
+"sol": {
+"o": 1
+}
+}
+],
+"tag": "chi presta",
+"tc": "y"
+},
+{
+"cap": "In cambio lo Stato promette di restituire tutto, più gli interessi.",
+"mark": "ok",
+"set": [
+{
+"sol": {
+"x": 0,
+"y": -34,
+"d": 1
+}
+}
+],
+"tag": "prestito + interessi",
+"tc": "g"
+},
+{
+"cap": "Se ogni anno manca qualcosa, i prestiti si sommano. Questo è il debito pubblico.",
+"big": "DEBITO",
+"set": [
+{
+"btp": {
+"o": 0
+},
+"chi": {
+"o": 0
+},
+"sol": {
+"o": 0
+},
+"sta": {
+"o": 0
+},
+"mont": {
+"o": 1
+}
+}
+]
+},
+{
+"cap": "In Italia supera i tremiladuecento miliardi di euro.",
+"set": [
+{
+"mont": {
+"o": 0
+},
+"num": {
+"o": 1
+}
+}
+],
+"tag": "dato Banca d'Italia",
+"tc": "r"
+},
+{
+"cap": "Per capire se è tanto, si confronta con il PIL, cioè quello che il Paese produce in un anno. È circa il centotrentotto per cento.",
+"big": "138%",
+"set": [
+{
+"num": {
+"o": 0
+},
+"pil": {
+"o": 1
+}
+}
+]
+},
+{
+"cap": "Se chi presta teme di non riavere i soldi, vuole interessi più alti. E il debito costa di più.",
+"mark": "no",
+"set": [
+{
+"pil": {
+"o": 0
+},
+"fid": {
+"o": 1
+}
+}
+],
+"tag": "meno fiducia, più costi",
+"tc": "r"
+},
+{
+"cap": "Una differenza con te: lo Stato può rinnovare i prestiti quasi senza fine, finché qualcuno si fida.",
+"set": [
+{
+"fid": {
+"o": 0
+},
+"sta": {
+"o": 1
+},
+"btp": {
+"o": 1
+}
+}
+],
+"tag": "si rinnova di continuo",
+"tc": "y"
+},
+{
+"cap": "Alcuni economisti vogliono ridurlo in fretta. Altri dicono che conta di più far crescere l'economia. Tu da che parte stai?",
+"set": [
+{
+"btp": {
+"o": 0
+}
+}
+],
+"tag": "tagliare o crescere?",
+"tc": "y"
+}
+],
+"id": "v-debito",
+"day": "2026-12-31",
+"vo": "https://raw.githubusercontent.com/GUCC15/knowledge-feed/main/v/"
+},
+{
+"title": "Come fa un razzo a spingersi nel vuoto?",
+"name": "Il razzo",
+"cat": "Spazio",
+"facts": [
+"Il razzo si appoggia al gas che butta via.",
+"Si porta dietro anche l'ossigeno.",
+"Sgancia gli stadi vuoti per alleggerirsi."
+],
+"quiz": {
+"q": "Su che cosa si appoggia un razzo?",
+"o": [
+"Sull'aria",
+"Sul terreno",
+"Sul gas che espelle"
+],
+"a": 2
+},
+"src": [
+{
+"t": "Wikipedia, Razzo",
+"u": "https://it.wikipedia.org/wiki/Razzo"
+}
+],
+"svg": "<rect x=\"-400\" y=\"-200\" width=\"1160\" height=\"900\" fill=\"#0d1b2a\"/><circle cx=\"40\" cy=\"100\" r=\"1.6\" fill=\"#fff\"/><circle cx=\"110\" cy=\"130\" r=\"1.6\" fill=\"#fff\"/><circle cx=\"290\" cy=\"100\" r=\"1.6\" fill=\"#fff\"/><circle cx=\"320\" cy=\"180\" r=\"1.6\" fill=\"#fff\"/><circle cx=\"30\" cy=\"260\" r=\"1.6\" fill=\"#fff\"/><circle cx=\"345\" cy=\"300\" r=\"1.6\" fill=\"#fff\"/><circle cx=\"70\" cy=\"200\" r=\"1.6\" fill=\"#fff\"/><circle cx=\"300\" cy=\"390\" r=\"1.6\" fill=\"#fff\"/><circle cx=\"50\" cy=\"360\" r=\"1.6\" fill=\"#fff\"/><g id=\"ter\"><path d=\"M-100 420C60 372 300 372 460 420V700H-100Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#2f7de1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"130\" y=\"376\" width=\"100\" height=\"10\" fill=\"#5f6b77\"/></g><g id=\"raz\" data-o=\"180 240\"><g id=\"fia\" data-o=\"180 344\" opacity=\"0\"><path d=\"M160 344C156 384 172 398 180 420C188 398 204 384 200 344Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#ff8a3d\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M168 344C166 370 176 380 180 394C184 380 194 370 192 344Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#ffd23f\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"pu\"/></g><g id=\"st1\"><rect x=\"156\" y=\"250\" width=\"48\" height=\"84\" fill=\"#f8fafb\" stroke=\"#39424c\" stroke-width=\"4\"/><path d=\"M156 306L134 336H156ZM204 306L226 336H204Z\" stroke=\"#39424c\" stroke-width=\"3\" fill=\"#e5484d\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M164 334L158 346H202L196 334Z\" stroke=\"#39424c\" stroke-width=\"3\" fill=\"#5f6b77\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g id=\"s1t\" opacity=\"0\"><rect x=\"162\" y=\"258\" width=\"36\" height=\"30\" fill=\"#7db8ff\"/><rect x=\"162\" y=\"292\" width=\"36\" height=\"34\" fill=\"#ffb36b\"/></g></g><g id=\"st2\"><rect x=\"160\" y=\"188\" width=\"40\" height=\"58\" fill=\"#f8fafb\" stroke=\"#39424c\" stroke-width=\"4\"/><path d=\"M168 246L164 254H196L192 246Z\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"#5f6b77\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g id=\"f2\" opacity=\"0\"><path d=\"M168 254C166 280 176 290 180 304C184 290 194 280 192 254Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#ff8a3d\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></g><g id=\"nas\"><path d=\"M160 188C160 150 172 132 180 122C188 132 200 150 200 188Z\" stroke=\"#39424c\" stroke-width=\"4\" fill=\"#e5484d\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"180\" cy=\"168\" r=\"8\" fill=\"#4aa8ea\" stroke=\"#39424c\" stroke-width=\"3\"/></g></g><g id=\"pal\" opacity=\"0\"><rect x=\"-60\" y=\"84\" width=\"480\" height=\"330\" fill=\"#e8eef2\"/><path d=\"M180 180C130 180 112 220 116 256C120 300 152 322 176 326L170 342H190L184 326C208 322 240 300 244 256C248 220 230 180 180 180Z\" stroke=\"#39424c\" stroke-width=\"4\" fill=\"#e5484d\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g id=\"soff\" opacity=\"0\"><path d=\"M180 344V400M168 344L156 394M192 344L204 394\" stroke=\"#4aa8ea\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"fw\"/></g><g id=\"a\" opacity=\"0\"><path d=\"M180 400L180 452M186.2 442.9L180 452L173.8 442.9\" stroke=\"#ff8a3d\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g id=\"b\" opacity=\"0\"><path d=\"M250 300L250 220M243.8 229.1L250 220L256.2 229.1\" stroke=\"#2fae66\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g id=\"pg\" opacity=\"0\"><path d=\"M180 372L180 408M186.2 398.9L180 408L173.8 398.9\" stroke=\"#ff8a3d\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g id=\"pb\" opacity=\"0\"><path d=\"M270 290L270 210M263.8 219.1L270 210L276.2 219.1\" stroke=\"#2fae66\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g>",
+"clips": [
+{
+"cap": "Nello spazio non c'è aria a cui appoggiarsi. Eppure un razzo accelera. Come fa?",
+"set": [
+{
+"raz": {
+"y": 0
+}
+}
+],
+"tag": "spinge su cosa?",
+"tc": "y"
+},
+{
+"cap": "Pensa a un palloncino che scappa. L'aria esce da una parte, lui va dall'altra.",
+"cam": [
+180,
+270,
+1
+],
+"set": [
+{
+"pal": {
+"o": 1
+},
+"soff": {
+"o": 1
+}
+},
+{
+"pg": {
+"o": 1
+},
+"pb": {
+"o": 1
+}
+}
+],
+"tag": "aria giù, lui su",
+"tc": "y"
+},
+{
+"cap": "È la terza legge di Newton: a ogni azione corrisponde una reazione uguale e contraria.",
+"big": "NEWTON"
+},
+{
+"cap": "Il razzo fa lo stesso. Brucia carburante, e spara il gas verso il basso a velocità enorme.",
+"set": [
+{
+"pal": {
+"o": 0
+},
+"soff": {
+"o": 0
+},
+"pg": {
+"o": 0
+},
+"pb": {
+"o": 0
+}
+},
+{
+"fia": {
+"o": 1
+},
+"a": {
+"o": 1
+}
+}
+],
+"tag": "gas sparato giù",
+"tc": "y"
+},
+{
+"cap": "Il gas va giù, e il razzo va su.",
+"mark": "ok",
+"set": [
+{
+"b": {
+"o": 1
+}
+},
+{
+"a": {
+"o": 0
+},
+"b": {
+"o": 0
+},
+"raz": {
+"y": -50,
+"d": 2
+},
+"ter": {
+"y": 60,
+"d": 2
+}
+}
+],
+"tag": "azione e reazione",
+"tc": "g"
+},
+{
+"cap": "Quindi non si appoggia all'aria. Si appoggia al gas che butta via.",
+"tag": "non serve l'aria",
+"tc": "g"
+},
+{
+"cap": "Per bruciare serve ossigeno, e nello spazio non c'è. Se lo porta dietro.",
+"big": "OSSIGENO",
+"cam": [
+180,
+260,
+1.5
+],
+"set": [
+{
+"ter": {
+"y": 300,
+"d": 1.5
+},
+"raz": {
+"y": 0
+}
+},
+{
+"s1t": {
+"o": 1
+}
+}
+]
+},
+{
+"cap": "Alla partenza, quasi tutto il peso è carburante.",
+"tag": "quasi tutto carburante",
+"tc": "r"
+},
+{
+"cap": "Quando un serbatoio è vuoto diventa peso inutile. Allora lo sgancia.",
+"big": "STADI",
+"cam": [
+180,
+240,
+1
+],
+"set": [
+{
+"fia": {
+"o": 0
+}
+},
+{
+"st1": {
+"y": 130,
+"r": 0,
+"d": 2
+}
+},
+{
+"st1": {
+"o": 0,
+"y": 200
+},
+"f2": {
+"o": 1
+}
+}
+]
+},
+{
+"cap": "Così il resto è più leggero, e accelera meglio.",
+"mark": "ok",
+"set": [
+{
+"raz": {
+"y": 20,
+"d": 1
+}
+},
+{
+"raz": {
+"y": -20,
+"d": 1.5
+}
+}
+],
+"tag": "più leggero",
+"tc": "g"
+},
+{
+"cap": "Oggi alcuni primi stadi tornano giù e atterrano, per essere usati di nuovo.",
+"set": [
+{
+"st1": {
+"o": 1,
+"y": -60,
+"x": 90,
+"d": 0.1
+},
+"raz": {
+"y": 0
+}
+},
+{
+"st1": {
+"y": 20,
+"d": 2.5
+},
+"ter": {
+"y": 20,
+"d": 2
+}
+}
+],
+"tag": "si riusano",
+"tc": "y"
+},
+{
+"cap": "Più gas butti via, e più veloce lo butti, più veloce vai. È tutto qui.",
+"set": [
+{
+"st1": {
+"o": 0
+},
+"ter": {
+"y": 300
+}
+}
+],
+"tag": "massa per velocità",
+"tc": "g"
+}
+],
+"id": "v-razzo",
+"day": "2026-12-31",
+"vo": "https://raw.githubusercontent.com/GUCC15/knowledge-feed/main/v/"
+},
+{
+"title": "Chi decide in Europa?",
+"name": "Chi decide in Europa",
+"cat": "Politica",
+"facts": [
+"La Commissione propone, Parlamento e Consiglio decidono.",
+"Il Parlamento europeo si elegge ogni 5 anni.",
+"Su fisco e politica estera serve l'unanimità."
+],
+"quiz": {
+"q": "Chi scrive le proposte di legge europee?",
+"o": [
+"La Corte di giustizia",
+"La Commissione",
+"Il Papa"
+],
+"a": 1
+},
+"src": [
+{
+"t": "Consiglio dell'Unione europea",
+"u": "https://www.consilium.europa.eu/en/council-eu/decision-making/ordinary-legislative-procedure"
+},
+{
+"t": "Parlamento europeo",
+"u": "https://www.europarl.europa.eu/factsheets/en/sheet/8/the-ordinary-legislative-procedure"
+}
+],
+"svg": "<g id=\"cer\"><circle cx=\"180\" cy=\"250\" r=\"104\" fill=\"#1f3f8f\"/><path d=\"M180.0 163.0L183.2 171.6L192.4 172.0L185.2 177.7L187.6 186.5L180.0 181.5L172.4 186.5L174.8 177.7L167.6 172.0L176.8 171.6Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#ffd23f\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M217.0 173.0L220.2 181.6L229.4 182.0L222.2 187.7L224.6 196.5L217.0 191.5L209.4 196.5L211.8 187.7L204.6 182.0L213.8 181.6Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#ffd23f\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M244.0 200.0L247.2 208.6L256.4 209.0L249.2 214.7L251.6 223.5L244.0 218.5L236.4 223.5L238.8 214.7L231.6 209.0L240.8 208.6Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#ffd23f\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M254.0 237.0L257.2 245.6L266.4 246.0L259.2 251.7L261.6 260.5L254.0 255.5L246.4 260.5L248.8 251.7L241.6 246.0L250.8 245.6Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#ffd23f\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M244.0 274.0L247.2 282.6L256.4 283.0L249.2 288.7L251.6 297.5L244.0 292.5L236.4 297.5L238.8 288.7L231.6 283.0L240.8 282.6Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#ffd23f\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M217.0 301.0L220.2 309.6L229.4 310.0L222.2 315.7L224.6 324.5L217.0 319.5L209.4 324.5L211.8 315.7L204.6 310.0L213.8 309.6Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#ffd23f\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M180.0 311.0L183.2 319.6L192.4 320.0L185.2 325.7L187.6 334.5L180.0 329.5L172.4 334.5L174.8 325.7L167.6 320.0L176.8 319.6Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#ffd23f\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M143.0 301.0L146.2 309.6L155.4 310.0L148.2 315.7L150.6 324.5L143.0 319.5L135.4 324.5L137.8 315.7L130.6 310.0L139.8 309.6Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#ffd23f\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M116.0 274.0L119.2 282.6L128.4 283.0L121.2 288.7L123.6 297.5L116.0 292.5L108.4 297.5L110.8 288.7L103.6 283.0L112.8 282.6Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#ffd23f\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M106.0 237.0L109.2 245.6L118.4 246.0L111.2 251.7L113.6 260.5L106.0 255.5L98.4 260.5L100.8 251.7L93.6 246.0L102.8 245.6Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#ffd23f\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M116.0 200.0L119.2 208.6L128.4 209.0L121.2 214.7L123.6 223.5L116.0 218.5L108.4 223.5L110.8 214.7L103.6 209.0L112.8 208.6Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#ffd23f\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M143.0 173.0L146.2 181.6L155.4 182.0L148.2 187.7L150.6 196.5L143.0 191.5L135.4 196.5L137.8 187.7L130.6 182.0L139.8 181.6Z\" stroke=\"none\" stroke-width=\"0\" fill=\"#ffd23f\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g id=\"tre\" opacity=\"0\"><g transform=\"translate(74 170) scale(0.95)\"><path d=\"M-46 -22L0 -48L46 -22Z\" stroke=\"#39424c\" stroke-width=\"3\" fill=\"#dce8ff\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-38\" y=\"-20\" width=\"10\" height=\"38\" fill=\"#dce8ff\" stroke=\"#39424c\" stroke-width=\"2\"/><rect x=\"-18\" y=\"-20\" width=\"10\" height=\"38\" fill=\"#dce8ff\" stroke=\"#39424c\" stroke-width=\"2\"/><rect x=\"2\" y=\"-20\" width=\"10\" height=\"38\" fill=\"#dce8ff\" stroke=\"#39424c\" stroke-width=\"2\"/><rect x=\"22\" y=\"-20\" width=\"10\" height=\"38\" fill=\"#dce8ff\" stroke=\"#39424c\" stroke-width=\"2\"/><rect x=\"-46\" y=\"18\" width=\"92\" height=\"10\" fill=\"#dce8ff\" stroke=\"#39424c\" stroke-width=\"3\"/></g><g transform=\"translate(286 170) scale(0.95)\"><path d=\"M-46 -22L0 -48L46 -22Z\" stroke=\"#39424c\" stroke-width=\"3\" fill=\"#dce8ff\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-38\" y=\"-20\" width=\"10\" height=\"38\" fill=\"#dce8ff\" stroke=\"#39424c\" stroke-width=\"2\"/><rect x=\"-18\" y=\"-20\" width=\"10\" height=\"38\" fill=\"#dce8ff\" stroke=\"#39424c\" stroke-width=\"2\"/><rect x=\"2\" y=\"-20\" width=\"10\" height=\"38\" fill=\"#dce8ff\" stroke=\"#39424c\" stroke-width=\"2\"/><rect x=\"22\" y=\"-20\" width=\"10\" height=\"38\" fill=\"#dce8ff\" stroke=\"#39424c\" stroke-width=\"2\"/><rect x=\"-46\" y=\"18\" width=\"92\" height=\"10\" fill=\"#dce8ff\" stroke=\"#39424c\" stroke-width=\"3\"/></g><g transform=\"translate(180 330) scale(0.95)\"><path d=\"M-46 -22L0 -48L46 -22Z\" stroke=\"#39424c\" stroke-width=\"3\" fill=\"#ffe9a8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-38\" y=\"-20\" width=\"10\" height=\"38\" fill=\"#ffe9a8\" stroke=\"#39424c\" stroke-width=\"2\"/><rect x=\"-18\" y=\"-20\" width=\"10\" height=\"38\" fill=\"#ffe9a8\" stroke=\"#39424c\" stroke-width=\"2\"/><rect x=\"2\" y=\"-20\" width=\"10\" height=\"38\" fill=\"#ffe9a8\" stroke=\"#39424c\" stroke-width=\"2\"/><rect x=\"22\" y=\"-20\" width=\"10\" height=\"38\" fill=\"#ffe9a8\" stroke=\"#39424c\" stroke-width=\"2\"/><rect x=\"-46\" y=\"18\" width=\"92\" height=\"10\" fill=\"#ffe9a8\" stroke=\"#39424c\" stroke-width=\"3\"/></g><text x=\"180\" y=\"376\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#13202b\">Commissione</text><text x=\"74\" y=\"214\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#13202b\">Parlamento</text><text x=\"286\" y=\"214\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#13202b\">Consiglio</text></g><g id=\"com\" opacity=\"0\"><g transform=\"translate(180 200) scale(1.4)\"><path d=\"M-46 -22L0 -48L46 -22Z\" stroke=\"#39424c\" stroke-width=\"3\" fill=\"#ffe9a8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-38\" y=\"-20\" width=\"10\" height=\"38\" fill=\"#ffe9a8\" stroke=\"#39424c\" stroke-width=\"2\"/><rect x=\"-18\" y=\"-20\" width=\"10\" height=\"38\" fill=\"#ffe9a8\" stroke=\"#39424c\" stroke-width=\"2\"/><rect x=\"2\" y=\"-20\" width=\"10\" height=\"38\" fill=\"#ffe9a8\" stroke=\"#39424c\" stroke-width=\"2\"/><rect x=\"22\" y=\"-20\" width=\"10\" height=\"38\" fill=\"#ffe9a8\" stroke=\"#39424c\" stroke-width=\"2\"/><rect x=\"-46\" y=\"18\" width=\"92\" height=\"10\" fill=\"#ffe9a8\" stroke=\"#39424c\" stroke-width=\"3\"/></g><g transform=\"translate(48 340) scale(0.85)\"><circle cx=\"0\" cy=\"-22\" r=\"10\" fill=\"#f0c8a0\" stroke=\"#39424c\" stroke-width=\"2\"/><path d=\"M-15 16C-15 -8 15 -8 15 16Z\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"#4aa8ea\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(81 340) scale(0.85)\"><circle cx=\"0\" cy=\"-22\" r=\"10\" fill=\"#f0c8a0\" stroke=\"#39424c\" stroke-width=\"2\"/><path d=\"M-15 16C-15 -8 15 -8 15 16Z\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"#e5484d\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(114 340) scale(0.85)\"><circle cx=\"0\" cy=\"-22\" r=\"10\" fill=\"#f0c8a0\" stroke=\"#39424c\" stroke-width=\"2\"/><path d=\"M-15 16C-15 -8 15 -8 15 16Z\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"#2fae66\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(147 340) scale(0.85)\"><circle cx=\"0\" cy=\"-22\" r=\"10\" fill=\"#f0c8a0\" stroke=\"#39424c\" stroke-width=\"2\"/><path d=\"M-15 16C-15 -8 15 -8 15 16Z\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"#ff8a3d\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(180 340) scale(0.85)\"><circle cx=\"0\" cy=\"-22\" r=\"10\" fill=\"#f0c8a0\" stroke=\"#39424c\" stroke-width=\"2\"/><path d=\"M-15 16C-15 -8 15 -8 15 16Z\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"#b58cff\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(213 340) scale(0.85)\"><circle cx=\"0\" cy=\"-22\" r=\"10\" fill=\"#f0c8a0\" stroke=\"#39424c\" stroke-width=\"2\"/><path d=\"M-15 16C-15 -8 15 -8 15 16Z\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"#ffd23f\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(246 340) scale(0.85)\"><circle cx=\"0\" cy=\"-22\" r=\"10\" fill=\"#f0c8a0\" stroke=\"#39424c\" stroke-width=\"2\"/><path d=\"M-15 16C-15 -8 15 -8 15 16Z\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"#2f9e8f\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(279 340) scale(0.85)\"><circle cx=\"0\" cy=\"-22\" r=\"10\" fill=\"#f0c8a0\" stroke=\"#39424c\" stroke-width=\"2\"/><path d=\"M-15 16C-15 -8 15 -8 15 16Z\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"#7a838b\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(312 340) scale(0.85)\"><circle cx=\"0\" cy=\"-22\" r=\"10\" fill=\"#f0c8a0\" stroke=\"#39424c\" stroke-width=\"2\"/><path d=\"M-15 16C-15 -8 15 -8 15 16Z\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"#c4353a\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></g><g id=\"par\" opacity=\"0\"><circle cx=\"134.0\" cy=\"330.0\" r=\"6\" fill=\"#c4353a\"/><circle cx=\"135.6\" cy=\"318.1\" r=\"6\" fill=\"#c4353a\"/><circle cx=\"140.2\" cy=\"307.0\" r=\"6\" fill=\"#e8902a\"/><circle cx=\"147.5\" cy=\"297.5\" r=\"6\" fill=\"#e8902a\"/><circle cx=\"157.0\" cy=\"290.2\" r=\"6\" fill=\"#2fae66\"/><circle cx=\"168.1\" cy=\"285.6\" r=\"6\" fill=\"#2fae66\"/><circle cx=\"180.0\" cy=\"284.0\" r=\"6\" fill=\"#e9c93c\"/><circle cx=\"191.9\" cy=\"285.6\" r=\"6\" fill=\"#e9c93c\"/><circle cx=\"203.0\" cy=\"290.2\" r=\"6\" fill=\"#2f7de1\"/><circle cx=\"212.5\" cy=\"297.5\" r=\"6\" fill=\"#2f7de1\"/><circle cx=\"219.8\" cy=\"307.0\" r=\"6\" fill=\"#5b7083\"/><circle cx=\"224.4\" cy=\"318.1\" r=\"6\" fill=\"#5b7083\"/><circle cx=\"226.0\" cy=\"330.0\" r=\"6\" fill=\"#5b7083\"/><circle cx=\"116.0\" cy=\"330.0\" r=\"6\" fill=\"#c4353a\"/><circle cx=\"117.2\" cy=\"317.5\" r=\"6\" fill=\"#c4353a\"/><circle cx=\"120.9\" cy=\"305.5\" r=\"6\" fill=\"#c4353a\"/><circle cx=\"126.8\" cy=\"294.4\" r=\"6\" fill=\"#e8902a\"/><circle cx=\"134.7\" cy=\"284.7\" r=\"6\" fill=\"#e8902a\"/><circle cx=\"144.4\" cy=\"276.8\" r=\"6\" fill=\"#e8902a\"/><circle cx=\"155.5\" cy=\"270.9\" r=\"6\" fill=\"#2fae66\"/><circle cx=\"167.5\" cy=\"267.2\" r=\"6\" fill=\"#2fae66\"/><circle cx=\"180.0\" cy=\"266.0\" r=\"6\" fill=\"#e9c93c\"/><circle cx=\"192.5\" cy=\"267.2\" r=\"6\" fill=\"#e9c93c\"/><circle cx=\"204.5\" cy=\"270.9\" r=\"6\" fill=\"#e9c93c\"/><circle cx=\"215.6\" cy=\"276.8\" r=\"6\" fill=\"#2f7de1\"/><circle cx=\"225.3\" cy=\"284.7\" r=\"6\" fill=\"#2f7de1\"/><circle cx=\"233.2\" cy=\"294.4\" r=\"6\" fill=\"#2f7de1\"/><circle cx=\"239.1\" cy=\"305.5\" r=\"6\" fill=\"#5b7083\"/><circle cx=\"242.8\" cy=\"317.5\" r=\"6\" fill=\"#5b7083\"/><circle cx=\"244.0\" cy=\"330.0\" r=\"6\" fill=\"#5b7083\"/><circle cx=\"98.0\" cy=\"330.0\" r=\"6\" fill=\"#c4353a\"/><circle cx=\"99.0\" cy=\"317.2\" r=\"6\" fill=\"#c4353a\"/><circle cx=\"102.0\" cy=\"304.7\" r=\"6\" fill=\"#c4353a\"/><circle cx=\"106.9\" cy=\"292.8\" r=\"6\" fill=\"#c4353a\"/><circle cx=\"113.7\" cy=\"281.8\" r=\"6\" fill=\"#e8902a\"/><circle cx=\"122.0\" cy=\"272.0\" r=\"6\" fill=\"#e8902a\"/><circle cx=\"131.8\" cy=\"263.7\" r=\"6\" fill=\"#e8902a\"/><circle cx=\"142.8\" cy=\"256.9\" r=\"6\" fill=\"#2fae66\"/><circle cx=\"154.7\" cy=\"252.0\" r=\"6\" fill=\"#2fae66\"/><circle cx=\"167.2\" cy=\"249.0\" r=\"6\" fill=\"#2fae66\"/><circle cx=\"180.0\" cy=\"248.0\" r=\"6\" fill=\"#e9c93c\"/><circle cx=\"192.8\" cy=\"249.0\" r=\"6\" fill=\"#e9c93c\"/><circle cx=\"205.3\" cy=\"252.0\" r=\"6\" fill=\"#e9c93c\"/><circle cx=\"217.2\" cy=\"256.9\" r=\"6\" fill=\"#e9c93c\"/><circle cx=\"228.2\" cy=\"263.7\" r=\"6\" fill=\"#2f7de1\"/><circle cx=\"238.0\" cy=\"272.0\" r=\"6\" fill=\"#2f7de1\"/><circle cx=\"246.3\" cy=\"281.8\" r=\"6\" fill=\"#2f7de1\"/><circle cx=\"253.1\" cy=\"292.8\" r=\"6\" fill=\"#5b7083\"/><circle cx=\"258.0\" cy=\"304.7\" r=\"6\" fill=\"#5b7083\"/><circle cx=\"261.0\" cy=\"317.2\" r=\"6\" fill=\"#5b7083\"/><circle cx=\"262.0\" cy=\"330.0\" r=\"6\" fill=\"#5b7083\"/><circle cx=\"80.0\" cy=\"330.0\" r=\"6\" fill=\"#c4353a\"/><circle cx=\"80.9\" cy=\"316.9\" r=\"6\" fill=\"#c4353a\"/><circle cx=\"83.4\" cy=\"304.1\" r=\"6\" fill=\"#c4353a\"/><circle cx=\"87.6\" cy=\"291.7\" r=\"6\" fill=\"#c4353a\"/><circle cx=\"93.4\" cy=\"280.0\" r=\"6\" fill=\"#e8902a\"/><circle cx=\"100.7\" cy=\"269.1\" r=\"6\" fill=\"#e8902a\"/><circle cx=\"109.3\" cy=\"259.3\" r=\"6\" fill=\"#e8902a\"/><circle cx=\"119.1\" cy=\"250.7\" r=\"6\" fill=\"#e8902a\"/><circle cx=\"130.0\" cy=\"243.4\" r=\"6\" fill=\"#2fae66\"/><circle cx=\"141.7\" cy=\"237.6\" r=\"6\" fill=\"#2fae66\"/><circle cx=\"154.1\" cy=\"233.4\" r=\"6\" fill=\"#2fae66\"/><circle cx=\"166.9\" cy=\"230.9\" r=\"6\" fill=\"#2fae66\"/><circle cx=\"180.0\" cy=\"230.0\" r=\"6\" fill=\"#e9c93c\"/><circle cx=\"193.1\" cy=\"230.9\" r=\"6\" fill=\"#e9c93c\"/><circle cx=\"205.9\" cy=\"233.4\" r=\"6\" fill=\"#e9c93c\"/><circle cx=\"218.3\" cy=\"237.6\" r=\"6\" fill=\"#e9c93c\"/><circle cx=\"230.0\" cy=\"243.4\" r=\"6\" fill=\"#2f7de1\"/><circle cx=\"240.9\" cy=\"250.7\" r=\"6\" fill=\"#2f7de1\"/><circle cx=\"250.7\" cy=\"259.3\" r=\"6\" fill=\"#2f7de1\"/><circle cx=\"259.3\" cy=\"269.1\" r=\"6\" fill=\"#2f7de1\"/><circle cx=\"266.6\" cy=\"280.0\" r=\"6\" fill=\"#5b7083\"/><circle cx=\"272.4\" cy=\"291.7\" r=\"6\" fill=\"#5b7083\"/><circle cx=\"276.6\" cy=\"304.1\" r=\"6\" fill=\"#5b7083\"/><circle cx=\"279.1\" cy=\"316.9\" r=\"6\" fill=\"#5b7083\"/><circle cx=\"280.0\" cy=\"330.0\" r=\"6\" fill=\"#5b7083\"/><circle cx=\"62.0\" cy=\"330.0\" r=\"6\" fill=\"#c4353a\"/><circle cx=\"62.7\" cy=\"316.8\" r=\"6\" fill=\"#c4353a\"/><circle cx=\"65.0\" cy=\"303.7\" r=\"6\" fill=\"#c4353a\"/><circle cx=\"68.6\" cy=\"291.0\" r=\"6\" fill=\"#c4353a\"/><circle cx=\"73.7\" cy=\"278.8\" r=\"6\" fill=\"#c4353a\"/><circle cx=\"80.1\" cy=\"267.2\" r=\"6\" fill=\"#e8902a\"/><circle cx=\"87.7\" cy=\"256.4\" r=\"6\" fill=\"#e8902a\"/><circle cx=\"96.6\" cy=\"246.6\" r=\"6\" fill=\"#e8902a\"/><circle cx=\"106.4\" cy=\"237.7\" r=\"6\" fill=\"#e8902a\"/><circle cx=\"117.2\" cy=\"230.1\" r=\"6\" fill=\"#e8902a\"/><circle cx=\"128.8\" cy=\"223.7\" r=\"6\" fill=\"#2fae66\"/><circle cx=\"141.0\" cy=\"218.6\" r=\"6\" fill=\"#2fae66\"/><circle cx=\"153.7\" cy=\"215.0\" r=\"6\" fill=\"#2fae66\"/><circle cx=\"166.8\" cy=\"212.7\" r=\"6\" fill=\"#2fae66\"/><circle cx=\"180.0\" cy=\"212.0\" r=\"6\" fill=\"#e9c93c\"/><circle cx=\"193.2\" cy=\"212.7\" r=\"6\" fill=\"#e9c93c\"/><circle cx=\"206.3\" cy=\"215.0\" r=\"6\" fill=\"#e9c93c\"/><circle cx=\"219.0\" cy=\"218.6\" r=\"6\" fill=\"#e9c93c\"/><circle cx=\"231.2\" cy=\"223.7\" r=\"6\" fill=\"#e9c93c\"/><circle cx=\"242.8\" cy=\"230.1\" r=\"6\" fill=\"#2f7de1\"/><circle cx=\"253.6\" cy=\"237.7\" r=\"6\" fill=\"#2f7de1\"/><circle cx=\"263.4\" cy=\"246.6\" r=\"6\" fill=\"#2f7de1\"/><circle cx=\"272.3\" cy=\"256.4\" r=\"6\" fill=\"#2f7de1\"/><circle cx=\"279.9\" cy=\"267.2\" r=\"6\" fill=\"#2f7de1\"/><circle cx=\"286.3\" cy=\"278.8\" r=\"6\" fill=\"#5b7083\"/><circle cx=\"291.4\" cy=\"291.0\" r=\"6\" fill=\"#5b7083\"/><circle cx=\"295.0\" cy=\"303.7\" r=\"6\" fill=\"#5b7083\"/><circle cx=\"297.3\" cy=\"316.8\" r=\"6\" fill=\"#5b7083\"/><circle cx=\"298.0\" cy=\"330.0\" r=\"6\" fill=\"#5b7083\"/><text x=\"180\" y=\"362\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#13202b\">720 eletti</text></g><g id=\"con\" opacity=\"0\"><circle cx=\"180\" cy=\"262\" r=\"60\" fill=\"#c9a06a\" stroke=\"#39424c\" stroke-width=\"4\"/><g transform=\"translate(292 270) scale(0.8)\"><circle cx=\"0\" cy=\"-22\" r=\"10\" fill=\"#f0c8a0\" stroke=\"#39424c\" stroke-width=\"2\"/><path d=\"M-15 16C-15 -8 15 -8 15 16Z\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"#4aa8ea\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(266 327) scale(0.8)\"><circle cx=\"0\" cy=\"-22\" r=\"10\" fill=\"#f0c8a0\" stroke=\"#39424c\" stroke-width=\"2\"/><path d=\"M-15 16C-15 -8 15 -8 15 16Z\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"#e5484d\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(199 357) scale(0.8)\"><circle cx=\"0\" cy=\"-22\" r=\"10\" fill=\"#f0c8a0\" stroke=\"#39424c\" stroke-width=\"2\"/><path d=\"M-15 16C-15 -8 15 -8 15 16Z\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"#2fae66\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(124 346) scale(0.8)\"><circle cx=\"0\" cy=\"-22\" r=\"10\" fill=\"#f0c8a0\" stroke=\"#39424c\" stroke-width=\"2\"/><path d=\"M-15 16C-15 -8 15 -8 15 16Z\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"#ff8a3d\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(75 300) scale(0.8)\"><circle cx=\"0\" cy=\"-22\" r=\"10\" fill=\"#f0c8a0\" stroke=\"#39424c\" stroke-width=\"2\"/><path d=\"M-15 16C-15 -8 15 -8 15 16Z\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"#ffd23f\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(75 240) scale(0.8)\"><circle cx=\"0\" cy=\"-22\" r=\"10\" fill=\"#f0c8a0\" stroke=\"#39424c\" stroke-width=\"2\"/><path d=\"M-15 16C-15 -8 15 -8 15 16Z\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"#b58cff\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(124 194) scale(0.8)\"><circle cx=\"0\" cy=\"-22\" r=\"10\" fill=\"#f0c8a0\" stroke=\"#39424c\" stroke-width=\"2\"/><path d=\"M-15 16C-15 -8 15 -8 15 16Z\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"#2f9e8f\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(199 183) scale(0.8)\"><circle cx=\"0\" cy=\"-22\" r=\"10\" fill=\"#f0c8a0\" stroke=\"#39424c\" stroke-width=\"2\"/><path d=\"M-15 16C-15 -8 15 -8 15 16Z\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"#7a838b\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(266 213) scale(0.8)\"><circle cx=\"0\" cy=\"-22\" r=\"10\" fill=\"#f0c8a0\" stroke=\"#39424c\" stroke-width=\"2\"/><path d=\"M-15 16C-15 -8 15 -8 15 16Z\" stroke=\"#39424c\" stroke-width=\"2\" fill=\"#c4353a\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></g><g id=\"reg\" opacity=\"0\"><text x=\"70\" y=\"176\" font-size=\"16\" font-weight=\"700\" text-anchor=\"start\" fill=\"#13202b\">55% dei Paesi</text><rect x=\"70\" y=\"186\" width=\"220\" height=\"30\" fill=\"#e3e8ea\" rx=\"6\"/><rect x=\"70\" y=\"186\" width=\"121\" height=\"30\" fill=\"#2fae66\" rx=\"6\"/><text x=\"70\" y=\"256\" font-size=\"16\" font-weight=\"700\" text-anchor=\"start\" fill=\"#13202b\">65% degli abitanti</text><rect x=\"70\" y=\"266\" width=\"220\" height=\"30\" fill=\"#e3e8ea\" rx=\"6\"/><rect x=\"70\" y=\"266\" width=\"143\" height=\"30\" fill=\"#4aa8ea\" rx=\"6\"/></g><g id=\"uni\" opacity=\"0\"><circle cx=\"60\" cy=\"190\" r=\"11\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"190\" r=\"11\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"2\"/><circle cx=\"120\" cy=\"190\" r=\"11\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"190\" r=\"11\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"2\"/><circle cx=\"180\" cy=\"190\" r=\"11\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"2\"/><circle cx=\"210\" cy=\"190\" r=\"11\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"2\"/><circle cx=\"240\" cy=\"190\" r=\"11\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"2\"/><circle cx=\"270\" cy=\"190\" r=\"11\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"2\"/><circle cx=\"300\" cy=\"190\" r=\"11\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"226\" r=\"11\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"226\" r=\"11\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"2\"/><circle cx=\"120\" cy=\"226\" r=\"11\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"226\" r=\"11\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"2\"/><circle cx=\"180\" cy=\"226\" r=\"11\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"2\"/><circle cx=\"210\" cy=\"226\" r=\"11\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"2\"/><circle cx=\"240\" cy=\"226\" r=\"11\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"2\"/><circle cx=\"270\" cy=\"226\" r=\"11\" fill=\"#e5484d\" stroke=\"#39424c\" stroke-width=\"2\"/><circle cx=\"300\" cy=\"226\" r=\"11\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"262\" r=\"11\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"262\" r=\"11\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"2\"/><circle cx=\"120\" cy=\"262\" r=\"11\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"262\" r=\"11\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"2\"/><circle cx=\"180\" cy=\"262\" r=\"11\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"2\"/><circle cx=\"210\" cy=\"262\" r=\"11\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"2\"/><circle cx=\"240\" cy=\"262\" r=\"11\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"2\"/><circle cx=\"270\" cy=\"262\" r=\"11\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"2\"/><circle cx=\"300\" cy=\"262\" r=\"11\" fill=\"#2fae66\" stroke=\"#39424c\" stroke-width=\"2\"/></g><g id=\"v1\" opacity=\"0\"><path d=\"M160 280L92 226M95.2 236.5L92 226L103.0 226.8\" stroke=\"#ff8a3d\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g id=\"v2\" opacity=\"0\"><path d=\"M200 280L268 226M257.0 226.8L268 226L264.8 236.5\" stroke=\"#ff8a3d\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g id=\"v3\" opacity=\"0\"><path d=\"M120 160L240 160M230.9 153.8L240 160L230.9 166.2\" stroke=\"#2fae66\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g id=\"v4\" opacity=\"0\"><path d=\"M240 180L120 180M129.1 186.2L120 180L129.1 173.8\" stroke=\"#2fae66\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g id=\"leg\" opacity=\"0\"><rect x=\"156\" y=\"168\" width=\"48\" height=\"64\" fill=\"#fff\" rx=\"4\" stroke=\"#39424c\" stroke-width=\"3\"/><text x=\"180\" y=\"188\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#13202b\">LEGGE</text><path d=\"M166 200h28M166 210h28M166 220h18\" stroke=\"#5f6b77\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g id=\"cor\" opacity=\"0\"><g transform=\"translate(180 240) scale(1.5)\"><path d=\"M-46 -22L0 -48L46 -22Z\" stroke=\"#39424c\" stroke-width=\"3\" fill=\"#dfe6ec\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-38\" y=\"-20\" width=\"10\" height=\"38\" fill=\"#dfe6ec\" stroke=\"#39424c\" stroke-width=\"2\"/><rect x=\"-18\" y=\"-20\" width=\"10\" height=\"38\" fill=\"#dfe6ec\" stroke=\"#39424c\" stroke-width=\"2\"/><rect x=\"2\" y=\"-20\" width=\"10\" height=\"38\" fill=\"#dfe6ec\" stroke=\"#39424c\" stroke-width=\"2\"/><rect x=\"22\" y=\"-20\" width=\"10\" height=\"38\" fill=\"#dfe6ec\" stroke=\"#39424c\" stroke-width=\"2\"/><rect x=\"-46\" y=\"18\" width=\"92\" height=\"10\" fill=\"#dfe6ec\" stroke=\"#39424c\" stroke-width=\"3\"/></g><text x=\"180\" y=\"304\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#13202b\">Corte di giustizia</text></g>",
+"clips": [
+{
+"cap": "L'Europa ha deciso. Lo senti spesso. Ma chi decide davvero?",
+"tag": "chi è l'Europa?",
+"tc": "y"
+},
+{
+"cap": "L'Unione è formata da ventisette Paesi, e per fare una legge servono tre istituzioni.",
+"big": "27 PAESI"
+},
+{
+"cap": "La prima è la Commissione: un commissario per Paese. È lei che scrive le proposte.",
+"big": "COMMISSIONE",
+"set": [
+{
+"cer": {
+"o": 0
+},
+"com": {
+"o": 1
+}
+}
+]
+},
+{
+"cap": "La seconda è il Parlamento europeo. Questo lo eleggi tu, ogni cinque anni.",
+"big": "PARLAMENTO",
+"set": [
+{
+"com": {
+"o": 0
+},
+"par": {
+"o": 1
+}
+}
+]
+},
+{
+"cap": "La terza è il Consiglio: i ministri dei governi nazionali. Quindi anche il nostro.",
+"big": "CONSIGLIO",
+"set": [
+{
+"par": {
+"o": 0
+},
+"con": {
+"o": 1
+}
+}
+]
+},
+{
+"cap": "La Commissione propone. Parlamento e Consiglio discutono, cambiano e votano.",
+"set": [
+{
+"con": {
+"o": 0
+},
+"tre": {
+"o": 1
+}
+},
+{
+"v1": {
+"o": 1
+},
+"v2": {
+"o": 1
+}
+}
+],
+"tag": "1 propone, 2 decidono",
+"tc": "y"
+},
+{
+"cap": "La legge passa solo se tutti e due approvano lo stesso testo.",
+"mark": "ok",
+"set": [
+{
+"v1": {
+"o": 0
+},
+"v2": {
+"o": 0
+},
+"v3": {
+"o": 1
+},
+"v4": {
+"o": 1
+}
+},
+{
+"leg": {
+"o": 1
+}
+}
+],
+"tag": "serve il doppio sì",
+"tc": "g"
+},
+{
+"cap": "Nel Consiglio di solito servono il cinquantacinque per cento dei Paesi, che valgano almeno il sessantacinque per cento degli abitanti.",
+"set": [
+{
+"tre": {
+"o": 0
+},
+"v3": {
+"o": 0
+},
+"v4": {
+"o": 0
+},
+"leg": {
+"o": 0
+},
+"reg": {
+"o": 1
+}
+}
+],
+"tag": "maggioranza qualificata",
+"tc": "y"
+},
+{
+"cap": "Su alcuni temi, come le tasse e la politica estera, serve l'unanimità. Basta un no per bloccare.",
+"big": "UNANIMITÀ",
+"mark": "no",
+"set": [
+{
+"reg": {
+"o": 0
+},
+"uni": {
+"o": 1
+}
+}
+]
+},
+{
+"cap": "E se un Paese non rispetta le regole, decide la Corte di giustizia.",
+"set": [
+{
+"uni": {
+"o": 0
+},
+"cor": {
+"o": 1
+}
+}
+],
+"tag": "l'arbitro",
+"tc": "y"
+},
+{
+"cap": "Chi vuole più Unione dice che, da soli, i Paesi contano poco. Chi ne vuole meno dice che decide troppo lontano dai cittadini.",
+"set": [
+{
+"cor": {
+"o": 0
+},
+"cer": {
+"o": 1
+}
+}
+],
+"tag": "due idee di Europa",
+"tc": "y"
+},
+{
+"cap": "Quindi l'Europa che decide non è un estraneo. Sono i governi, e gli eletti, messi insieme.",
+"tag": "governi + eletti",
+"tc": "g"
+}
+],
+"id": "v-europa",
+"day": "2026-12-31",
+"vo": "https://raw.githubusercontent.com/GUCC15/knowledge-feed/main/v/"
+},
+{
+"title": "Come fa l'aspirapolvere ad aspirare?",
+"name": "L'aspirapolvere",
+"cat": "Scienza",
+"facts": [
+"La ventola butta fuori l'aria e abbassa la pressione.",
+"È l'aria della stanza che spinge.",
+"Nel ciclone la polvere finisce contro le pareti."
+],
+"quiz": {
+"q": "Che cosa spinge la polvere nel tubo?",
+"o": [
+"L'aria della stanza",
+"Una calamita",
+"La gravità"
+],
+"a": 0
+},
+"src": [
+{
+"t": "Wikipedia, Aspirapolvere",
+"u": "https://it.wikipedia.org/wiki/Aspirapolvere"
+}
+],
+"svg": "<path d=\"M-60 392H420\" stroke=\"#39424c\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-60\" y=\"394\" width=\"480\" height=\"40\" fill=\"#c9a06a\"/><path d=\"M96 372H34L46 344H86L92 372Z\" stroke=\"#39424c\" stroke-width=\"4\" fill=\"#e5484d\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M80 346L134 210C142 188 160 180 178 180H196\" stroke=\"#7a838b\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M80 346L134 210C142 188 160 180 178 180H196\" stroke=\"#b5c0c8\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"192\" y=\"140\" width=\"132\" height=\"210\" fill=\"#f8fafb\" rx=\"18\" stroke=\"#39424c\" stroke-width=\"5\"/><rect x=\"204\" y=\"152\" width=\"108\" height=\"82\" fill=\"#eef2f5\" rx=\"8\" stroke=\"#5f6b77\" stroke-width=\"3\"/><circle cx=\"222\" cy=\"358\" r=\"16\" fill=\"#5f6b77\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"296\" cy=\"358\" r=\"16\" fill=\"#5f6b77\" stroke=\"#39424c\" stroke-width=\"3\"/><g id=\"sac\"><path d=\"M212 170C212 160 300 160 302 172L304 222C300 232 218 232 212 222Z\" stroke=\"#39424c\" stroke-width=\"3\" fill=\"#e0c79a\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><rect x=\"204\" y=\"242\" width=\"108\" height=\"14\" fill=\"#b5c0c8\" stroke=\"#5f6b77\" stroke-width=\"2\"/><path d=\"M212 246v6M224 246v6M236 246v6M248 246v6M260 246v6M272 246v6M284 246v6M296 246v6\" stroke=\"#5f6b77\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g id=\"ven\" data-o=\"258 296\"><g><circle cx=\"258\" cy=\"296\" r=\"30\" fill=\"#dfe6ec\" stroke=\"#39424c\" stroke-width=\"4\"/></g><path d=\"M258 296L258 272M258 296L279 308M258 296L237 308\" stroke=\"#39424c\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"258\" cy=\"296\" r=\"6\" fill=\"#e5484d\"/></g><g id=\"flu\" opacity=\"0\"><path d=\"M20 384C44 384 56 372 64 360L128 206C140 184 160 180 196 180H256V270\" stroke=\"#4aa8ea\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"fw\"/><path d=\"M4 370C36 372 50 366 60 352\" stroke=\"#4aa8ea\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"fw\"/></g><g id=\"usc\" opacity=\"0\"><path d=\"M288 296H350\" stroke=\"#4aa8ea\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"fw\"/><path d=\"M286 310H346\" stroke=\"#4aa8ea\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"fw\"/></g><g id=\"pol\"><circle cx=\"14\" cy=\"384\" r=\"4\" fill=\"#7a5a3c\"/><circle cx=\"28\" cy=\"388\" r=\"4\" fill=\"#7a5a3c\"/><circle cx=\"44\" cy=\"384\" r=\"4\" fill=\"#7a5a3c\"/><circle cx=\"8\" cy=\"376\" r=\"4\" fill=\"#7a5a3c\"/></g><g id=\"po2\" opacity=\"0\"><circle cx=\"226\" cy=\"212\" r=\"5\" fill=\"#7a5a3c\"/><circle cx=\"240\" cy=\"218\" r=\"5\" fill=\"#7a5a3c\"/><circle cx=\"256\" cy=\"214\" r=\"5\" fill=\"#7a5a3c\"/><circle cx=\"272\" cy=\"218\" r=\"5\" fill=\"#7a5a3c\"/><circle cx=\"290\" cy=\"212\" r=\"5\" fill=\"#7a5a3c\"/><circle cx=\"248\" cy=\"204\" r=\"5\" fill=\"#7a5a3c\"/><circle cx=\"268\" cy=\"206\" r=\"5\" fill=\"#7a5a3c\"/></g><g id=\"atm\" opacity=\"0\"><path d=\"M12 250V318M4 308l8 10 8-10\" stroke=\"#e5484d\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M40 250V318M32 308l8 10 8-10\" stroke=\"#e5484d\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g id=\"meno\" opacity=\"0\"><text x=\"258\" y=\"206\" font-size=\"60\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#2f7de1\">-</text></g><g id=\"cic\" opacity=\"0\"><rect x=\"-60\" y=\"84\" width=\"480\" height=\"330\" fill=\"#e8eef2\"/><path d=\"M100 120H260V230L200 372H160L100 230Z\" stroke=\"#39424c\" stroke-width=\"5\" fill=\"#fff\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M250 142C180 120 110 142 112 168S250 186 246 208S130 224 138 248S222 262 216 286S166 300 172 320\" stroke=\"#ff8a3d\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"fw\"/><path d=\"M180 300V100\" stroke=\"#4aa8ea\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"bk\"/><rect x=\"152\" y=\"372\" width=\"56\" height=\"26\" fill=\"#c9a06a\" stroke=\"#39424c\" stroke-width=\"3\"/><circle cx=\"168\" cy=\"384\" r=\"5\" fill=\"#7a5a3c\"/><circle cx=\"184\" cy=\"386\" r=\"5\" fill=\"#7a5a3c\"/><circle cx=\"196\" cy=\"382\" r=\"5\" fill=\"#7a5a3c\"/></g>",
+"clips": [
+{
+"cap": "L'aspirapolvere risucchia lo sporco. Ma in realtà non tira niente. Come fa?",
+"tag": "non tira, davvero",
+"tc": "y"
+},
+{
+"cap": "Dentro c'è un motore che fa girare una ventola velocissima.",
+"big": "VENTOLA",
+"cam": [
+258,
+290,
+1.6
+],
+"set": [
+{},
+{
+"ven": {
+"r": 1080,
+"d": 3
+}
+}
+]
+},
+{
+"cap": "La ventola butta l'aria fuori, dal retro.",
+"cam": [
+250,
+270,
+1.3
+],
+"set": [
+{
+"usc": {
+"o": 1
+},
+"ven": {
+"r": 3000,
+"d": 5
+}
+}
+],
+"tag": "aria fuori",
+"tc": "y"
+},
+{
+"cap": "Così dentro resta meno aria, e la pressione scende.",
+"cam": [
+250,
+220,
+1.4
+],
+"set": [
+{
+"meno": {
+"o": 1
+}
+}
+],
+"tag": "dentro: meno pressione",
+"tc": "y"
+},
+{
+"cap": "Fuori invece la pressione è quella normale, più alta.",
+"cam": [
+100,
+300,
+1.4
+],
+"set": [
+{
+"atm": {
+"o": 1
+}
+}
+],
+"tag": "fuori: più pressione",
+"tc": "r"
+},
+{
+"cap": "È l'aria della stanza che spinge, per andare a riempire il vuoto.",
+"big": "SPINGE",
+"mark": "ok",
+"cam": [
+180,
+260,
+1
+],
+"set": [
+{
+"flu": {
+"o": 1
+}
+}
+]
+},
+{
+"cap": "E passando porta con sé polvere e briciole.",
+"set": [
+{
+"pol": {
+"x": 46,
+"y": -20,
+"d": 0.8
+}
+},
+{
+"pol": {
+"x": 120,
+"y": -190,
+"o": 0,
+"d": 1
+}
+},
+{
+"po2": {
+"o": 1
+}
+}
+],
+"tag": "trascina la polvere",
+"tc": "y"
+},
+{
+"cap": "Poi l'aria attraversa un filtro. Lei passa, la polvere no.",
+"big": "FILTRO",
+"cam": [
+258,
+220,
+1.7
+]
+},
+{
+"cap": "Se il sacco è pieno, l'aria fatica a passare, e aspira meno.",
+"mark": "no",
+"set": [
+{
+"sac": {
+"s": 1
+}
+},
+{
+"po2": {
+"s": 1
+}
+}
+],
+"tag": "pieno: aspira meno",
+"tc": "r"
+},
+{
+"cap": "Altri modelli non hanno il sacco. Fanno girare l'aria come in un tornado.",
+"big": "CICLONE",
+"cam": [
+180,
+250,
+1
+],
+"set": [
+{
+"cic": {
+"o": 1
+}
+}
+]
+},
+{
+"cap": "La polvere, più pesante, finisce contro le pareti e cade giù. L'aria pulita esce dal centro.",
+"mark": "ok",
+"tag": "polvere giù, aria su",
+"tc": "g"
+},
+{
+"cap": "Quindi non risucchia. Crea un vuoto, e lascia spingere l'aria.",
+"set": [
+{
+"cic": {
+"o": 0
+}
+}
+],
+"tag": "fa spingere l'aria",
+"tc": "g"
+}
+],
+"id": "v-aspirapolvere",
+"day": "2026-12-31",
+"vo": "https://raw.githubusercontent.com/GUCC15/knowledge-feed/main/v/"
+},
+{
+"title": "Come nasce un fulmine?",
+"name": "Il fulmine",
+"cat": "Scienza",
+"facts": [
+"Le cariche nascono dagli urti tra pezzi di ghiaccio.",
+"Il tuono è aria che si espande di colpo.",
+"Secondi tra lampo e tuono, diviso tre: chilometri."
+],
+"quiz": {
+"q": "Che cos'è il tuono?",
+"o": [
+"Due nuvole che si toccano",
+"Aria che si espande di colpo",
+"L'eco della pioggia"
+],
+"a": 1
+},
+"src": [
+{
+"t": "Wikipedia, Fulmine",
+"u": "https://it.wikipedia.org/wiki/Fulmine"
+}
+],
+"svg": "<rect x=\"-400\" y=\"-200\" width=\"1160\" height=\"900\" fill=\"#25384a\"/><rect x=\"-400\" y=\"392\" width=\"1160\" height=\"300\" fill=\"#3d5a3a\"/><g id=\"nub\"><circle cx=\"110\" cy=\"150\" r=\"42\" fill=\"#8d99a6\"/><circle cx=\"160\" cy=\"128\" r=\"50\" fill=\"#9fabb8\"/><circle cx=\"218\" cy=\"134\" r=\"46\" fill=\"#8d99a6\"/><circle cx=\"262\" cy=\"156\" r=\"36\" fill=\"#7a8794\"/><rect x=\"84\" y=\"148\" width=\"200\" height=\"46\" fill=\"#8d99a6\" rx=\"22\"/></g><g id=\"gh\" opacity=\"0\"><circle cx=\"130\" cy=\"160\" r=\"5\" fill=\"#fff\"/><circle cx=\"170\" cy=\"140\" r=\"5\" fill=\"#fff\"/><circle cx=\"210\" cy=\"166\" r=\"5\" fill=\"#fff\"/><circle cx=\"240\" cy=\"146\" r=\"5\" fill=\"#fff\"/><circle cx=\"150\" cy=\"180\" r=\"5\" fill=\"#fff\"/><path d=\"M130 150v-14M126 141l4-5 4 5\" stroke=\"#fff\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M210 156v-14M206 147l4-5 4 5\" stroke=\"#fff\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g id=\"cs\" opacity=\"0\"><circle cx=\"136\" cy=\"118\" r=\"9\" fill=\"#e5484d\"/><path d=\"M132 118h8M136 114v8\" stroke=\"#fff\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"166\" cy=\"118\" r=\"9\" fill=\"#e5484d\"/><path d=\"M162 118h8M166 114v8\" stroke=\"#fff\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"196\" cy=\"118\" r=\"9\" fill=\"#e5484d\"/><path d=\"M192 118h8M196 114v8\" stroke=\"#fff\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"226\" cy=\"118\" r=\"9\" fill=\"#e5484d\"/><path d=\"M222 118h8M226 114v8\" stroke=\"#fff\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g id=\"ci\" opacity=\"0\"><circle cx=\"108\" cy=\"184\" r=\"9\" fill=\"#2f7de1\"/><path d=\"M104 184h8\" stroke=\"#fff\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"138\" cy=\"184\" r=\"9\" fill=\"#2f7de1\"/><path d=\"M134 184h8\" stroke=\"#fff\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"168\" cy=\"184\" r=\"9\" fill=\"#2f7de1\"/><path d=\"M164 184h8\" stroke=\"#fff\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"198\" cy=\"184\" r=\"9\" fill=\"#2f7de1\"/><path d=\"M194 184h8\" stroke=\"#fff\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"228\" cy=\"184\" r=\"9\" fill=\"#2f7de1\"/><path d=\"M224 184h8\" stroke=\"#fff\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"258\" cy=\"184\" r=\"9\" fill=\"#2f7de1\"/><path d=\"M254 184h8\" stroke=\"#fff\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g id=\"ct\" opacity=\"0\"><circle cx=\"90\" cy=\"402\" r=\"9\" fill=\"#e5484d\"/><path d=\"M86 402h8M90 398v8\" stroke=\"#fff\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"120\" cy=\"402\" r=\"9\" fill=\"#e5484d\"/><path d=\"M116 402h8M120 398v8\" stroke=\"#fff\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"150\" cy=\"402\" r=\"9\" fill=\"#e5484d\"/><path d=\"M146 402h8M150 398v8\" stroke=\"#fff\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"180\" cy=\"402\" r=\"9\" fill=\"#e5484d\"/><path d=\"M176 402h8M180 398v8\" stroke=\"#fff\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"210\" cy=\"402\" r=\"9\" fill=\"#e5484d\"/><path d=\"M206 402h8M210 398v8\" stroke=\"#fff\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"240\" cy=\"402\" r=\"9\" fill=\"#e5484d\"/><path d=\"M236 402h8M240 398v8\" stroke=\"#fff\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"270\" cy=\"402\" r=\"9\" fill=\"#e5484d\"/><path d=\"M266 402h8M270 398v8\" stroke=\"#fff\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><rect x=\"236\" y=\"344\" width=\"40\" height=\"48\" fill=\"#dfe6ec\" stroke=\"#39424c\" stroke-width=\"3\"/><path d=\"M230 346L256 322L282 346Z\" stroke=\"#39424c\" stroke-width=\"3\" fill=\"#b5563f\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"70\" y=\"352\" width=\"8\" height=\"40\" fill=\"#7a5a3c\"/><circle cx=\"74\" cy=\"338\" r=\"22\" fill=\"#2fae66\"/><g id=\"par\" opacity=\"0\"><path d=\"M256 322V292\" stroke=\"#ffd23f\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M282 344V404\" stroke=\"#ffd23f\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g id=\"sca\" opacity=\"0\"><path d=\"M180 196l-14 34 20 10-18 38 16 8-10 36\" stroke=\"#a9dcff\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M172 240l-26 22M176 288l22 20\" stroke=\"#a9dcff\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g id=\"ris\" opacity=\"0\"><path d=\"M178 392V350\" stroke=\"#e5484d\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g id=\"ful\" opacity=\"0\"><path d=\"M184 194L160 252H184L162 316H182L166 392L206 302H186L208 240H186L206 194Z\" stroke=\"#fff\" stroke-width=\"3\" fill=\"#ffd23f\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g id=\"lam\" opacity=\"0\"><rect x=\"-400\" y=\"-200\" width=\"1160\" height=\"900\" fill=\"#fff\" opacity=\".45\"/></g><g id=\"ond\" data-o=\"182 290\" opacity=\"0\"><circle cx=\"182\" cy=\"290\" r=\"40\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\"/><circle cx=\"182\" cy=\"290\" r=\"70\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\"/><circle cx=\"182\" cy=\"290\" r=\"100\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\"/></g><g id=\"aut\" opacity=\"0\"><path d=\"M96 388V366C96 358 104 356 110 356L124 338H164L180 356C190 358 196 360 196 372V388Z\" stroke=\"#39424c\" stroke-width=\"4\" fill=\"#e5484d\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"120\" cy=\"390\" r=\"11\" fill=\"#39424c\"/><circle cx=\"172\" cy=\"390\" r=\"11\" fill=\"#39424c\"/></g>",
+"clips": [
+{
+"cap": "Un fulmine dura una frazione di secondo, ed è più caldo della superficie del Sole. Come fa?",
+"set": [
+{},
+{
+"ful": {
+"o": 1,
+"d": 0.05
+},
+"lam": {
+"o": 1,
+"d": 0.05
+}
+},
+{
+"lam": {
+"o": 0,
+"d": 0.4
+},
+"ful": {
+"o": 0,
+"d": 0.6
+}
+}
+],
+"tag": "più caldo del Sole",
+"tc": "y"
+},
+{
+"cap": "Tutto comincia dentro la nuvola. Chicchi di ghiaccio salgono, scendono e si scontrano.",
+"cam": [
+180,
+190,
+1.4
+],
+"set": [
+{
+"gh": {
+"o": 1
+}
+}
+],
+"tag": "ghiaccio che sbatte",
+"tc": "y"
+},
+{
+"cap": "Negli urti si scambiano cariche elettriche, come quando strofini un palloncino.",
+"big": "CARICHE",
+"set": [
+{
+"cs": {
+"o": 1
+},
+"ci": {
+"o": 1
+}
+}
+]
+},
+{
+"cap": "Le positive vanno in alto, le negative si ammassano in basso.",
+"cam": [
+180,
+240,
+1
+],
+"set": [
+{
+"gh": {
+"o": 0
+}
+}
+],
+"tag": "meno in basso",
+"tc": "y"
+},
+{
+"cap": "Le cariche negative attirano quelle positive del terreno.",
+"set": [
+{
+"ct": {
+"o": 1
+}
+}
+],
+"tag": "il terreno risponde",
+"tc": "y"
+},
+{
+"cap": "L'aria di solito non lascia passare la corrente. Ma se la tensione è enorme, cede.",
+"tag": "l'aria cede",
+"tc": "r"
+},
+{
+"cap": "Dalla nuvola scende una scarica debole, a scatti. Cerca la strada.",
+"set": [
+{
+"sca": {
+"o": 1,
+"d": 1.2
+}
+},
+{
+"ris": {
+"o": 1
+}
+}
+],
+"tag": "cerca la strada",
+"tc": "y"
+},
+{
+"cap": "Quando tocca quella che sale da terra, il circuito si chiude. Ecco il lampo.",
+"big": "LAMPO",
+"set": [
+{},
+{
+"ful": {
+"o": 1,
+"d": 0.05
+},
+"lam": {
+"o": 1,
+"d": 0.05
+},
+"sca": {
+"o": 0
+},
+"ris": {
+"o": 0
+}
+},
+{
+"lam": {
+"o": 0,
+"d": 0.4
+}
+}
+]
+},
+{
+"cap": "L'aria si scalda di colpo, si espande e fa bang. È il tuono.",
+"big": "TUONO",
+"set": [
+{
+"ond": {
+"o": 1,
+"s": 0.6,
+"d": 0.2
+}
+},
+{
+"ond": {
+"o": 0,
+"s": 1.8,
+"d": 1.2
+}
+}
+]
+},
+{
+"cap": "Conta i secondi tra lampo e tuono, e dividi per tre: sono i chilometri.",
+"mark": "ok",
+"set": [
+{
+"ful": {
+"o": 0
+}
+}
+],
+"tag": "secondi diviso tre = km",
+"tc": "g"
+},
+{
+"cap": "Il parafulmine offre una strada facile, e porta la scarica a terra.",
+"cam": [
+230,
+330,
+1.6
+],
+"set": [
+{
+"par": {
+"o": 1
+}
+}
+],
+"tag": "parafulmine",
+"tc": "g"
+},
+{
+"cap": "Se arriva un temporale, entra in casa o in un'auto chiusa. Mai sotto un albero.",
+"mark": "no",
+"cam": [
+130,
+320,
+1.4
+],
+"set": [
+{
+"ct": {
+"o": 0
+}
+},
+{
+"aut": {
+"o": 1
+}
+}
+],
+"tag": "mai sotto un albero",
+"tc": "r"
+}
+],
+"id": "v-fulmine",
+"day": "2026-12-31",
+"vo": "https://raw.githubusercontent.com/GUCC15/knowledge-feed/main/v/"
+},
+{
 "id": "2026-12-31-topo-eroe",
 "title": "Il topo che ha vinto una medaglia d'oro",
 "cat": "Curiosità",
