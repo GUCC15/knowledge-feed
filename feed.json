@@ -510,18 +510,18 @@
 ],
 "tm": [
 0.06,
-2.8,
-10.54,
-15.37,
-20.58,
-25.58,
-30.33,
-35.44,
-40.72,
-46.76,
-50.71,
-55.23,
-60.67
+3.89,
+10.24,
+14.93,
+19.86,
+24.72,
+29.5,
+33.92,
+39.63,
+45.77,
+49.54,
+54.42,
+59.83
 ],
 "id": "v-legge",
 "day": "2027-01-01",
@@ -1783,18 +1783,18 @@
 ],
 "tm": [
 0.06,
-4.49,
-8.08,
-11.67,
-16.49,
-19.85,
-23.14,
-25.94,
-30.97,
-36.52,
-41.32,
-46.04,
-53.02
+4.37,
+7.77,
+11.08,
+15.97,
+19.32,
+22.93,
+26.1,
+30.84,
+36.04,
+41.12,
+45.52,
+52.73
 ],
 "id": "v-solare",
 "day": "2027-01-01",
@@ -2248,18 +2248,18 @@
 ],
 "tm": [
 0.06,
-4.95,
-9.63,
-14.1,
-16.96,
-19.87,
-25.04,
-29.5,
-34.68,
-38.74,
-43.9,
-49.1,
-51.58
+4.94,
+9.21,
+13.94,
+16.73,
+19.8,
+25.07,
+29.12,
+34.12,
+38.08,
+43.46,
+48.62,
+51.0
 ],
 "id": "v-sottomarino",
 "day": "2027-01-01",
@@ -2509,17 +2509,17 @@
 ],
 "tm": [
 0.06,
-3.66,
-10.27,
-14.85,
-20.38,
-27.1,
-31.16,
-35.98,
-39.79,
-47.62,
-53.52,
-60.57,
+3.76,
+10.21,
+14.49,
+20.3,
+26.82,
+31.14,
+36.32,
+39.74,
+47.53,
+53.65,
+60.35,
 67.36
 ],
 "id": "v-debito",
@@ -3013,18 +3013,18 @@
 ],
 "tm": [
 0.06,
-4.72,
-10.35,
-15.46,
-19.59,
-25.38,
-30.89,
-34.88,
-42.86,
-49.32,
-53.59,
-61.16,
-66.76
+4.45,
+9.71,
+15.35,
+19.68,
+25.54,
+31.02,
+35.13,
+43.03,
+49.74,
+53.87,
+61.48,
+67.33
 ],
 "id": "v-europa",
 "day": "2027-01-01",
@@ -6736,21 +6736,21 @@
 ],
 "tm": [
 0.06,
-7.17,
-11.43,
-18.85,
-23.56,
-29.73,
-35.68,
-42.65,
-51.17,
-57.39,
-65.11,
-72.05,
-80.0,
-85.41,
-93.83,
-101.89
+6.76,
+11.1,
+18.51,
+23.26,
+29.62,
+35.71,
+42.45,
+51.0,
+56.81,
+64.63,
+71.56,
+79.56,
+85.4,
+94.09,
+102.13
 ],
 "id": "t-indiana",
 "day": "2027-01-01",
@@ -11117,19 +11117,19 @@
 ],
 "tm": [
 0.06,
-7.66,
-15.28,
-22.65,
-28.24,
-35.56,
-42.62,
-48.72,
-54.55,
-63.69,
-71.59,
-78.12,
-84.37,
-91.55
+7.45,
+15.21,
+22.73,
+28.39,
+35.92,
+42.91,
+49.02,
+54.72,
+63.71,
+71.27,
+77.94,
+84.2,
+91.68
 ],
 "id": "t-melassa",
 "day": "2027-01-01",
@@ -11198,10 +11198,23 @@
 ],
 "a": 0
 },
-"ph": [
-"Cricetomys",
-"Mina antiuomo",
-"Cambogia"
+"foto": [
+[
+0,
+{
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/CrycetomysGambianus_Apsilia.JPG/960px-CrycetomysGambianus_Apsilia.JPG",
+"alt": "Un ratto gigante africano",
+"cr": "Un ratto gigante africano. Foto: Laëtitia Dudous, Wikimedia Commons, CC BY-SA 3.0"
+}
+],
+[
+2,
+{
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Bosco_the_rat_at_APOPO.jpg/960px-Bosco_the_rat_at_APOPO.jpg",
+"alt": "Bosco, un ratto cercamine di APOPO, in Cambogia",
+"cr": "Bosco, un ratto cercamine di APOPO, in Cambogia. Foto: Mx. Granger, Wikimedia Commons, CC0"
+}
+]
 ]
 },
 {
@@ -11315,10 +11328,31 @@
 ],
 "a": 1
 },
-"ph": [
-"Red Bull",
-"Bos gaurus",
-"Fuschl am See"
+"foto": [
+[
+0,
+{
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Red_Bull_Mini%2C_Cape_Town.jpg/960px-Red_Bull_Mini%2C_Cape_Town.jpg",
+"alt": "Un'auto della Red Bull",
+"cr": "Un'auto della Red Bull. Foto: Axxter99, Wikimedia Commons, CC BY-SA 4.0"
+}
+],
+[
+2,
+{
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Indian_Gaur_%E0%B4%95%E0%B4%BE%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B5%81_%E0%B4%AA%E0%B5%8B%E0%B4%A4%E0%B5%8D%E0%B4%A4%E0%B5%8D_04.jpg/960px-Indian_Gaur_%E0%B4%95%E0%B4%BE%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B5%81_%E0%B4%AA%E0%B5%8B%E0%B4%A4%E0%B5%8D%E0%B4%A4%E0%B5%8D_04.jpg",
+"alt": "Un gaur, il bovino che dà il nome alla bevanda",
+"cr": "Un gaur, il bovino che dà il nome alla bevanda. Foto: Rahans, Wikimedia Commons, CC BY-SA 4.0"
+}
+],
+[
+5,
+{
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Fuschl_am_See.JPG/960px-Fuschl_am_See.JPG",
+"alt": "Fuschl am See, in Austria: qui ha sede l'azienda",
+"cr": "Fuschl am See, in Austria: qui ha sede l'azienda. Foto: Nessun autore leggibile automaticamente. Birka presunto (secondo quant, Wikimedia Commons, CC BY-SA 3.0"
+}
+]
 ]
 },
 {
@@ -11373,9 +11407,15 @@
 ],
 "a": 1
 },
-"ph": [
-"Torre Eiffel",
-"Alcatraz"
+"foto": [
+[
+0,
+{
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Tour_Eiffel_Wikimedia_Commons.jpg/960px-Tour_Eiffel_Wikimedia_Commons.jpg",
+"alt": "La Torre Eiffel, oggi",
+"cr": "La Torre Eiffel, oggi. Foto: Benh LIEU SONG, Wikimedia Commons, Public domain"
+}
+]
 ]
 },
 {
@@ -11492,10 +11532,23 @@
 ],
 "a": 2
 },
-"ph": [
-"Cremlino di Mosca",
-"Piazza Rossa",
-"Muro di Berlino"
+"foto": [
+[
+0,
+{
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Kremlin_and_Red_Square.1.jpg/960px-Kremlin_and_Red_Square.1.jpg",
+"alt": "La Piazza Rossa di Mosca, oggi",
+"cr": "La Piazza Rossa di Mosca, oggi. Foto: mos.ru, Wikimedia Commons, CC BY 4.0"
+}
+],
+[
+8,
+{
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Moscow_05-2012_Kremlin_22.jpg/960px-Moscow_05-2012_Kremlin_22.jpg",
+"alt": "Il Cremlino, oggi",
+"cr": "Il Cremlino, oggi. Foto: A.Savin, Wikimedia Commons, CC BY-SA 3.0"
+}
+]
 ]
 },
 {
@@ -11551,9 +11604,23 @@
 ],
 "a": 1
 },
-"ph": [
-"Physeter macrocephalus",
-"Oregon"
+"foto": [
+[
+0,
+{
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Exploding_whale_in_Florence%2C_Oregon_1970.jpg/960px-Exploding_whale_in_Florence%2C_Oregon_1970.jpg",
+"alt": "L'esplosione sulla spiaggia di Florence, 1970",
+"cr": "L'esplosione sulla spiaggia di Florence, 1970. Foto: Unknown authorUnknown author, Wikimedia Commons, Public domain"
+}
+],
+[
+1,
+{
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Mother_and_baby_sperm_whale.jpg/960px-Mother_and_baby_sperm_whale.jpg",
+"alt": "Un capodoglio con il piccolo",
+"cr": "Un capodoglio con il piccolo. Foto: Gabriel Barathieu, Wikimedia Commons, CC BY-SA 2.0"
+}
+]
 ]
 },
 {
@@ -11662,11 +11729,31 @@
 ],
 "a": 1
 },
-"ph": [
-"Bobina di Tesla",
-"Wardenclyffe Tower",
-"Cascate del Niagara",
-"Smiljan"
+"foto": [
+[
+0,
+{
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Bobine_Tesla_Palais_decouverte.jpg/960px-Bobine_Tesla_Palais_decouverte.jpg",
+"alt": "Una bobina di Tesla in funzione",
+"cr": "Una bobina di Tesla in funzione. Foto: Myrabella, Wikimedia Commons, CC BY-SA 4.0"
+}
+],
+[
+1,
+{
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Tesla_Geburtshaus.jpg/960px-Tesla_Geburtshaus.jpg",
+"alt": "La casa natale di Tesla a Smiljan",
+"cr": "La casa natale di Tesla a Smiljan. Foto: Plutho, Wikimedia Commons, Public domain"
+}
+],
+[
+7,
+{
+"src": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Tesla_Broadcast_Tower_1904.jpeg",
+"alt": "La torre di Wardenclyffe nel 1904",
+"cr": "La torre di Wardenclyffe nel 1904. Foto: Unknown authorUnknown author (Life time: Unattributed), Wikimedia Commons, Public domain"
+}
+]
 ]
 },
 {
@@ -11721,9 +11808,23 @@
 ],
 "a": 0
 },
-"ph": [
-"Gateway Arch",
-"Mela"
+"foto": [
+[
+0,
+{
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/1904summerolympicsposter.jpg/960px-1904summerolympicsposter.jpg",
+"alt": "Il manifesto delle Olimpiadi del 1904",
+"cr": "Il manifesto delle Olimpiadi del 1904. Foto: unknown. Signed at the bottom, center right, “St. John”. See, Wikimedia Commons, Public domain"
+}
+],
+[
+3,
+{
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Marathon_Hicks1904.jpg/960px-Marathon_Hicks1904.jpg",
+"alt": "Hicks sorretto dai suoi aiutanti durante la gara",
+"cr": "Hicks sorretto dai suoi aiutanti durante la gara. Foto: Unknown authorUnknown author, Wikimedia Commons, Public domain"
+}
+]
 ]
 },
 {
@@ -11827,11 +11928,39 @@
 ],
 "a": 2
 },
-"ph": [
-"Foro di Cesare",
-"Rubicone",
-"Largo di Torre Argentina",
-"Alesia"
+"foto": [
+[
+0,
+{
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Foro_di_Cesare_a_Roma.jpg/960px-Foro_di_Cesare_a_Roma.jpg",
+"alt": "Il Foro di Cesare a Roma, oggi",
+"cr": "Il Foro di Cesare a Roma, oggi. Foto: This Photo was taken by Wolfgang Moroder. Feel free to use my photos, , Wikimedia Commons, CC BY-SA 3.0"
+}
+],
+[
+5,
+{
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Alise-Sainte-Reine_-_Contrevallation.jpg/960px-Alise-Sainte-Reine_-_Contrevallation.jpg",
+"alt": "Le fortificazioni romane di Alesia, ricostruite",
+"cr": "Le fortificazioni romane di Alesia, ricostruite. Foto: Benjamin Smith, Wikimedia Commons, CC BY-SA 4.0"
+}
+],
+[
+6,
+{
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Foce_rubicone_1_by_Stefano_Bolognini.JPG/960px-Foce_rubicone_1_by_Stefano_Bolognini.JPG",
+"alt": "La foce del Rubicone, oggi",
+"cr": "La foce del Rubicone, oggi. Foto: Stefano Bolognini, Wikimedia Commons, Attribution"
+}
+],
+[
+9,
+{
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Area_sacra_Torre_Argentina_2006.jpg/960px-Area_sacra_Torre_Argentina_2006.jpg",
+"alt": "Largo di Torre Argentina: qui fu ucciso Cesare",
+"cr": "Largo di Torre Argentina: qui fu ucciso Cesare. Foto: Jastrow, Wikimedia Commons, Public domain"
+}
+]
 ]
 },
 {
@@ -11886,10 +12015,23 @@
 ],
 "a": 1
 },
-"ph": [
-"Il Turco",
-"Scacchi",
-"Castello di Schönbrunn"
+"foto": [
+[
+0,
+{
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Racknitz_-_The_Turk_3.jpg/960px-Racknitz_-_The_Turk_3.jpg",
+"alt": "Un disegno che provava a svelare il trucco",
+"cr": "Un disegno che provava a svelare il trucco. Foto: Joseph Racknitz, Wikimedia Commons, Public domain"
+}
+],
+[
+1,
+{
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Palacio_de_Sch%C3%B6nbrunn%2C_Viena%2C_Austria%2C_2020-02-02%2C_DD_28.jpg/960px-Palacio_de_Sch%C3%B6nbrunn%2C_Viena%2C_Austria%2C_2020-02-02%2C_DD_28.jpg",
+"alt": "Il castello di Schönbrunn a Vienna, oggi",
+"cr": "Il castello di Schönbrunn a Vienna, oggi. Foto: Diego Delso, Wikimedia Commons, CC BY-SA 4.0"
+}
+]
 ]
 },
 {
@@ -12006,10 +12148,23 @@
 ],
 "a": 0
 },
-"ph": [
-"Wall Street",
-"Lehman Brothers",
-"Federal Reserve"
+"foto": [
+[
+0,
+{
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Lehman_Brothers_Times_Square_by_David_Shankbone.jpg/960px-Lehman_Brothers_Times_Square_by_David_Shankbone.jpg",
+"alt": "La sede di Lehman Brothers a New York, prima del fallimento",
+"cr": "La sede di Lehman Brothers a New York, prima del fallimento. Foto: David Shankbone, Wikimedia Commons, CC BY-SA 3.0"
+}
+],
+[
+2,
+{
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Eccles_Building_%2826088200676%29.jpg/960px-Eccles_Building_%2826088200676%29.jpg",
+"alt": "La sede della Federal Reserve a Washington",
+"cr": "La sede della Federal Reserve a Washington. Foto: Federalreserve, Wikimedia Commons, Public domain"
+}
+]
 ]
 },
 {
@@ -12066,8 +12221,15 @@
 ],
 "a": 0
 },
-"ph": [
-"Heterocephalus glaber"
+"foto": [
+[
+0,
+{
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Nacktmull.jpg/960px-Nacktmull.jpg",
+"alt": "Una talpa nuda",
+"cr": "Una talpa nuda. Foto: Roman Klementschitz, Wien, Wikimedia Commons, CC BY-SA 3.0"
+}
+]
 ]
 },
 {
@@ -12186,11 +12348,31 @@
 ],
 "a": 1
 },
-"ph": [
-"Palazzo Carignano",
-"Marsala",
-"Teano",
-"Caprera"
+"foto": [
+[
+0,
+{
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Torino_Palazzo_Carignano_Esterno_1.jpg/960px-Torino_Palazzo_Carignano_Esterno_1.jpg",
+"alt": "Palazzo Carignano a Torino, sede del primo Parlamento italiano",
+"cr": "Palazzo Carignano a Torino, sede del primo Parlamento italiano. Foto: Zairon, Wikimedia Commons, CC BY-SA 4.0"
+}
+],
+[
+5,
+{
+"src": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Partenza_da_Quarto.jpg",
+"alt": "La partenza da Quarto in un dipinto",
+"cr": "La partenza da Quarto in un dipinto. Foto: Unknown authorUnknown author, Wikimedia Commons, Public domain"
+}
+],
+[
+6,
+{
+"src": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Teanopanorama.jpg",
+"alt": "Teano, oggi",
+"cr": "Teano, oggi. Foto: Specializedturin di Wikipedia in italiano, Wikimedia Commons, CC BY-SA 3.0"
+}
+]
 ]
 },
 {
@@ -12255,10 +12437,23 @@
 ],
 "a": 2
 },
-"ph": [
-"Calendario gregoriano",
-"Torre dei Venti (Città del Vaticano)",
-"Basilica di San Pietro in Vaticano"
+"foto": [
+[
+0,
+{
+"src": "https://upload.wikimedia.org/wikipedia/commons/1/17/Inter-grav.jpg",
+"alt": "La bolla del papa che cambiò il calendario, 1582",
+"cr": "La bolla del papa che cambiò il calendario, 1582. Foto: Gregory XIII, Wikimedia Commons, Public domain"
+}
+],
+[
+2,
+{
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Lavinia_Fontana_-_Portrait_of_Pope_Gregory_XIII.jpg/960px-Lavinia_Fontana_-_Portrait_of_Pope_Gregory_XIII.jpg",
+"alt": "Papa Gregorio XIII in un ritratto",
+"cr": "Papa Gregorio XIII in un ritratto. Foto: Lavinia Fontana, Wikimedia Commons, Public domain"
+}
+]
 ]
 },
 {
@@ -12358,10 +12553,31 @@
 ],
 "a": 1
 },
-"ph": [
-"Pryp\"jat'",
-"Centrale nucleare di Černobyl'",
-"Zona di alienazione di Černobyl'"
+"foto": [
+[
+0,
+{
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Chernobyl_NPP_Site_Panorama_with_NSC_Construction_-_June_2013.jpg/960px-Chernobyl_NPP_Site_Panorama_with_NSC_Construction_-_June_2013.jpg",
+"alt": "La centrale di Chernobyl nel 2013",
+"cr": "La centrale di Chernobyl nel 2013. Foto: Ingmar Runge, Wikimedia Commons, CC BY-SA 3.0"
+}
+],
+[
+2,
+{
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Pripyat_panorama_2009-001.jpg/960px-Pripyat_panorama_2009-001.jpg",
+"alt": "Pripyat abbandonata, 2009",
+"cr": "Pripyat abbandonata, 2009. Foto: Matti Paavonen, Wikimedia Commons, CC BY-SA 3.0"
+}
+],
+[
+10,
+{
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/NSC-Oct-2017.jpg/960px-NSC-Oct-2017.jpg",
+"alt": "L'arco d'acciaio sul reattore 4, 2017",
+"cr": "L'arco d'acciaio sul reattore 4, 2017. Foto: Tim Porter, Wikimedia Commons, CC BY-SA 4.0"
+}
+]
 ]
 },
 {
@@ -12421,9 +12637,7 @@
 ],
 "a": 0
 },
-"ph": [
-"Segnalibro"
-]
+"foto": []
 },
 {
 "id": "2026-12-31-due-coree",
@@ -12554,11 +12768,39 @@
 ],
 "a": 2
 },
-"ph": [
-"Zona demilitarizzata coreana",
-"Seul",
-"Pyongyang",
-"Panmunjeom"
+"foto": [
+[
+0,
+{
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Panmunjeom_DMZ.png/960px-Panmunjeom_DMZ.png",
+"alt": "La zona di confine a Panmunjeom",
+"cr": "La zona di confine a Panmunjeom. Foto: Henrik Ishihara Globaljuggler, Wikimedia Commons, CC BY-SA 3.0"
+}
+],
+[
+4,
+{
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Chosin.jpg/960px-Chosin.jpg",
+"alt": "Una colonna di marines durante la guerra di Corea",
+"cr": "Una colonna di marines durante la guerra di Corea. Foto: Photo by Corporal Peter McDonald, USMC, Wikimedia Commons, Public domain"
+}
+],
+[
+6,
+{
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Korean_War_armistice_agreement_1953.jpg/960px-Korean_War_armistice_agreement_1953.jpg",
+"alt": "La firma dell'armistizio, 1953",
+"cr": "La firma dell'armistizio, 1953. Foto: U.S. Department of Defense (F. Kazukaitis. U.S. Navy), Wikimedia Commons, Public domain"
+}
+],
+[
+7,
+{
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/070401_Panmunjeom3.jpg/960px-070401_Panmunjeom3.jpg",
+"alt": "Il confine visto dalla Corea del Sud",
+"cr": "Il confine visto dalla Corea del Sud. Foto: Driedprawns at en.wikipedia, Wikimedia Commons, CC BY 2.5"
+}
+]
 ]
 },
 {
@@ -12614,10 +12856,15 @@
 ],
 "a": 1
 },
-"ph": [
-"Limosa lapponica",
-"Tasmania",
-"Alaska"
+"foto": [
+[
+0,
+{
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/BartailedGodwit24.jpg/960px-BartailedGodwit24.jpg",
+"alt": "Una pittima minore",
+"cr": "Una pittima minore. Foto: Bowman, Tim, Wikimedia Commons, Public domain"
+}
+]
 ]
 },
 {
@@ -12673,9 +12920,15 @@
 ],
 "a": 1
 },
-"ph": [
-"Lithobates sylvaticus",
-"Alaska"
+"foto": [
+[
+0,
+{
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Lithobates_sylvaticus_%28Woodfrog%29.jpg/960px-Lithobates_sylvaticus_%28Woodfrog%29.jpg",
+"alt": "Una rana dei boschi",
+"cr": "Una rana dei boschi. Foto: Brian Gratwicke, Wikimedia Commons, CC BY 2.0"
+}
+]
 ]
 },
 {
@@ -12732,9 +12985,15 @@
 ],
 "a": 1
 },
-"ph": [
-"Isole San Juan",
-"Isola di Vancouver"
+"foto": [
+[
+0,
+{
+"src": "https://upload.wikimedia.org/wikipedia/commons/3/3b/San_Juan_Island_NHP_Eng_Camp.JPG",
+"alt": "Il campo britannico sull'isola di San Juan, oggi",
+"cr": "Il campo britannico sull'isola di San Juan, oggi. Foto: Chris Light (talk), Wikimedia Commons, CC BY-SA 3.0"
+}
+]
 ]
 },
 {
@@ -12800,9 +13059,15 @@
 ],
 "a": 1
 },
-"ph": [
-"Mary Celeste",
-"Azzorre"
+"foto": [
+[
+0,
+{
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Mary_Celeste_as_Amazon_in_1861.jpg/960px-Mary_Celeste_as_Amazon_in_1861.jpg",
+"alt": "La nave nel 1861, quando si chiamava ancora Amazon",
+"cr": "La nave nel 1861, quando si chiamava ancora Amazon. Foto: Unconfirmed, possibly Honore Pellegrin (1800–c.1870). This speculative, Wikimedia Commons, Public domain"
+}
+]
 ]
 },
 {
@@ -12858,9 +13123,23 @@
 ],
 "a": 1
 },
-"ph": [
-"Toronto",
-"Ciconia ciconia"
+"foto": [
+[
+0,
+{
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/White_stork_%28Ciconia_ciconia%29_Bia%C5%82owieza.jpg/960px-White_stork_%28Ciconia_ciconia%29_Bia%C5%82owieza.jpg",
+"alt": "Una cicogna bianca",
+"cr": "Una cicogna bianca. Foto: Charles J. Sharp, Wikimedia Commons, CC BY-SA 4.0"
+}
+],
+[
+2,
+{
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Toronto_Skyline_from_Snake_Island%2C_September_11_2026_%2801%29.jpg/960px-Toronto_Skyline_from_Snake_Island%2C_September_11_2026_%2801%29.jpg",
+"alt": "Toronto, oggi",
+"cr": "Toronto, oggi. Foto: Dillan Payne, Wikimedia Commons, CC BY-SA 4.0"
+}
+]
 ]
 },
 {
@@ -12916,9 +13195,23 @@
 ],
 "a": 1
 },
-"ph": [
-"Brachininae",
-"Bufo japonicus"
+"foto": [
+[
+0,
+{
+"src": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Brachinus_spPCCA20060328-2821B.jpg",
+"alt": "Un coleottero bombardiere",
+"cr": "Un coleottero bombardiere. Foto: Patrick Coin (Patrick Coin), Wikimedia Commons, CC BY-SA 2.5"
+}
+],
+[
+3,
+{
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Bufo_japonicus_DSCN9873.jpg/960px-Bufo_japonicus_DSCN9873.jpg",
+"alt": "Un rospo giapponese",
+"cr": "Un rospo giapponese. Foto: Yasunori Koide, Wikimedia Commons, CC BY-SA 3.0"
+}
+]
 ]
 },
 {
@@ -12974,9 +13267,15 @@
 ],
 "a": 1
 },
-"ph": [
-"Cathartes aura",
-"Kentucky"
+"foto": [
+[
+0,
+{
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Turkey_vulture_%28Cathartes_aura%29_Orange_Walk.jpg/960px-Turkey_vulture_%28Cathartes_aura%29_Orange_Walk.jpg",
+"alt": "Un avvoltoio collorosso",
+"cr": "Un avvoltoio collorosso. Foto: Charles J. Sharp, Wikimedia Commons, CC BY-SA 4.0"
+}
+]
 ]
 },
 {
@@ -13041,9 +13340,15 @@
 ],
 "a": 1
 },
-"ph": [
-"Limulus polyphemus",
-"Limulidae"
+"foto": [
+[
+0,
+{
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Limulus_polyphemus_%28aq.%29.jpg/960px-Limulus_polyphemus_%28aq.%29.jpg",
+"alt": "Un limulo",
+"cr": "Un limulo. Foto: Hans Hillewaert, Wikimedia Commons, CC BY-SA 4.0"
+}
+]
 ]
 }
 ]

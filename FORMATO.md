@@ -23,3 +23,9 @@ P:Voce di it.wikipedia di un luogo o oggetto,Altra voce
 - `P`: da lì l'app prende le foto. Luoghi, oggetti, animali, monumenti; mai persone.
 
 Pubblicare: `python3 pubblica.py bozza.txt`, poi commit e push su `main`.
+
+## Foto: solo foto scelte a mano
+
+`"foto": [[numero_scheda, {"src": "https://upload.wikimedia.org/…", "alt": "didascalia in italiano", "cr": "didascalia. Foto: autore, Wikimedia Commons, licenza"}]]`
+
+Ogni foto deve mostrare proprio ciò di cui parla quella scheda (evento, luogo, oggetto, specie). La didascalia dice se è di oggi o dell'epoca. Se non esiste una foto adatta, non metterne: l'app mostra il disegno. Mai abbinarle in automatico e mai usare `ph`.
