@@ -1,6 +1,4063 @@
 {
 "posts": [
 {
+"title": "Il palazzo che girò con 600 persone dentro",
+"name": "Indiana Bell",
+"cat": "Curiosità",
+"facts": [
+"Pesava 11.000 tonnellate americane, cioè circa 10.000 tonnellate nostre.",
+"Lo spostamento avvenne tra ottobre e novembre 1930 e durò circa un mese: le fonti danno da 30 a 34 giorni.",
+"Fu spostato di 16 metri, ruotato di 90 gradi e spostato di altri 30.",
+"Lo studio di architettura era Vonnegut, Bohn & Mueller; i lavori li fece la ditta John Eichleay.",
+"Il palazzo fu demolito nel 1963."
+],
+"quiz": {
+"q": "Perché non demolirono semplicemente il palazzo?",
+"o": [
+"Era un monumento protetto",
+"Si sarebbe fermato il servizio telefonico",
+"Costava troppo demolire"
+],
+"a": 1
+},
+"src": [
+{
+"t": "Indiana Historical Society",
+"u": "https://indianahistory.org/blog/instead-of-moving-mountains-they-moved-a-building/"
+},
+{
+"t": "Indianapolis Business Journal",
+"u": "https://www.ibj.com/articles/an-incredible-move"
+},
+{
+"t": "Wikipedia (inglese)",
+"u": "https://en.wikipedia.org/wiki/AT%26T_Building_(Indianapolis)"
+}
+],
+"svg": "<rect x=\"-200\" y=\"-200\" width=\"760\" height=\"900\" fill=\"#bfe0e2\"/><rect x=\"-200\" y=\"390\" width=\"760\" height=\"300\" fill=\"#d8b98c\"/><rect x=\"40\" y=\"230\" width=\"60\" height=\"160\" fill=\"#d9a679\"/><rect x=\"262\" y=\"200\" width=\"70\" height=\"190\" fill=\"#a9b7b0\"/><g id=\"p\"><rect x=\"110\" y=\"130\" width=\"140\" height=\"262\" fill=\"#c4714d\"/><rect x=\"128\" y=\"150\" width=\"17\" height=\"19\" fill=\"#5f8fb0\"/><rect x=\"128\" y=\"183\" width=\"17\" height=\"19\" fill=\"#5f8fb0\"/><rect x=\"128\" y=\"216\" width=\"17\" height=\"19\" fill=\"#5f8fb0\"/><rect x=\"128\" y=\"249\" width=\"17\" height=\"19\" fill=\"#5f8fb0\"/><rect x=\"128\" y=\"282\" width=\"17\" height=\"19\" fill=\"#5f8fb0\"/><rect x=\"128\" y=\"315\" width=\"17\" height=\"19\" fill=\"#5f8fb0\"/><rect x=\"157\" y=\"150\" width=\"17\" height=\"19\" fill=\"#5f8fb0\"/><rect x=\"157\" y=\"183\" width=\"17\" height=\"19\" fill=\"#5f8fb0\"/><rect x=\"157\" y=\"216\" width=\"17\" height=\"19\" fill=\"#5f8fb0\"/><rect x=\"157\" y=\"249\" width=\"17\" height=\"19\" fill=\"#5f8fb0\"/><rect x=\"157\" y=\"282\" width=\"17\" height=\"19\" fill=\"#5f8fb0\"/><rect x=\"157\" y=\"315\" width=\"17\" height=\"19\" fill=\"#5f8fb0\"/><rect x=\"186\" y=\"150\" width=\"17\" height=\"19\" fill=\"#5f8fb0\"/><rect x=\"186\" y=\"183\" width=\"17\" height=\"19\" fill=\"#5f8fb0\"/><rect x=\"186\" y=\"216\" width=\"17\" height=\"19\" fill=\"#5f8fb0\"/><rect x=\"186\" y=\"249\" width=\"17\" height=\"19\" fill=\"#5f8fb0\"/><rect x=\"186\" y=\"282\" width=\"17\" height=\"19\" fill=\"#5f8fb0\"/><rect x=\"186\" y=\"315\" width=\"17\" height=\"19\" fill=\"#5f8fb0\"/><rect x=\"215\" y=\"150\" width=\"17\" height=\"19\" fill=\"#5f8fb0\"/><rect x=\"215\" y=\"183\" width=\"17\" height=\"19\" fill=\"#5f8fb0\"/><rect x=\"215\" y=\"216\" width=\"17\" height=\"19\" fill=\"#5f8fb0\"/><rect x=\"215\" y=\"249\" width=\"17\" height=\"19\" fill=\"#5f8fb0\"/><rect x=\"215\" y=\"282\" width=\"17\" height=\"19\" fill=\"#5f8fb0\"/><rect x=\"215\" y=\"315\" width=\"17\" height=\"19\" fill=\"#5f8fb0\"/><rect x=\"102\" y=\"122\" width=\"156\" height=\"12\" fill=\"#f0dcc0\"/></g>",
+"tre": {
+"sky": "#9fd0dc",
+"hz": "#ffdfbd",
+"ground": "#dcc39c",
+"objs": {
+"city": {
+"t": "city",
+"r": 230,
+"hole": [
+50,
+50
+],
+"seed": 11,
+"lo": 9,
+"hi": 40
+},
+"st0": {
+"t": "road",
+"d": [
+13,
+0,
+600
+],
+"at": [
+-58,
+0.06,
+0
+],
+"rot": [
+0,
+0,
+0
+]
+},
+"st1": {
+"t": "road",
+"d": [
+13,
+0,
+600
+],
+"at": [
+58,
+0.06,
+0
+],
+"rot": [
+0,
+0,
+0
+]
+},
+"st2": {
+"t": "road",
+"d": [
+13,
+0,
+600
+],
+"at": [
+0,
+0.04,
+-58
+],
+"rot": [
+0,
+1.571,
+0
+]
+},
+"st3": {
+"t": "road",
+"d": [
+13,
+0,
+600
+],
+"at": [
+0,
+0.04,
+58
+],
+"rot": [
+0,
+1.571,
+0
+]
+},
+"au0": {
+"t": "car",
+"c": "#b8433a",
+"at": [
+-55,
+0.06,
+0
+],
+"rot": [
+0,
+0,
+0
+],
+"k": 1.25,
+"lp": {
+"k": "go",
+"a": 260,
+"v": 9,
+"o": 0
+}
+},
+"au1": {
+"t": "car",
+"c": "#2f7f86",
+"at": [
+55,
+0.06,
+0
+],
+"rot": [
+0,
+3.142,
+0
+],
+"k": 1.25,
+"lp": {
+"k": "go",
+"a": 260,
+"v": 11,
+"o": 57
+}
+},
+"au2": {
+"t": "car",
+"c": "#e0a53c",
+"at": [
+0,
+0.06,
+-55
+],
+"rot": [
+0,
+1.571,
+0
+],
+"k": 1.25,
+"lp": {
+"k": "go",
+"a": 260,
+"v": 13,
+"o": 114
+}
+},
+"au3": {
+"t": "car",
+"c": "#39424f",
+"at": [
+0,
+0.06,
+55
+],
+"rot": [
+0,
+-1.571,
+0
+],
+"k": 1.25,
+"lp": {
+"k": "go",
+"a": 260,
+"v": 9,
+"o": 171
+}
+},
+"au4": {
+"t": "car",
+"c": "#8a5a9c",
+"at": [
+-55,
+0.06,
+0
+],
+"rot": [
+0,
+0,
+0
+],
+"k": 1.25,
+"lp": {
+"k": "go",
+"a": 260,
+"v": 11,
+"o": 228
+}
+},
+"au5": {
+"t": "car",
+"c": "#d8d2c4",
+"at": [
+55,
+0.06,
+0
+],
+"rot": [
+0,
+3.142,
+0
+],
+"k": 1.25,
+"lp": {
+"k": "go",
+"a": 260,
+"v": 13,
+"o": 285
+}
+},
+"au6": {
+"t": "car",
+"c": "#b8433a",
+"at": [
+0,
+0.06,
+-55
+],
+"rot": [
+0,
+1.571,
+0
+],
+"k": 1.25,
+"lp": {
+"k": "go",
+"a": 260,
+"v": 9,
+"o": 342
+}
+},
+"au7": {
+"t": "car",
+"c": "#2f7f86",
+"at": [
+0,
+0.06,
+55
+],
+"rot": [
+0,
+-1.571,
+0
+],
+"k": 1.25,
+"lp": {
+"k": "go",
+"a": 260,
+"v": 11,
+"o": 399
+}
+},
+"au8": {
+"t": "car",
+"c": "#e0a53c",
+"at": [
+-55,
+0.06,
+0
+],
+"rot": [
+0,
+0,
+0
+],
+"k": 1.25,
+"lp": {
+"k": "go",
+"a": 260,
+"v": 13,
+"o": 456
+}
+},
+"au9": {
+"t": "car",
+"c": "#39424f",
+"at": [
+55,
+0.06,
+0
+],
+"rot": [
+0,
+3.142,
+0
+],
+"k": 1.25,
+"lp": {
+"k": "go",
+"a": 260,
+"v": 9,
+"o": 513
+}
+},
+"lotto": {
+"t": "box",
+"d": [
+92,
+0.1,
+92
+],
+"c": "#d8b98c",
+"at": [
+0,
+0,
+0
+]
+},
+"hub": {
+"t": "g",
+"at": [
+16,
+0,
+-14
+]
+},
+"pal": {
+"t": "bld",
+"d": [
+30,
+32,
+41
+],
+"n": 8,
+"c": "#c4714d",
+"sign": "INDIANA BELL",
+"in": "hub"
+},
+"pas": {
+"t": "box",
+"d": [
+4,
+0.35,
+14
+],
+"c": "#8a5433",
+"at": [
+0,
+0.9,
+27.5
+],
+"in": "hub"
+},
+"par-1": {
+"t": "box",
+"d": [
+0.15,
+1,
+14
+],
+"c": "#f0dcc0",
+"at": [
+-1.9,
+1.5,
+27.5
+],
+"in": "hub"
+},
+"par1": {
+"t": "box",
+"d": [
+0.15,
+1,
+14
+],
+"c": "#f0dcc0",
+"at": [
+1.9,
+1.5,
+27.5
+],
+"in": "hub"
+},
+"nuo": {
+"t": "bld",
+"d": [
+36,
+46,
+40
+],
+"n": 11,
+"c": "#e3d3b4",
+"tr": "#fff5e0",
+"wc": "#3f7f9c",
+"at": [
+19,
+0,
+-16
+],
+"o": 0,
+"seed": 3
+},
+"gh": {
+"t": "box",
+"d": [
+38,
+50,
+42
+],
+"c": "#4fb7d8",
+"em": 0.4,
+"at": [
+17,
+25,
+-14
+],
+"o": 0
+},
+"bo": {
+"t": "g",
+"at": [
+16,
+62,
+16
+],
+"rot": [
+0,
+0,
+-0.9
+],
+"o": 0
+},
+"bc": {
+"t": "cyl",
+"r": 0.3,
+"h": 34,
+"c": "#4a5563",
+"at": [
+0,
+-17,
+0
+],
+"in": "bo"
+},
+"bp": {
+"t": "sph",
+"r": 4,
+"c": "#39424f",
+"at": [
+0,
+-36,
+0
+],
+"in": "bo"
+},
+"arc": {
+"t": "man",
+"c": "#3c4a6b",
+"hat": "bow",
+"gl": 1,
+"at": [
+-20,
+0,
+27
+],
+"rot": [
+0,
+0.5,
+0
+],
+"pose": "think"
+},
+"dir": {
+"t": "man",
+"c": "#8c3f3a",
+"pa": "#4d2f2c",
+"hat": "hair",
+"hc": "#3b2a22",
+"at": [
+-16.9,
+0,
+27
+],
+"rot": [
+0,
+-0.55,
+0
+]
+},
+"dir2": {
+"t": "man",
+"c": "#2f7f86",
+"at": [
+-18.3,
+0,
+25.2
+],
+"rot": [
+0,
+0,
+0
+],
+"hat": "hair",
+"hc": "#8d8378"
+},
+"tav": {
+"t": "desk",
+"at": [
+-18.4,
+0,
+26.6
+]
+},
+"mod": {
+"t": "bld",
+"d": [
+30,
+32,
+41
+],
+"n": 8,
+"c": "#c4714d",
+"at": [
+-18.4,
+0.92,
+26.6
+],
+"k": 0.021
+},
+"lam": {
+"t": "bulb",
+"at": [
+-20,
+2.5,
+27
+],
+"k": 0,
+"lp": {
+"k": "bob",
+"a": 0.05
+}
+},
+"rul": {
+"t": "roll",
+"n": 34,
+"l": 29,
+"g": 1.2,
+"at": [
+0,
+0,
+0
+],
+"o": 0,
+"in": "hub"
+},
+"ma0": {
+"t": "jack",
+"at": [
+5.0,
+0,
+-36.6
+],
+"o": 0
+},
+"op0": {
+"t": "man",
+"c": "#d2703a",
+"hat": "cap",
+"hc": "#5a4636",
+"at": [
+5.0,
+0,
+-38.4
+],
+"o": 0,
+"pose": "push",
+"lp": {
+"k": "x",
+"o": 0.0
+}
+},
+"ma1": {
+"t": "jack",
+"at": [
+9.4,
+0,
+-36.6
+],
+"o": 0
+},
+"op1": {
+"t": "man",
+"c": "#4d6a8c",
+"hat": "cap",
+"hc": "#39424f",
+"at": [
+9.4,
+0,
+-38.4
+],
+"o": 0,
+"pose": "push",
+"lp": {
+"k": "x",
+"o": 0.3
+}
+},
+"ma2": {
+"t": "jack",
+"at": [
+13.8,
+0,
+-36.6
+],
+"o": 0
+},
+"op2": {
+"t": "man",
+"c": "#7a8a4f",
+"hat": "cap",
+"hc": "#5a4636",
+"at": [
+13.8,
+0,
+-38.4
+],
+"o": 0,
+"pose": "push",
+"lp": {
+"k": "x",
+"o": 0.6
+}
+},
+"ma3": {
+"t": "jack",
+"at": [
+18.2,
+0,
+-36.6
+],
+"o": 0
+},
+"op3": {
+"t": "man",
+"c": "#d2703a",
+"hat": "cap",
+"hc": "#39424f",
+"at": [
+18.2,
+0,
+-38.4
+],
+"o": 0,
+"pose": "push",
+"lp": {
+"k": "x",
+"o": 0.9
+}
+},
+"ma4": {
+"t": "jack",
+"at": [
+22.6,
+0,
+-36.6
+],
+"o": 0
+},
+"op4": {
+"t": "man",
+"c": "#4d6a8c",
+"hat": "cap",
+"hc": "#5a4636",
+"at": [
+22.6,
+0,
+-38.4
+],
+"o": 0,
+"pose": "push",
+"lp": {
+"k": "x",
+"o": 1.2
+}
+},
+"ma5": {
+"t": "jack",
+"at": [
+27.0,
+0,
+-36.6
+],
+"o": 0
+},
+"op5": {
+"t": "man",
+"c": "#7a8a4f",
+"hat": "cap",
+"hc": "#39424f",
+"at": [
+27.0,
+0,
+-38.4
+],
+"o": 0,
+"pose": "push",
+"lp": {
+"k": "x",
+"o": 1.5
+}
+},
+"chi": {
+"t": "snail",
+"at": [
+-4,
+0,
+31
+],
+"rot": [
+0,
+1.571,
+0
+],
+"o": 0,
+"k": 1.4
+},
+"met": {
+"t": "txt",
+"s": "38 cm|in un’ora",
+"h": 2.4,
+"bg": "#c2571f",
+"at": [
+2.5,
+6.2,
+24
+],
+"o": 0
+},
+"f1": {
+"t": "arr",
+"l": 16,
+"w": 4,
+"at": [
+38,
+0.5,
+-10
+],
+"rot": [
+0,
+3.142,
+0
+],
+"o": 0
+},
+"f2": {
+"t": "arr",
+"a": 1.5,
+"r": 31,
+"w": 4,
+"at": [
+14,
+0.5,
+0
+],
+"rot": [
+0,
+-0.9,
+0
+],
+"o": 0
+},
+"f3": {
+"t": "arr",
+"l": 26,
+"w": 4,
+"at": [
+12,
+0.5,
+30
+],
+"rot": [
+0,
+1.571,
+0
+],
+"o": 0
+},
+"st": {
+"t": "g",
+"at": [
+600,
+0,
+0
+]
+},
+"pav": {
+"t": "box",
+"d": [
+14,
+0.2,
+10
+],
+"c": "#b98a5e",
+"at": [
+0,
+-0.1,
+0
+],
+"in": "st"
+},
+"mur": {
+"t": "box",
+"d": [
+14,
+5,
+0.3
+],
+"c": "#e9d6b4",
+"at": [
+0,
+2.5,
+-3.4
+],
+"in": "st"
+},
+"mu2": {
+"t": "box",
+"d": [
+0.3,
+5,
+10
+],
+"c": "#dcc39c",
+"at": [
+-7,
+2.5,
+1.4
+],
+"in": "st"
+},
+"mu3": {
+"t": "box",
+"d": [
+0.3,
+5,
+10
+],
+"c": "#dcc39c",
+"at": [
+7,
+2.5,
+1.4
+],
+"in": "st"
+},
+"ce0": {
+"t": "board",
+"seed": 3,
+"at": [
+-3.9,
+0,
+-2.7
+],
+"in": "st"
+},
+"ra0": {
+"t": "man",
+"c": "#a8455a",
+"pa": "#39424f",
+"hat": "hair",
+"hc": "#3b2a22",
+"at": [
+-3.9,
+-0.12,
+-1.15
+],
+"rot": [
+0,
+3.142,
+0
+],
+"pose": "sit",
+"lp": {
+"k": "x",
+"o": 0
+},
+"in": "st"
+},
+"sg0": {
+"t": "cyl",
+"r": 0.3,
+"h": 0.5,
+"c": "#6a3e25",
+"at": [
+-3.9,
+0.25,
+-1.15
+],
+"in": "st"
+},
+"ce1": {
+"t": "board",
+"seed": 4,
+"at": [
+-1.3,
+0,
+-2.7
+],
+"in": "st"
+},
+"ra1": {
+"t": "man",
+"c": "#2f7f86",
+"pa": "#39424f",
+"hat": "hair",
+"hc": "#8a4b26",
+"at": [
+-1.3,
+-0.12,
+-1.15
+],
+"rot": [
+0,
+3.142,
+0
+],
+"pose": "sit",
+"lp": {
+"k": "x",
+"o": 1
+},
+"in": "st"
+},
+"sg1": {
+"t": "cyl",
+"r": 0.3,
+"h": 0.5,
+"c": "#6a3e25",
+"at": [
+-1.3,
+0.25,
+-1.15
+],
+"in": "st"
+},
+"ce2": {
+"t": "board",
+"seed": 5,
+"at": [
+1.3,
+0,
+-2.7
+],
+"in": "st"
+},
+"ra2": {
+"t": "man",
+"c": "#d99a3d",
+"pa": "#39424f",
+"hat": "hair",
+"hc": "#2a2228",
+"at": [
+1.3,
+-0.12,
+-1.15
+],
+"rot": [
+0,
+3.142,
+0
+],
+"pose": "sit",
+"lp": {
+"k": "x",
+"o": 2
+},
+"in": "st"
+},
+"sg2": {
+"t": "cyl",
+"r": 0.3,
+"h": 0.5,
+"c": "#6a3e25",
+"at": [
+1.3,
+0.25,
+-1.15
+],
+"in": "st"
+},
+"ce3": {
+"t": "board",
+"seed": 6,
+"at": [
+3.9,
+0,
+-2.7
+],
+"in": "st"
+},
+"ra3": {
+"t": "man",
+"c": "#5a5f94",
+"pa": "#39424f",
+"hat": "hair",
+"hc": "#b5793c",
+"at": [
+3.9,
+-0.12,
+-1.15
+],
+"rot": [
+0,
+3.142,
+0
+],
+"pose": "sit",
+"lp": {
+"k": "x",
+"o": 3
+},
+"in": "st"
+},
+"sg3": {
+"t": "cyl",
+"r": 0.3,
+"h": 0.5,
+"c": "#6a3e25",
+"at": [
+3.9,
+0.25,
+-1.15
+],
+"in": "st"
+},
+"caf": {
+"t": "desk",
+"at": [
+3.9,
+0,
+2.2
+],
+"in": "st"
+},
+"taz": {
+"t": "cyl",
+"r": 0.17,
+"r2": 0.12,
+"h": 0.26,
+"c": "#f7f1e4",
+"at": [
+3.7,
+1.04,
+2.2
+],
+"in": "st"
+},
+"cafe": {
+"t": "cyl",
+"r": 0.15,
+"h": 0.02,
+"c": "#4a2a18",
+"at": [
+3.7,
+1.17,
+2.2
+],
+"in": "st"
+},
+"tel": {
+"t": "phone",
+"at": [
+4.5,
+0.91,
+2.2
+],
+"k": 1.1,
+"in": "st"
+},
+"en0": {
+"t": "man",
+"c": "#5a5f94",
+"hat": "bow",
+"hc": "#2b2a33",
+"at": [
+-0.9,
+1.05,
+32.0
+],
+"rot": [
+0,
+3.142,
+0
+],
+"pose": "walk",
+"o": 0,
+"in": "hub"
+},
+"en1": {
+"t": "man",
+"c": "#c2571f",
+"hat": "hair",
+"hc": "#6b3b24",
+"at": [
+0.0,
+1.05,
+33.7
+],
+"rot": [
+0,
+3.142,
+0
+],
+"pose": "walk",
+"o": 0,
+"in": "hub"
+},
+"en2": {
+"t": "man",
+"c": "#2f9c6a",
+"hat": "bow",
+"hc": "#5a4636",
+"at": [
+0.9,
+1.05,
+35.4
+],
+"rot": [
+0,
+3.142,
+0
+],
+"pose": "walk",
+"o": 0,
+"in": "hub"
+},
+"bim": {
+"t": "man",
+"c": "#d2453a",
+"hat": "hair",
+"hc": "#8a4b26",
+"k": 0.68,
+"at": [
+-15.4,
+0,
+28.2
+],
+"rot": [
+0,
+-0.3,
+0
+],
+"pose": "up",
+"o": 0
+},
+"lib": {
+"t": "box",
+"d": [
+0.34,
+0.46,
+0.1
+],
+"c": "#2f9c95",
+"at": [
+-15.37,
+1.5,
+28.27
+],
+"rot": [
+-0.15,
+-0.3,
+0
+],
+"o": 0
+}
+}
+},
+"clips": [
+{
+"cap": "Questo palazzo pesa circa diecimila tonnellate. E sta girando su se stesso, con seicento persone dentro.",
+"tag": "600 PERSONE DENTRO",
+"tc": "r",
+"cam3": [
+60,
+44,
+73,
+14,
+10,
+-3
+],
+"cam4": [
+46,
+34,
+70,
+13,
+10,
+-3
+],
+"m3": [
+{
+"hub": {
+"z": 2,
+"ry": 0,
+"d": 0
+},
+"arc": {
+"o": 0,
+"d": 0.4
+},
+"dir": {
+"o": 0,
+"d": 0.4
+},
+"dir2": {
+"o": 0,
+"d": 0.4
+},
+"tav": {
+"o": 0,
+"d": 0.4
+},
+"mod": {
+"o": 0,
+"d": 0.4
+}
+},
+{
+"hub": {
+"z": 2,
+"ry": 1.1,
+"d": 5.5
+}
+}
+],
+"vis": "Questo palazzo pesa circa 10.000 tonnellate. E sta girando su se stesso, con 600 persone dentro."
+},
+{
+"cap": "È successo davvero. Indianapolis, Stati Uniti, millenovecentotrenta.",
+"tag": "INDIANAPOLIS, 1930",
+"tc": "y",
+"cam3": [
+-95,
+70,
+120,
+0,
+8,
+0
+],
+"cam4": [
+-62,
+46,
+96,
+6,
+12,
+0
+],
+"m3": [
+{
+"hub": {
+"z": -14,
+"ry": 0,
+"d": 0
+}
+}
+],
+"vis": "È successo davvero. Indianapolis, Stati Uniti, 1930."
+},
+{
+"cap": "È la sede della compagnia telefonica. L'azienda cresce, e vuole una sede più grande proprio su quel terreno.",
+"tag": "SERVE PIÙ SPAZIO",
+"tc": "y",
+"cam3": [
+-34,
+20,
+66,
+15,
+15,
+-8
+],
+"cam4": [
+-44,
+26,
+74,
+15,
+20,
+-8
+],
+"m3": [
+{},
+{
+"gh": {
+"o": 0.38,
+"d": 1
+}
+}
+]
+},
+{
+"cap": "Il piano più semplice? Buttarlo giù e ricostruire.",
+"tag": "DEMOLIRE?",
+"tc": "r",
+"cam3": [
+-30,
+22,
+62,
+14,
+19,
+-6
+],
+"cam4": [
+-22,
+18,
+56,
+14,
+19,
+-6
+],
+"m3": [
+{
+"gh": {
+"o": 0,
+"d": 0.3
+},
+"bo": {
+"o": 1,
+"d": 0.3
+}
+},
+{
+"bo": {
+"rz": 0.12,
+"d": 1.1
+}
+}
+]
+},
+{
+"cap": "Ma lì dentro passano le telefonate. Se lo demolisci, il servizio si ferma.",
+"tag": "TELEFONI MUTI",
+"tc": "r",
+"cam3": [
+602.5,
+3.6,
+6.5,
+599.6,
+1.7,
+-2
+],
+"cam4": [
+600,
+2.9,
+5.2,
+599.4,
+1.6,
+-2
+],
+"m3": [
+{
+"bo": {
+"o": 0,
+"d": 0
+}
+}
+],
+"mark": "no"
+},
+{
+"cap": "Allora l'architetto, Kurt Vonnegut, ha un'idea strana. E se invece lo spostassimo?",
+"tag": "L'IDEA",
+"tc": "y",
+"cam3": [
+-17.2,
+2.5,
+34.2,
+-18.4,
+1.5,
+26.6
+],
+"cam4": [
+-17.9,
+2.3,
+33.2,
+-18.5,
+1.6,
+26.6
+],
+"m3": [
+{
+"arc": {
+"o": 1,
+"d": 0
+},
+"dir": {
+"o": 1,
+"d": 0
+},
+"dir2": {
+"o": 1,
+"d": 0
+},
+"tav": {
+"o": 1,
+"d": 0
+},
+"mod": {
+"o": 1,
+"d": 0
+}
+},
+{
+"lam": {
+"s": 0.55,
+"d": 0.5
+},
+"mod": {
+"ry": 1.57,
+"d": 2.4
+}
+}
+]
+},
+{
+"cap": "Prima lo sollevano di poco più di mezzo centimetro. Poi, sotto, ci infilano i rulli.",
+"tag": "SOTTO: RULLI D'ACCIAIO",
+"tc": "y",
+"cam3": [
+46,
+5,
+36,
+24,
+4,
+6
+],
+"cam4": [
+40,
+3.4,
+29,
+22,
+2.6,
+4
+],
+"m3": [
+{
+"hub": {
+"y": 0.9,
+"d": 1.6
+},
+"rul": {
+"y": -0.9,
+"d": 1.6
+},
+"arc": {
+"o": 0,
+"d": 0.4
+},
+"dir": {
+"o": 0,
+"d": 0.4
+},
+"dir2": {
+"o": 0,
+"d": 0.4
+},
+"tav": {
+"o": 0,
+"d": 0.4
+},
+"mod": {
+"o": 0,
+"d": 0.4
+},
+"lam": {
+"o": 0,
+"d": 0.4
+}
+},
+{
+"rul": {
+"o": 1,
+"d": 0.4
+}
+}
+]
+},
+{
+"cap": "Diciotto uomini spingono a mano, con i martinetti. Sei colpi di leva, e il palazzo avanza di un centimetro.",
+"tag": "6 COLPI = 1 CM",
+"tc": "y",
+"cam3": [
+26,
+3.6,
+-45.5,
+13,
+2.1,
+-36
+],
+"cam4": [
+20,
+3,
+-43.5,
+12,
+1.9,
+-36.5
+],
+"m3": [
+{
+"ma0": {
+"o": 1,
+"d": 0.5
+},
+"ma1": {
+"o": 1,
+"d": 0.5
+},
+"ma2": {
+"o": 1,
+"d": 0.5
+},
+"ma3": {
+"o": 1,
+"d": 0.5
+},
+"ma4": {
+"o": 1,
+"d": 0.5
+},
+"ma5": {
+"o": 1,
+"d": 0.5
+},
+"op0": {
+"o": 1,
+"d": 0.5
+},
+"op1": {
+"o": 1,
+"d": 0.5
+},
+"op2": {
+"o": 1,
+"d": 0.5
+},
+"op3": {
+"o": 1,
+"d": 0.5
+},
+"op4": {
+"o": 1,
+"d": 0.5
+},
+"op5": {
+"o": 1,
+"d": 0.5
+},
+"hub": {
+"z": -14.3,
+"d": 0.1
+}
+},
+{
+"hub": {
+"z": -13.9,
+"d": 3,
+"e": 1
+}
+}
+]
+},
+{
+"cap": "Fanno trentotto centimetri all'ora. Una lumaca, in confronto, è una macchina da corsa.",
+"tag": "38 CM ALL'ORA",
+"tc": "y",
+"cam3": [
+-3.6,
+1.7,
+35.6,
+-4,
+1.5,
+30
+],
+"cam4": [
+3.4,
+1.7,
+35.6,
+3,
+1.5,
+30
+],
+"m3": [
+{
+"ma0": {
+"o": 0,
+"d": 0.4
+},
+"ma1": {
+"o": 0,
+"d": 0.4
+},
+"ma2": {
+"o": 0,
+"d": 0.4
+},
+"ma3": {
+"o": 0,
+"d": 0.4
+},
+"ma4": {
+"o": 0,
+"d": 0.4
+},
+"ma5": {
+"o": 0,
+"d": 0.4
+},
+"op0": {
+"o": 0,
+"d": 0.4
+},
+"op1": {
+"o": 0,
+"d": 0.4
+},
+"op2": {
+"o": 0,
+"d": 0.4
+},
+"op3": {
+"o": 0,
+"d": 0.4
+},
+"op4": {
+"o": 0,
+"d": 0.4
+},
+"op5": {
+"o": 0,
+"d": 0.4
+},
+"chi": {
+"o": 1,
+"x": 3,
+"d": 6.5,
+"e": 1
+}
+}
+],
+"vis": "Fanno 38 cm all'ora. Una lumaca, in confronto, è una macchina da corsa."
+},
+{
+"cap": "Prima sedici metri in avanti. Poi un quarto di giro. Infine altri trenta metri di lato.",
+"tag": "IL PERCORSO",
+"tc": "y",
+"cam3": [
+2,
+150,
+60,
+2,
+0,
+2
+],
+"cam4": [
+0,
+144,
+56,
+0,
+0,
+4
+],
+"m3": [
+{
+"chi": {
+"o": 0,
+"d": 0
+},
+"hub": {
+"z": 2,
+"d": 1.5
+},
+"f1": {
+"o": 1,
+"d": 0.3
+}
+},
+{
+"f1": {
+"o": 0,
+"d": 0.3
+},
+"f2": {
+"o": 1,
+"d": 0.3
+},
+"hub": {
+"ry": 1.571,
+"d": 1.5
+}
+},
+{
+"f2": {
+"o": 0,
+"d": 0.3
+},
+"f3": {
+"o": 1,
+"d": 0.3
+},
+"hub": {
+"x": -14,
+"d": 1.5
+}
+}
+],
+"vis": "Prima 16 metri in avanti. Poi un quarto di giro. Infine altri 30 metri di lato."
+},
+{
+"cap": "E dentro? Si lavora. Luce, acqua, gas e telefoni restano collegati per tutto il tempo.",
+"tag": "TUTTO ACCESO",
+"tc": "g",
+"cam3": [
+604.6,
+2.3,
+6.2,
+602.6,
+1.3,
+0
+],
+"cam4": [
+603.6,
+2.1,
+5.2,
+601.4,
+1.4,
+-1
+],
+"m3": [
+{
+"f3": {
+"o": 0,
+"d": 0
+}
+}
+],
+"mark": "ok"
+},
+{
+"cap": "Perfino la passerella d'ingresso si muove insieme al palazzo. Entri la mattina, ed esci un po' più in là.",
+"tag": "PASSERELLA MOBILE",
+"tc": "y",
+"cam3": [
+27,
+6.5,
+42,
+7,
+2.4,
+15
+],
+"cam4": [
+27,
+5.5,
+36,
+11,
+2.4,
+11
+],
+"m3": [
+{
+"hub": {
+"x": -14,
+"ry": 0.95,
+"z": 2,
+"d": 0
+},
+"en0": {
+"o": 1,
+"z": 30.0,
+"d": 0
+},
+"en1": {
+"o": 1,
+"z": 31.7,
+"d": 0
+},
+"en2": {
+"o": 1,
+"z": 33.4,
+"d": 0
+}
+},
+{
+"hub": {
+"ry": 1.25,
+"d": 5,
+"e": 1
+},
+"en0": {
+"z": 21.5,
+"d": 5,
+"e": 1
+},
+"en1": {
+"z": 23.2,
+"d": 5,
+"e": 1
+},
+"en2": {
+"z": 24.9,
+"d": 5,
+"e": 1
+}
+}
+]
+},
+{
+"cap": "Dopo circa un mese è arrivato. E chi era dentro non si era accorto di niente.",
+"tag": "UN MESE DOPO",
+"tc": "g",
+"cam3": [
+-58,
+36,
+80,
+-8,
+13,
+0
+],
+"cam4": [
+-46,
+30,
+72,
+-8,
+13,
+0
+],
+"m3": [
+{
+"hub": {
+"x": -14,
+"ry": 1.571,
+"z": 2,
+"y": 0.25,
+"d": 0
+},
+"en0": {
+"o": 0,
+"d": 0.4
+},
+"en1": {
+"o": 0,
+"d": 0.4
+},
+"en2": {
+"o": 0,
+"d": 0.4
+},
+"rul": {
+"o": 0,
+"d": 0.4
+}
+}
+]
+},
+{
+"cap": "Al suo posto nasce la sede nuova. Il vecchio palazzo resta lì accanto per altri trentatré anni, fino al millenovecentosessantatré.",
+"tag": "1963",
+"tc": "y",
+"cam3": [
+-14,
+50,
+120,
+3,
+14,
+-6
+],
+"cam4": [
+0,
+44,
+112,
+4,
+16,
+-6
+],
+"m3": [
+{
+"hub": {
+"x": -17,
+"d": 0
+},
+"nuo": {
+"sy": 0.02,
+"d": 0
+}
+},
+{
+"nuo": {
+"o": 1,
+"sy": 1,
+"d": 2.2
+}
+}
+],
+"vis": "Al suo posto nasce la sede nuova. Il vecchio palazzo resta lì accanto per altri 33 anni, fino al 1963."
+},
+{
+"cap": "E il figlio piccolo dell'architetto? Si chiamava Kurt Vonnegut anche lui. È diventato uno degli scrittori più famosi d'America.",
+"tag": "IL FIGLIO",
+"tc": "y",
+"cam3": [
+-15.7,
+1.8,
+33,
+-16,
+1.1,
+28
+],
+"cam4": [
+-15.9,
+1.7,
+32.2,
+-15.95,
+1.15,
+28
+],
+"m3": [
+{
+"hub": {
+"x": -17,
+"z": -14,
+"d": 0
+},
+"arc": {
+"o": 1,
+"x": -16.7,
+"z": 28,
+"ry": 0.25,
+"d": 0
+},
+"bim": {
+"o": 1,
+"d": 0
+}
+},
+{
+"lib": {
+"o": 1,
+"d": 0.4
+}
+}
+],
+"pose": {
+"arc": "idle"
+}
+}
+],
+"id": "t-indiana",
+"day": "2027-01-01",
+"vo": "https://raw.githubusercontent.com/GUCC15/knowledge-feed/main/v/"
+},
+{
+"title": "L'onda di melassa che travolse Boston",
+"name": "L'onda di melassa",
+"cat": "Curiosità",
+"facts": [
+"Successe il 15 gennaio 1919 nel quartiere North End di Boston.",
+"Il serbatoio era alto circa 15 metri e largo 27, con 8,7 milioni di litri di melassa.",
+"Le fonti danno per l'onda un'altezza tra 4,5 e 8 metri e una velocità di circa 56 km/h.",
+"I morti furono 21, i feriti circa 150.",
+"Le perdite erano così evidenti che il serbatoio fu dipinto di marrone."
+],
+"quiz": {
+"q": "Di chi fu la colpa, secondo la decisione del 1925?",
+"o": [
+"Degli anarchici",
+"Del caldo improvviso",
+"Dell'azienda, per il serbatoio mal costruito"
+],
+"a": 2
+},
+"src": [
+{
+"t": "Città di Boston",
+"u": "https://www.boston.gov/news/100-years-ago-today-molasses-crashes-through-bostons-north-end"
+},
+{
+"t": "Stato del Massachusetts",
+"u": "https://www.sec.state.ma.us/divisions/state-house-tours/did-you-know/Molasses-Flood.htm"
+},
+{
+"t": "History",
+"u": "https://www.history.com/articles/great-molasses-flood-science"
+},
+{
+"t": "Wikipedia (inglese)",
+"u": "https://en.wikipedia.org/wiki/Great_Molasses_Flood"
+}
+],
+"svg": "<rect x=\"-200\" y=\"-200\" width=\"760\" height=\"900\" fill=\"#bfe0e2\"/><rect x=\"-200\" y=\"390\" width=\"760\" height=\"300\" fill=\"#cdbb9f\"/><rect x=\"40\" y=\"230\" width=\"60\" height=\"160\" fill=\"#d9a679\"/><rect x=\"262\" y=\"200\" width=\"70\" height=\"190\" fill=\"#a9b7b0\"/><g id=\"p\"><rect x=\"110\" y=\"130\" width=\"140\" height=\"262\" fill=\"#6b3a20\"/><rect x=\"128\" y=\"150\" width=\"17\" height=\"19\" fill=\"#5f8fb0\"/><rect x=\"128\" y=\"183\" width=\"17\" height=\"19\" fill=\"#5f8fb0\"/><rect x=\"128\" y=\"216\" width=\"17\" height=\"19\" fill=\"#5f8fb0\"/><rect x=\"128\" y=\"249\" width=\"17\" height=\"19\" fill=\"#5f8fb0\"/><rect x=\"128\" y=\"282\" width=\"17\" height=\"19\" fill=\"#5f8fb0\"/><rect x=\"128\" y=\"315\" width=\"17\" height=\"19\" fill=\"#5f8fb0\"/><rect x=\"157\" y=\"150\" width=\"17\" height=\"19\" fill=\"#5f8fb0\"/><rect x=\"157\" y=\"183\" width=\"17\" height=\"19\" fill=\"#5f8fb0\"/><rect x=\"157\" y=\"216\" width=\"17\" height=\"19\" fill=\"#5f8fb0\"/><rect x=\"157\" y=\"249\" width=\"17\" height=\"19\" fill=\"#5f8fb0\"/><rect x=\"157\" y=\"282\" width=\"17\" height=\"19\" fill=\"#5f8fb0\"/><rect x=\"157\" y=\"315\" width=\"17\" height=\"19\" fill=\"#5f8fb0\"/><rect x=\"186\" y=\"150\" width=\"17\" height=\"19\" fill=\"#5f8fb0\"/><rect x=\"186\" y=\"183\" width=\"17\" height=\"19\" fill=\"#5f8fb0\"/><rect x=\"186\" y=\"216\" width=\"17\" height=\"19\" fill=\"#5f8fb0\"/><rect x=\"186\" y=\"249\" width=\"17\" height=\"19\" fill=\"#5f8fb0\"/><rect x=\"186\" y=\"282\" width=\"17\" height=\"19\" fill=\"#5f8fb0\"/><rect x=\"186\" y=\"315\" width=\"17\" height=\"19\" fill=\"#5f8fb0\"/><rect x=\"215\" y=\"150\" width=\"17\" height=\"19\" fill=\"#5f8fb0\"/><rect x=\"215\" y=\"183\" width=\"17\" height=\"19\" fill=\"#5f8fb0\"/><rect x=\"215\" y=\"216\" width=\"17\" height=\"19\" fill=\"#5f8fb0\"/><rect x=\"215\" y=\"249\" width=\"17\" height=\"19\" fill=\"#5f8fb0\"/><rect x=\"215\" y=\"282\" width=\"17\" height=\"19\" fill=\"#5f8fb0\"/><rect x=\"215\" y=\"315\" width=\"17\" height=\"19\" fill=\"#5f8fb0\"/><rect x=\"102\" y=\"122\" width=\"156\" height=\"12\" fill=\"#f0dcc0\"/></g>",
+"tre": {
+"sky": "#a9c6d6",
+"hz": "#f6dcc2",
+"ground": "#cbb698",
+"objs": {
+"city": {
+"t": "city",
+"r": 190,
+"hole": [
+20,
+20
+],
+"seed": 23,
+"lo": 7,
+"hi": 19,
+"pal": [
+"#b5654a",
+"#c98b6b",
+"#a8503f",
+"#d9b48c",
+"#8f6a58"
+]
+},
+"st0": {
+"t": "road",
+"d": [
+11,
+0,
+460
+],
+"at": [
+-22,
+0.06,
+0
+],
+"rot": [
+0,
+0,
+0
+]
+},
+"st1": {
+"t": "road",
+"d": [
+11,
+0,
+460
+],
+"at": [
+22,
+0.06,
+0
+],
+"rot": [
+0,
+0,
+0
+]
+},
+"st2": {
+"t": "road",
+"d": [
+11,
+0,
+460
+],
+"at": [
+0,
+0.04,
+-22
+],
+"rot": [
+0,
+1.571,
+0
+]
+},
+"st3": {
+"t": "road",
+"d": [
+11,
+0,
+460
+],
+"at": [
+0,
+0.04,
+22
+],
+"rot": [
+0,
+1.571,
+0
+]
+},
+"au0": {
+"t": "car",
+"c": "#b8433a",
+"at": [
+-19,
+0.06,
+0
+],
+"rot": [
+0,
+0,
+0
+],
+"k": 1.25,
+"lp": {
+"k": "go",
+"a": 260,
+"v": 9,
+"o": 0
+}
+},
+"au1": {
+"t": "car",
+"c": "#2f7f86",
+"at": [
+19,
+0.06,
+0
+],
+"rot": [
+0,
+3.142,
+0
+],
+"k": 1.25,
+"lp": {
+"k": "go",
+"a": 260,
+"v": 11,
+"o": 57
+}
+},
+"au2": {
+"t": "car",
+"c": "#e0a53c",
+"at": [
+0,
+0.06,
+-19
+],
+"rot": [
+0,
+1.571,
+0
+],
+"k": 1.25,
+"lp": {
+"k": "go",
+"a": 260,
+"v": 13,
+"o": 114
+}
+},
+"au3": {
+"t": "car",
+"c": "#39424f",
+"at": [
+0,
+0.06,
+19
+],
+"rot": [
+0,
+-1.571,
+0
+],
+"k": 1.25,
+"lp": {
+"k": "go",
+"a": 260,
+"v": 9,
+"o": 171
+}
+},
+"au4": {
+"t": "car",
+"c": "#8a5a9c",
+"at": [
+-19,
+0.06,
+0
+],
+"rot": [
+0,
+0,
+0
+],
+"k": 1.25,
+"lp": {
+"k": "go",
+"a": 260,
+"v": 11,
+"o": 228
+}
+},
+"au5": {
+"t": "car",
+"c": "#d8d2c4",
+"at": [
+19,
+0.06,
+0
+],
+"rot": [
+0,
+3.142,
+0
+],
+"k": 1.25,
+"lp": {
+"k": "go",
+"a": 260,
+"v": 13,
+"o": 285
+}
+},
+"au6": {
+"t": "car",
+"c": "#b8433a",
+"at": [
+0,
+0.06,
+-19
+],
+"rot": [
+0,
+1.571,
+0
+],
+"k": 1.25,
+"lp": {
+"k": "go",
+"a": 260,
+"v": 9,
+"o": 342
+}
+},
+"au7": {
+"t": "car",
+"c": "#2f7f86",
+"at": [
+0,
+0.06,
+19
+],
+"rot": [
+0,
+-1.571,
+0
+],
+"k": 1.25,
+"lp": {
+"k": "go",
+"a": 260,
+"v": 11,
+"o": 399
+}
+},
+"au8": {
+"t": "car",
+"c": "#e0a53c",
+"at": [
+-19,
+0.06,
+0
+],
+"rot": [
+0,
+0,
+0
+],
+"k": 1.25,
+"lp": {
+"k": "go",
+"a": 260,
+"v": 13,
+"o": 456
+}
+},
+"au9": {
+"t": "car",
+"c": "#39424f",
+"at": [
+19,
+0.06,
+0
+],
+"rot": [
+0,
+3.142,
+0
+],
+"k": 1.25,
+"lp": {
+"k": "go",
+"a": 260,
+"v": 9,
+"o": 513
+}
+},
+"piaz": {
+"t": "box",
+"d": [
+33,
+0.12,
+33
+],
+"c": "#cdbb9f",
+"at": [
+0,
+0.02,
+0
+]
+},
+"ser": {
+"t": "tank",
+"h": 15,
+"r": 12.5,
+"c": "#8b949c",
+"at": [
+0,
+0,
+0
+]
+},
+"sem": {
+"t": "tank",
+"h": 15.05,
+"r": 12.55,
+"c": "#6b3a20",
+"at": [
+0,
+0,
+0
+],
+"o": 0
+},
+"scr": {
+"t": "txt",
+"s": "MELASSA",
+"h": 3,
+"bg": "#f0dcc0",
+"c": "#6b3a20",
+"at": [
+0,
+9.6,
+13.1
+]
+},
+"go0": {
+"t": "box",
+"d": [
+0.5,
+3.0,
+0.3
+],
+"r": 0.14,
+"c": "#4a1f0c",
+"at": [
+11.93,
+5.5,
+4.355
+],
+"rot": [
+0,
+1.221,
+0
+],
+"o": 0
+},
+"po0": {
+"t": "cyl",
+"r": 1.1,
+"h": 0.1,
+"c": "#4a1f0c",
+"at": [
+12.775,
+0.14,
+4.663
+],
+"o": 0
+},
+"go1": {
+"t": "box",
+"d": [
+0.5,
+4.5,
+0.3
+],
+"r": 0.14,
+"c": "#4a1f0c",
+"at": [
+9.548,
+4.3,
+8.374
+],
+"rot": [
+0,
+0.851,
+0
+],
+"o": 0
+},
+"po1": {
+"t": "cyl",
+"r": 1.5,
+"h": 0.1,
+"c": "#4a1f0c",
+"at": [
+10.225,
+0.14,
+8.968
+],
+"o": 0
+},
+"go2": {
+"t": "box",
+"d": [
+0.5,
+6.0,
+0.3
+],
+"r": 0.14,
+"c": "#4a1f0c",
+"at": [
+5.874,
+3.1,
+11.26
+],
+"rot": [
+0,
+0.481,
+0
+],
+"o": 0
+},
+"po2": {
+"t": "cyl",
+"r": 1.9,
+"h": 0.1,
+"c": "#4a1f0c",
+"at": [
+6.29,
+0.14,
+12.058
+],
+"o": 0
+},
+"go3": {
+"t": "box",
+"d": [
+0.5,
+3.0,
+0.3
+],
+"r": 0.14,
+"c": "#4a1f0c",
+"at": [
+1.404,
+5.5,
+12.622
+],
+"rot": [
+0,
+0.111,
+0
+],
+"o": 0
+},
+"po3": {
+"t": "cyl",
+"r": 1.1,
+"h": 0.1,
+"c": "#4a1f0c",
+"at": [
+1.504,
+0.14,
+13.517
+],
+"o": 0
+},
+"go4": {
+"t": "box",
+"d": [
+0.5,
+4.5,
+0.3
+],
+"r": 0.14,
+"c": "#4a1f0c",
+"at": [
+-3.255,
+4.3,
+12.276
+],
+"rot": [
+0,
+-0.259,
+0
+],
+"o": 0
+},
+"po4": {
+"t": "cyl",
+"r": 1.5,
+"h": 0.1,
+"c": "#4a1f0c",
+"at": [
+-3.486,
+0.14,
+13.146
+],
+"o": 0
+},
+"go5": {
+"t": "box",
+"d": [
+0.5,
+6.0,
+0.3
+],
+"r": 0.14,
+"c": "#4a1f0c",
+"at": [
+-7.474,
+3.1,
+10.268
+],
+"rot": [
+0,
+-0.629,
+0
+],
+"o": 0
+},
+"po5": {
+"t": "cyl",
+"r": 1.9,
+"h": 0.1,
+"c": "#4a1f0c",
+"at": [
+-8.004,
+0.14,
+10.996
+],
+"o": 0
+},
+"go6": {
+"t": "box",
+"d": [
+0.5,
+3.0,
+0.3
+],
+"r": 0.14,
+"c": "#4a1f0c",
+"at": [
+-10.681,
+5.5,
+6.87
+],
+"rot": [
+0,
+-0.999,
+0
+],
+"o": 0
+},
+"po6": {
+"t": "cyl",
+"r": 1.1,
+"h": 0.1,
+"c": "#4a1f0c",
+"at": [
+-11.438,
+0.14,
+7.357
+],
+"o": 0
+},
+"ba0": {
+"t": "man",
+"c": "#d2453a",
+"hat": "hair",
+"hc": "#3b2a22",
+"k": 0.68,
+"at": [
+3.4,
+0.1,
+15.6
+],
+"rot": [
+0,
+2.742,
+0
+],
+"o": 0,
+"pose": "point"
+},
+"se0": {
+"t": "cyl",
+"r": 0.3,
+"r2": 0.22,
+"h": 0.45,
+"c": "#9aa4ad",
+"at": [
+3.95,
+0.33,
+15.0
+],
+"o": 0
+},
+"ba1": {
+"t": "man",
+"c": "#2f9c95",
+"hat": "hair",
+"hc": "#b5793c",
+"k": 0.68,
+"at": [
+5.1,
+0.1,
+15
+],
+"rot": [
+0,
+3.142,
+0
+],
+"o": 0,
+"pose": "point"
+},
+"se1": {
+"t": "cyl",
+"r": 0.3,
+"r2": 0.22,
+"h": 0.45,
+"c": "#9aa4ad",
+"at": [
+5.65,
+0.33,
+14.4
+],
+"o": 0
+},
+"ba2": {
+"t": "man",
+"c": "#e0a53c",
+"hat": "cap",
+"hc": "#6b3b24",
+"k": 0.68,
+"at": [
+1.4,
+0.1,
+15.9
+],
+"rot": [
+0,
+3.542,
+0
+],
+"o": 0,
+"pose": "point"
+},
+"se2": {
+"t": "cyl",
+"r": 0.3,
+"r2": 0.22,
+"h": 0.45,
+"c": "#9aa4ad",
+"at": [
+1.95,
+0.33,
+15.3
+],
+"o": 0
+},
+"cap": {
+"t": "man",
+"c": "#39424f",
+"hat": "bow",
+"hc": "#1d1a22",
+"at": [
+-4.6,
+0.1,
+17.6
+],
+"rot": [
+0,
+0.35,
+0
+],
+"o": 0
+},
+"pit": {
+"t": "man",
+"c": "#d8d2c4",
+"pa": "#5f7f9c",
+"hat": "cap",
+"hc": "#d8d2c4",
+"at": [
+-1.5,
+0.1,
+14
+],
+"rot": [
+0,
+3.142,
+0
+],
+"o": 0,
+"pose": "up"
+},
+"sch": {
+"t": "box",
+"d": [
+0.6,
+0.6,
+0.7
+],
+"c": "#6b3a20",
+"at": [
+-2.4,
+0.45,
+15.1
+],
+"o": 0
+},
+"foc": {
+"t": "txt",
+"s": "56 km/h",
+"h": 4,
+"bg": "#b8323a",
+"at": [
+0,
+20,
+20
+],
+"o": 0
+},
+"ond": {
+"t": "wave",
+"c": "#4a1f0c",
+"at": [
+0,
+-0.2,
+0
+],
+"o": 0
+},
+"on2": {
+"t": "wave",
+"c": "#5d2a12",
+"at": [
+2,
+-0.3,
+1
+],
+"o": 0
+},
+"la0": {
+"t": "box",
+"d": [
+6,
+9,
+0.3
+],
+"c": "#6b3a20",
+"at": [
+11.0,
+6,
+0.0
+],
+"rot": [
+0,
+1.571,
+0
+],
+"o": 0
+},
+"la1": {
+"t": "box",
+"d": [
+6,
+9,
+0.3
+],
+"c": "#6b3a20",
+"at": [
+5.473,
+6,
+9.542
+],
+"rot": [
+0,
+0.521,
+0
+],
+"o": 0
+},
+"la2": {
+"t": "box",
+"d": [
+6,
+9,
+0.3
+],
+"c": "#6b3a20",
+"at": [
+-5.553,
+6,
+9.495
+],
+"rot": [
+0,
+-0.529,
+0
+],
+"o": 0
+},
+"la3": {
+"t": "box",
+"d": [
+6,
+9,
+0.3
+],
+"c": "#6b3a20",
+"at": [
+-11.0,
+6,
+-0.092
+],
+"rot": [
+0,
+-1.579,
+0
+],
+"o": 0
+},
+"la4": {
+"t": "box",
+"d": [
+6,
+9,
+0.3
+],
+"c": "#6b3a20",
+"at": [
+-5.393,
+6,
+-9.587
+],
+"rot": [
+0,
+-2.629,
+0
+],
+"o": 0
+},
+"la5": {
+"t": "box",
+"d": [
+6,
+9,
+0.3
+],
+"c": "#6b3a20",
+"at": [
+5.633,
+6,
+-9.448
+],
+"rot": [
+0,
+-3.679,
+0
+],
+"o": 0
+},
+"al0": {
+"t": "tree",
+"s": 1.5,
+"at": [
+-9,
+0,
+3
+],
+"o": 0
+},
+"al1": {
+"t": "tree",
+"s": 1.9,
+"at": [
+9,
+0,
+-2
+],
+"o": 0
+},
+"al2": {
+"t": "tree",
+"s": 1.5,
+"at": [
+-3,
+0,
+-9
+],
+"o": 0
+},
+"al3": {
+"t": "tree",
+"s": 1.9,
+"at": [
+11,
+0,
+8
+],
+"o": 0
+},
+"au": {
+"t": "g",
+"at": [
+600,
+0,
+0
+]
+},
+"pv": {
+"t": "box",
+"d": [
+16,
+0.2,
+14
+],
+"c": "#8a5433",
+"at": [
+0,
+-0.1,
+0
+],
+"in": "au"
+},
+"mr": {
+"t": "box",
+"d": [
+16,
+7,
+0.3
+],
+"c": "#dcc7a1",
+"at": [
+0,
+3.5,
+-4
+],
+"in": "au"
+},
+"ban": {
+"t": "box",
+"d": [
+5,
+1.9,
+1.1
+],
+"c": "#6a3e25",
+"at": [
+0,
+0.95,
+-2
+],
+"in": "au"
+},
+"bav": {
+"t": "box",
+"d": [
+5.3,
+0.15,
+1.4
+],
+"c": "#a8683f",
+"at": [
+0,
+1.95,
+-2
+],
+"in": "au"
+},
+"giu": {
+"t": "man",
+"c": "#1d1a22",
+"hat": "hair",
+"hc": "#d8d2c4",
+"gl": 1,
+"at": [
+0,
+1.3,
+-3
+],
+"in": "au"
+},
+"ins": {
+"t": "txt",
+"s": "TRIBUNALE",
+"h": 0.8,
+"bg": "#7a2f2a",
+"at": [
+0,
+4.4,
+-3.8
+],
+"in": "au"
+},
+"avv": {
+"t": "man",
+"c": "#4d6a8c",
+"hat": "hair",
+"hc": "#3b2a22",
+"at": [
+-2.2,
+0,
+0.9
+],
+"rot": [
+0,
+2.5,
+0
+],
+"pose": "point",
+"in": "au"
+},
+"ing": {
+"t": "man",
+"c": "#c2571f",
+"hat": "hair",
+"hc": "#8d8378",
+"gl": 1,
+"at": [
+2.2,
+0,
+0.9
+],
+"rot": [
+0,
+-2.5,
+0
+],
+"pose": "up",
+"in": "au"
+},
+"car0": {
+"t": "box",
+"d": [
+1,
+0.1,
+0.8
+],
+"c": "#f7f1e4",
+"at": [
+-1.7,
+2.08,
+-1.9
+],
+"in": "au"
+},
+"car1": {
+"t": "box",
+"d": [
+1,
+0.2,
+0.8
+],
+"c": "#e9dcc0",
+"at": [
+-0.55,
+2.13,
+-1.9
+],
+"in": "au"
+},
+"car2": {
+"t": "box",
+"d": [
+1,
+0.3,
+0.8
+],
+"c": "#f7f1e4",
+"at": [
+0.6,
+2.18,
+-1.9
+],
+"in": "au"
+},
+"car3": {
+"t": "box",
+"d": [
+1,
+0.4,
+0.8
+],
+"c": "#e9dcc0",
+"at": [
+1.75,
+2.23,
+-1.9
+],
+"in": "au"
+},
+"fog": {
+"t": "box",
+"d": [
+3,
+2.1,
+0.08
+],
+"c": "#2f6f9c",
+"at": [
+2.2,
+2.75,
+0.55
+],
+"rot": [
+0,
+-0.25,
+0
+],
+"o": 0,
+"in": "au"
+},
+"ftx": {
+"t": "txt",
+"s": "PROGETTO|FIRMATO",
+"h": 1.3,
+"bg": "#1f8a5b",
+"at": [
+2.18,
+2.75,
+0.62
+],
+"rot": [
+0,
+-0.25,
+0
+],
+"o": 0,
+"in": "au"
+}
+}
+},
+"clips": [
+{
+"cap": "Boston, millenovecentodiciannove. Un'onda alta come una casa travolge le strade. Ma non è acqua: è melassa.",
+"tag": "NON È ACQUA",
+"tc": "r",
+"cam3": [
+26,
+46,
+56,
+0,
+2,
+4
+],
+"cam4": [
+22,
+56,
+70,
+0,
+0,
+6
+],
+"m3": [
+{
+"sem": {
+"o": 0,
+"d": 0
+},
+"ser": {
+"o": 0,
+"d": 0
+},
+"scr": {
+"o": 0,
+"d": 0
+},
+"ond": {
+"o": 1,
+"sx": 14,
+"sz": 14,
+"sy": 9,
+"d": 0
+},
+"on2": {
+"o": 1,
+"sx": 14,
+"sz": 14,
+"sy": 11.25,
+"d": 0
+}
+},
+{
+"ond": {
+"o": 1,
+"sx": 44,
+"sz": 44,
+"sy": 6.5,
+"d": 3
+},
+"on2": {
+"o": 1,
+"sx": 31.68,
+"sz": 31.68,
+"sy": 8.125,
+"d": 3
+}
+}
+],
+"vis": "Boston, 1919. Un'onda alta come una casa travolge le strade. Ma non è acqua: è melassa."
+},
+{
+"cap": "La melassa è uno sciroppo scuro di zucchero. Qui la usavano per fare alcol industriale.",
+"tag": "SCIROPPO DI ZUCCHERO",
+"tc": "y",
+"cam3": [
+23,
+6,
+26,
+0,
+6,
+0
+],
+"cam4": [
+10,
+7,
+27,
+0,
+6,
+0
+],
+"m3": [
+{
+"ond": {
+"o": 0,
+"d": 0
+},
+"on2": {
+"o": 0,
+"d": 0
+},
+"la0": {
+"o": 0,
+"d": 0
+},
+"la1": {
+"o": 0,
+"d": 0
+},
+"la2": {
+"o": 0,
+"d": 0
+},
+"la3": {
+"o": 0,
+"d": 0
+},
+"la4": {
+"o": 0,
+"d": 0
+},
+"la5": {
+"o": 0,
+"d": 0
+},
+"ser": {
+"o": 1,
+"d": 0
+},
+"scr": {
+"o": 1,
+"d": 0
+}
+}
+],
+"fov": 66
+},
+{
+"cap": "La tengono in un serbatoio enorme, in mezzo alle case: quindici metri di altezza, quasi nove milioni di litri.",
+"tag": "15 METRI",
+"tc": "y",
+"cam3": [
+60,
+52,
+66,
+0,
+6,
+0
+],
+"cam4": [
+40,
+34,
+52,
+0,
+7,
+0
+],
+"vis": "La tengono in un serbatoio enorme, in mezzo alle case: 15 metri di altezza, quasi 9 milioni di litri."
+},
+{
+"cap": "L'hanno costruito di fretta. E non l'hanno mai riempito d'acqua per provare se reggeva.",
+"tag": "MAI COLLAUDATO",
+"tc": "r",
+"cam3": [
+-4,
+3,
+26,
+-3,
+4.5,
+12
+],
+"cam4": [
+-4,
+2.4,
+23.5,
+-3.4,
+3.6,
+13
+],
+"m3": [
+{
+"cap": {
+"o": 1,
+"d": 0
+},
+"scr": {
+"o": 0,
+"d": 0
+}
+}
+],
+"mark": "no",
+"pose": {
+"cap": "think"
+}
+},
+{
+"cap": "Infatti perde da tutte le parti. I bambini del quartiere arrivano con i secchielli, e la raccolgono gratis.",
+"tag": "PERDE OVUNQUE",
+"tc": "y",
+"cam3": [
+7.5,
+2.5,
+22.5,
+3.4,
+2.3,
+14
+],
+"cam4": [
+6.2,
+2.1,
+20.8,
+3.4,
+1.8,
+14
+],
+"m3": [
+{
+"cap": {
+"o": 0,
+"d": 0
+},
+"ba0": {
+"o": 1,
+"d": 0
+},
+"ba1": {
+"o": 1,
+"d": 0
+},
+"ba2": {
+"o": 1,
+"d": 0
+},
+"se0": {
+"o": 1,
+"d": 0
+},
+"se1": {
+"o": 1,
+"d": 0
+},
+"se2": {
+"o": 1,
+"d": 0
+},
+"go0": {
+"o": 1,
+"d": 1.2
+},
+"go1": {
+"o": 1,
+"d": 1.2
+},
+"go2": {
+"o": 1,
+"d": 1.2
+},
+"go3": {
+"o": 1,
+"d": 1.2
+},
+"go4": {
+"o": 1,
+"d": 1.2
+},
+"go5": {
+"o": 1,
+"d": 1.2
+},
+"go6": {
+"o": 1,
+"d": 1.2
+},
+"po0": {
+"o": 1,
+"d": 1.2
+},
+"po1": {
+"o": 1,
+"d": 1.2
+},
+"po2": {
+"o": 1,
+"d": 1.2
+},
+"po3": {
+"o": 1,
+"d": 1.2
+},
+"po4": {
+"o": 1,
+"d": 1.2
+},
+"po5": {
+"o": 1,
+"d": 1.2
+},
+"po6": {
+"o": 1,
+"d": 1.2
+}
+}
+]
+},
+{
+"cap": "La gente protesta. E l'azienda che fa? Dipinge il serbatoio di marrone, così le perdite si notano meno.",
+"tag": "LA SOLUZIONE?",
+"tc": "y",
+"cam3": [
+-10,
+4,
+30,
+-1,
+5.5,
+10
+],
+"cam4": [
+-7,
+3.4,
+27,
+-1.4,
+5,
+10
+],
+"m3": [
+{
+"ba0": {
+"o": 0,
+"d": 0
+},
+"ba1": {
+"o": 0,
+"d": 0
+},
+"ba2": {
+"o": 0,
+"d": 0
+},
+"se0": {
+"o": 0,
+"d": 0
+},
+"se1": {
+"o": 0,
+"d": 0
+},
+"se2": {
+"o": 0,
+"d": 0
+},
+"pit": {
+"o": 1,
+"d": 0
+},
+"sch": {
+"o": 1,
+"d": 0
+},
+"cap": {
+"o": 1,
+"d": 0
+},
+"scr": {
+"o": 1,
+"d": 0
+}
+},
+{
+"sem": {
+"o": 1,
+"d": 1.8
+}
+}
+],
+"mark": "no",
+"pose": {
+"cap": "point"
+}
+},
+{
+"cap": "Quindici gennaio, poco dopo mezzogiorno. Il serbatoio è quasi pieno, e all'improvviso cede.",
+"tag": "15 GENNAIO 1919",
+"tc": "r",
+"cam3": [
+24,
+36,
+46,
+0,
+4,
+0
+],
+"cam4": [
+28,
+42,
+56,
+0,
+2,
+0
+],
+"m3": [
+{
+"pit": {
+"o": 0,
+"d": 0
+},
+"sch": {
+"o": 0,
+"d": 0
+},
+"cap": {
+"o": 0,
+"d": 0
+},
+"go0": {
+"o": 0,
+"d": 0
+},
+"go1": {
+"o": 0,
+"d": 0
+},
+"go2": {
+"o": 0,
+"d": 0
+},
+"go3": {
+"o": 0,
+"d": 0
+},
+"go4": {
+"o": 0,
+"d": 0
+},
+"go5": {
+"o": 0,
+"d": 0
+},
+"go6": {
+"o": 0,
+"d": 0
+},
+"po0": {
+"o": 0,
+"d": 0
+},
+"po1": {
+"o": 0,
+"d": 0
+},
+"po2": {
+"o": 0,
+"d": 0
+},
+"po3": {
+"o": 0,
+"d": 0
+},
+"po4": {
+"o": 0,
+"d": 0
+},
+"po5": {
+"o": 0,
+"d": 0
+},
+"po6": {
+"o": 0,
+"d": 0
+}
+},
+{
+"scr": {
+"o": 0,
+"d": 0
+},
+"ser": {
+"o": 0,
+"d": 0.2
+},
+"sem": {
+"o": 0,
+"d": 0.25
+},
+"ond": {
+"o": 1,
+"sx": 22,
+"sz": 22,
+"sy": 10,
+"d": 1.2
+},
+"on2": {
+"o": 1,
+"sx": 15.84,
+"sz": 15.84,
+"sy": 12.5,
+"d": 1.2
+},
+"la0": {
+"o": 1,
+"x": 34.0,
+"z": 0.0,
+"y": 3,
+"rx": 1.2,
+"rz": 0.0,
+"d": 1.5
+},
+"la1": {
+"o": 1,
+"x": 16.917,
+"z": 29.492,
+"y": 3,
+"rx": 1.5,
+"rz": 0.7,
+"d": 1.5
+},
+"la2": {
+"o": 1,
+"x": -17.165,
+"z": 29.349,
+"y": 3,
+"rx": 1.8,
+"rz": 1.4,
+"d": 1.5
+},
+"la3": {
+"o": 1,
+"x": -33.999,
+"z": -0.286,
+"y": 3,
+"rx": 2.1,
+"rz": 2.1,
+"d": 1.5
+},
+"la4": {
+"o": 1,
+"x": -16.669,
+"z": -29.634,
+"y": 3,
+"rx": 2.4,
+"rz": 2.8,
+"d": 1.5
+},
+"la5": {
+"o": 1,
+"x": 17.411,
+"z": -29.204,
+"y": 3,
+"rx": 2.7,
+"rz": 3.5,
+"d": 1.5
+}
+}
+],
+"vis": "15 gennaio, poco dopo mezzogiorno. Il serbatoio è quasi pieno, e all'improvviso cede."
+},
+{
+"cap": "L'onda corre a circa cinquantasei chilometri all'ora. Più veloce di qualsiasi uomo sulla Terra.",
+"tag": "56 KM/H",
+"tc": "r",
+"cam3": [
+22,
+5,
+74,
+20,
+5,
+20
+],
+"cam4": [
+22,
+7,
+92,
+21,
+5,
+30
+],
+"m3": [
+{
+"la0": {
+"o": 0,
+"d": 0
+},
+"la1": {
+"o": 0,
+"d": 0
+},
+"la2": {
+"o": 0,
+"d": 0
+},
+"la3": {
+"o": 0,
+"d": 0
+},
+"la4": {
+"o": 0,
+"d": 0
+},
+"la5": {
+"o": 0,
+"d": 0
+},
+"ond": {
+"o": 1,
+"sx": 24,
+"sz": 24,
+"sy": 8,
+"d": 0
+},
+"on2": {
+"o": 1,
+"sx": 17.28,
+"sz": 17.28,
+"sy": 10.0,
+"d": 0
+}
+},
+{
+"ond": {
+"o": 1,
+"sx": 50,
+"sz": 50,
+"sy": 6,
+"d": 3
+},
+"on2": {
+"o": 1,
+"sx": 36.0,
+"sz": 36.0,
+"sy": 7.5,
+"d": 3
+},
+"foc": {
+"o": 1,
+"x": 22,
+"y": 14,
+"z": 52,
+"d": 0.3
+}
+}
+],
+"vis": "L'onda corre a circa 56 km all'ora. Più veloce di qualsiasi uomo sulla Terra."
+},
+{
+"cap": "Travolge case, carri, perfino i piloni della ferrovia sopraelevata. Muoiono ventuno persone. I feriti sono centocinquanta.",
+"tag": "21 MORTI, 150 FERITI",
+"tc": "r",
+"cam3": [
+-52,
+46,
+60,
+0,
+2,
+4
+],
+"cam4": [
+-60,
+54,
+68,
+0,
+2,
+4
+],
+"m3": [
+{
+"foc": {
+"o": 0,
+"d": 0
+},
+"ond": {
+"o": 1,
+"sx": 52,
+"sz": 52,
+"sy": 4,
+"d": 0
+},
+"on2": {
+"o": 1,
+"sx": 37.44,
+"sz": 37.44,
+"sy": 5.0,
+"d": 0
+}
+},
+{
+"ond": {
+"o": 1,
+"sx": 56,
+"sz": 56,
+"sy": 2.6,
+"d": 3
+},
+"on2": {
+"o": 1,
+"sx": 40.32,
+"sz": 40.32,
+"sy": 3.25,
+"d": 3
+}
+}
+],
+"vis": "Travolge case, carri, perfino i piloni della ferrovia sopraelevata. Muoiono 21 persone. I feriti sono 150."
+},
+{
+"cap": "Si va in tribunale. L'azienda dice: è stata una bomba degli anarchici. Gli ingegneri rispondono: l'acciaio era troppo sottile.",
+"tag": "DI CHI È LA COLPA?",
+"tc": "y",
+"cam3": [
+603.5,
+3.4,
+8.6,
+600,
+2.1,
+-1
+],
+"cam4": [
+602,
+3,
+7.4,
+600,
+2,
+-1
+],
+"m3": [
+{
+"ond": {
+"o": 0,
+"d": 0
+},
+"on2": {
+"o": 0,
+"d": 0
+}
+}
+]
+},
+{
+"cap": "Sei anni e tremila testimonianze dopo, arriva la decisione. La colpa è dell'azienda, che deve risarcire le vittime.",
+"tag": "1925: COLPEVOLE",
+"tc": "g",
+"cam3": [
+598,
+2.9,
+4.6,
+600,
+2.5,
+-3
+],
+"cam4": [
+598.8,
+2.8,
+3.4,
+600,
+2.5,
+-3
+],
+"mark": "ok",
+"vis": "Sei anni e 3.000 testimonianze dopo, arriva la decisione. La colpa è dell'azienda, che deve risarcire le vittime."
+},
+{
+"cap": "Da quel disastro nascono regole più severe: i progetti li deve controllare e firmare un ingegnere.",
+"tag": "REGOLE NUOVE",
+"tc": "g",
+"cam3": [
+601.2,
+2.4,
+7.4,
+602,
+1.8,
+0.6
+],
+"cam4": [
+601.5,
+2.3,
+6.6,
+602,
+1.9,
+0.6
+],
+"m3": [
+{
+"ins": {
+"o": 0,
+"d": 0
+}
+},
+{
+"fog": {
+"o": 1,
+"d": 0.5
+},
+"ftx": {
+"o": 1,
+"d": 0.5
+}
+}
+]
+},
+{
+"cap": "E per decenni, raccontavano gli abitanti, nei giorni caldi d'estate il quartiere profumava ancora di zucchero.",
+"tag": "PER DECENNI",
+"tc": "y",
+"cam3": [
+4.5,
+3.2,
+23.5,
+0.9,
+1.3,
+13
+],
+"cam4": [
+3,
+2.5,
+21,
+0.9,
+1.2,
+13
+],
+"m3": [
+{
+"ser": {
+"o": 0,
+"d": 0
+},
+"sem": {
+"o": 0,
+"d": 0
+},
+"al0": {
+"o": 1,
+"d": 0
+},
+"al1": {
+"o": 1,
+"d": 0
+},
+"al2": {
+"o": 1,
+"d": 0
+},
+"al3": {
+"o": 1,
+"d": 0
+},
+"ond": {
+"o": 1,
+"sx": 7,
+"sz": 7,
+"sy": 0.3,
+"d": 0
+},
+"ba0": {
+"o": 1,
+"x": 1,
+"z": 13,
+"ry": 0.2,
+"d": 0
+},
+"ba1": {
+"o": 1,
+"x": 3,
+"z": 13.4,
+"ry": 0.2,
+"d": 0
+},
+"ba2": {
+"o": 1,
+"x": -1.2,
+"z": 13.2,
+"ry": 0.2,
+"d": 0
+}
+}
+]
+}
+],
+"id": "t-melassa",
+"day": "2027-01-01",
+"vo": "https://raw.githubusercontent.com/GUCC15/knowledge-feed/main/v/"
+},
+{
 "title": "Come fa un vulcano a esplodere?",
 "name": "Il vulcano",
 "cat": "Scienza",
